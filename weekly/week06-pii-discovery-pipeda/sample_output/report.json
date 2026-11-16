@@ -1,0 +1,1030 @@
+{
+  "root": "sample_data/fileshare",
+  "as_of": "2026-11-15",
+  "summary": {
+    "files": 13,
+    "documents": 13,
+    "records": 100,
+    "values": 319,
+    "test_values": 133,
+    "unique_values": {
+      "DOB": 56,
+      "POSTAL_CODE": 11,
+      "EMAIL": 49,
+      "IP_ADDRESS": 11,
+      "PHONE": 38,
+      "SIN": 34,
+      "NAME": 64,
+      "PASSPORT": 4,
+      "HEALTH_ID": 1
+    },
+    "findings": {
+      "Critical": 3,
+      "High": 11,
+      "Medium": 8,
+      "Low": 5
+    },
+    "coverage_gaps": 1
+  },
+  "inventory": [
+    {
+      "location": "kyc/onboarding_2019Q2.csv",
+      "class": "export",
+      "format": "csv",
+      "register_id": "KYC-01",
+      "purpose": "FINTRAC client identification (PCMLTFR)",
+      "owner": "Chief AML Officer",
+      "legal_basis": "PCMLTFA / PCMLTFR legal obligation",
+      "categories": "SIN;PASSPORT;DOB;NAME;EMAIL;PHONE;POSTAL_CODE",
+      "sensitivity": "High",
+      "records": 8,
+      "records_with_pii": 8,
+      "n_sin": 3,
+      "n_health_id": 0,
+      "n_passport": 4,
+      "n_dob": 8,
+      "n_name": 8,
+      "n_email": 8,
+      "n_phone": 8,
+      "n_postal_code": 8,
+      "n_ip_address": 0,
+      "unique_sin": 3,
+      "unique_email": 8,
+      "identity_kit_records": 6,
+      "minors": 0,
+      "data_date": "2019-06-30",
+      "date_source": "file name",
+      "retention_rule": "5y",
+      "retention_status": "4 of 8 rows past 5 years; 2 under statutory minimum",
+      "rows_past_retention": 4,
+      "rows_under_statutory_min": 2,
+      "worst_finding": "Critical"
+    },
+    {
+      "location": "legacy/crm_dump_2014.xlsx",
+      "class": "archive/backup",
+      "format": "xlsx",
+      "register_id": "",
+      "purpose": "",
+      "owner": "",
+      "legal_basis": "",
+      "categories": "SIN;DOB;NAME;PHONE",
+      "sensitivity": "High",
+      "records": 7,
+      "records_with_pii": 7,
+      "n_sin": 7,
+      "n_health_id": 0,
+      "n_passport": 0,
+      "n_dob": 7,
+      "n_name": 7,
+      "n_email": 0,
+      "n_phone": 7,
+      "n_postal_code": 0,
+      "n_ip_address": 0,
+      "unique_sin": 7,
+      "unique_email": 0,
+      "identity_kit_records": 7,
+      "minors": 0,
+      "data_date": "2014-12-31",
+      "date_source": "file name",
+      "retention_rule": "",
+      "retention_status": "no register entry",
+      "rows_past_retention": 0,
+      "rows_under_statutory_min": 0,
+      "worst_finding": "Critical"
+    },
+    {
+      "location": "support/ticket_export_2026-10.json",
+      "class": "ticket",
+      "format": "json",
+      "register_id": "SUP-01",
+      "purpose": "Member support case handling",
+      "owner": "Head of Member Experience",
+      "legal_basis": "Contract (member agreement)",
+      "categories": "SIN;DOB;NAME;EMAIL;PHONE;POSTAL_CODE",
+      "sensitivity": "High",
+      "records": 5,
+      "records_with_pii": 5,
+      "n_sin": 2,
+      "n_health_id": 0,
+      "n_passport": 0,
+      "n_dob": 1,
+      "n_name": 5,
+      "n_email": 5,
+      "n_phone": 2,
+      "n_postal_code": 1,
+      "n_ip_address": 0,
+      "unique_sin": 2,
+      "unique_email": 5,
+      "identity_kit_records": 1,
+      "minors": 0,
+      "data_date": "2026-10-31",
+      "date_source": "file name",
+      "retention_rule": "2y",
+      "retention_status": "OK until 2028-10-31",
+      "rows_past_retention": 0,
+      "rows_under_statutory_min": 0,
+      "worst_finding": "Critical"
+    },
+    {
+      "location": "hr/employees_current.csv",
+      "class": "export",
+      "format": "csv",
+      "register_id": "HR-01",
+      "purpose": "Employment and payroll administration",
+      "owner": "Director, People & Culture",
+      "legal_basis": "Employment contract; CRA payroll reporting",
+      "categories": "SIN;DOB;NAME;EMAIL;PHONE;POSTAL_CODE",
+      "sensitivity": "High",
+      "records": 10,
+      "records_with_pii": 10,
+      "n_sin": 10,
+      "n_health_id": 0,
+      "n_passport": 0,
+      "n_dob": 10,
+      "n_name": 20,
+      "n_email": 10,
+      "n_phone": 10,
+      "n_postal_code": 10,
+      "n_ip_address": 0,
+      "unique_sin": 10,
+      "unique_email": 10,
+      "identity_kit_records": 10,
+      "minors": 0,
+      "data_date": "2026-11-14",
+      "date_source": "file mtime",
+      "retention_rule": "7y",
+      "retention_status": "1 of 10 rows past 7 years; 2 under statutory minimum",
+      "rows_past_retention": 1,
+      "rows_under_statutory_min": 2,
+      "worst_finding": "High"
+    },
+    {
+      "location": "app_logs/onboarding-api.log",
+      "class": "log",
+      "format": "text",
+      "register_id": "LOG-01",
+      "purpose": "Application security and troubleshooting logs",
+      "owner": "Manager, Platform Engineering",
+      "legal_basis": "Legitimate interest (security)",
+      "categories": "SIN;DOB;EMAIL;PHONE;IP_ADDRESS",
+      "sensitivity": "High",
+      "records": 10,
+      "records_with_pii": 9,
+      "n_sin": 1,
+      "n_health_id": 0,
+      "n_passport": 0,
+      "n_dob": 2,
+      "n_name": 0,
+      "n_email": 2,
+      "n_phone": 2,
+      "n_postal_code": 0,
+      "n_ip_address": 7,
+      "unique_sin": 1,
+      "unique_email": 2,
+      "identity_kit_records": 0,
+      "minors": 0,
+      "data_date": "2026-11-14",
+      "date_source": "file mtime",
+      "retention_rule": "90d",
+      "retention_status": "OK until 2027-02-12",
+      "rows_past_retention": 0,
+      "rows_under_statutory_min": 0,
+      "worst_finding": "High"
+    },
+    {
+      "location": "hr/terminated_employees_2017.csv",
+      "class": "export",
+      "format": "csv",
+      "register_id": "HR-01",
+      "purpose": "Employment and payroll administration",
+      "owner": "Director, People & Culture",
+      "legal_basis": "Employment contract; CRA payroll reporting",
+      "categories": "SIN;DOB;NAME;EMAIL;PHONE;POSTAL_CODE",
+      "sensitivity": "High",
+      "records": 6,
+      "records_with_pii": 6,
+      "n_sin": 6,
+      "n_health_id": 0,
+      "n_passport": 0,
+      "n_dob": 6,
+      "n_name": 12,
+      "n_email": 6,
+      "n_phone": 6,
+      "n_postal_code": 6,
+      "n_ip_address": 0,
+      "unique_sin": 6,
+      "unique_email": 6,
+      "identity_kit_records": 6,
+      "minors": 0,
+      "data_date": "2017-12-31",
+      "date_source": "file name",
+      "retention_rule": "7y",
+      "retention_status": "5 of 6 rows past 7 years",
+      "rows_past_retention": 5,
+      "rows_under_statutory_min": 0,
+      "worst_finding": "High"
+    },
+    {
+      "location": "archive/payroll_2018.zip!payroll_2018-12.csv",
+      "class": "archive/backup",
+      "format": "csv",
+      "register_id": "ARC-01",
+      "purpose": "Payroll records archive",
+      "owner": "Payroll Manager",
+      "legal_basis": "CRA record keeping (6 years)",
+      "categories": "SIN;NAME",
+      "sensitivity": "High",
+      "records": 5,
+      "records_with_pii": 5,
+      "n_sin": 5,
+      "n_health_id": 0,
+      "n_passport": 0,
+      "n_dob": 0,
+      "n_name": 5,
+      "n_email": 0,
+      "n_phone": 0,
+      "n_postal_code": 0,
+      "n_ip_address": 0,
+      "unique_sin": 5,
+      "unique_email": 0,
+      "identity_kit_records": 0,
+      "minors": 0,
+      "data_date": "2018-12-31",
+      "date_source": "file name",
+      "retention_rule": "7y",
+      "retention_status": "EXPIRED 2025-12-31 (319 days ago)",
+      "rows_past_retention": 5,
+      "rows_under_statutory_min": 0,
+      "worst_finding": "High"
+    },
+    {
+      "location": "shared/benefits/Benefits_enrolment_A_Tremblay.docx",
+      "class": "document",
+      "format": "docx",
+      "register_id": "SHR-01",
+      "purpose": "Team collaboration documents",
+      "owner": "",
+      "legal_basis": "",
+      "categories": "HEALTH_ID;DOB;NAME;EMAIL;PHONE",
+      "sensitivity": "High",
+      "records": 7,
+      "records_with_pii": 5,
+      "n_sin": 0,
+      "n_health_id": 1,
+      "n_passport": 0,
+      "n_dob": 2,
+      "n_name": 2,
+      "n_email": 1,
+      "n_phone": 1,
+      "n_postal_code": 0,
+      "n_ip_address": 0,
+      "unique_sin": 0,
+      "unique_email": 1,
+      "identity_kit_records": 0,
+      "minors": 0,
+      "data_date": "2026-11-14",
+      "date_source": "file mtime",
+      "retention_rule": "3y",
+      "retention_status": "OK until 2029-11-14",
+      "rows_past_retention": 0,
+      "rows_under_statutory_min": 0,
+      "worst_finding": "High"
+    },
+    {
+      "location": "analytics/member_extract_deidentified_2026Q3.csv",
+      "class": "export",
+      "format": "csv",
+      "register_id": "ANL-01",
+      "purpose": "Member analytics on de-identified data",
+      "owner": "Head of Data & Analytics",
+      "legal_basis": "De-identified (outside PIPEDA consent)",
+      "categories": "DOB;EMAIL;POSTAL_CODE",
+      "sensitivity": "Medium",
+      "records": 12,
+      "records_with_pii": 12,
+      "n_sin": 0,
+      "n_health_id": 0,
+      "n_passport": 0,
+      "n_dob": 12,
+      "n_name": 0,
+      "n_email": 2,
+      "n_phone": 0,
+      "n_postal_code": 12,
+      "n_ip_address": 0,
+      "unique_sin": 0,
+      "unique_email": 2,
+      "identity_kit_records": 0,
+      "minors": 0,
+      "data_date": "2026-09-30",
+      "date_source": "file name",
+      "retention_rule": "3y",
+      "retention_status": "OK until 2029-09-30",
+      "rows_past_retention": 0,
+      "rows_under_statutory_min": 0,
+      "worst_finding": "High"
+    },
+    {
+      "location": "marketing/contest_entries_2026.csv",
+      "class": "export",
+      "format": "csv",
+      "register_id": "MKT-02",
+      "purpose": "Promotional contest (adults 18+ only)",
+      "owner": "Marketing Director",
+      "legal_basis": "Consent; contest rules",
+      "categories": "DOB;NAME;EMAIL;POSTAL_CODE",
+      "sensitivity": "Medium",
+      "records": 6,
+      "records_with_pii": 6,
+      "n_sin": 0,
+      "n_health_id": 0,
+      "n_passport": 0,
+      "n_dob": 6,
+      "n_name": 6,
+      "n_email": 6,
+      "n_phone": 0,
+      "n_postal_code": 6,
+      "n_ip_address": 0,
+      "unique_sin": 0,
+      "unique_email": 5,
+      "identity_kit_records": 0,
+      "minors": 2,
+      "data_date": "2026-11-15",
+      "date_source": "file name",
+      "retention_rule": "1y",
+      "retention_status": "OK until 2027-11-15",
+      "rows_past_retention": 0,
+      "rows_under_statutory_min": 0,
+      "worst_finding": "High"
+    },
+    {
+      "location": "app_logs/onboarding-api-2026-03-02.log",
+      "class": "log",
+      "format": "text",
+      "register_id": "LOG-01",
+      "purpose": "Application security and troubleshooting logs",
+      "owner": "Manager, Platform Engineering",
+      "legal_basis": "Legitimate interest (security)",
+      "categories": "DOB;EMAIL;PHONE;IP_ADDRESS",
+      "sensitivity": "Medium",
+      "records": 7,
+      "records_with_pii": 6,
+      "n_sin": 0,
+      "n_health_id": 0,
+      "n_passport": 0,
+      "n_dob": 2,
+      "n_name": 0,
+      "n_email": 2,
+      "n_phone": 2,
+      "n_postal_code": 0,
+      "n_ip_address": 4,
+      "unique_sin": 0,
+      "unique_email": 2,
+      "identity_kit_records": 0,
+      "minors": 0,
+      "data_date": "2026-03-02",
+      "date_source": "file name",
+      "retention_rule": "90d",
+      "retention_status": "EXPIRED 2026-05-31 (168 days ago)",
+      "rows_past_retention": 6,
+      "rows_under_statutory_min": 0,
+      "worst_finding": "Medium"
+    },
+    {
+      "location": "marketing/newsletter_subscribers.csv",
+      "class": "export",
+      "format": "csv",
+      "register_id": "MKT-01",
+      "purpose": "Newsletter (express consent, CASL)",
+      "owner": "Marketing Director",
+      "legal_basis": "Express consent",
+      "categories": "NAME;EMAIL;POSTAL_CODE",
+      "sensitivity": "Low",
+      "records": 10,
+      "records_with_pii": 9,
+      "n_sin": 0,
+      "n_health_id": 0,
+      "n_passport": 0,
+      "n_dob": 0,
+      "n_name": 8,
+      "n_email": 8,
+      "n_phone": 0,
+      "n_postal_code": 9,
+      "n_ip_address": 0,
+      "unique_sin": 0,
+      "unique_email": 8,
+      "identity_kit_records": 0,
+      "minors": 0,
+      "data_date": "2026-11-14",
+      "date_source": "file mtime",
+      "retention_rule": "indefinite",
+      "retention_status": "no maximum defined",
+      "rows_past_retention": 0,
+      "rows_under_statutory_min": 0,
+      "worst_finding": "-"
+    }
+  ],
+  "findings": [
+    {
+      "id": "PII-001",
+      "severity": "Critical",
+      "type": "IDENTITY_KIT",
+      "path": "kyc/onboarding_2019Q2.csv",
+      "register": "KYC-01",
+      "categories": [
+        "SIN",
+        "PASSPORT",
+        "DOB",
+        "NAME"
+      ],
+      "count": 3,
+      "detail": "3 record(s) hold a government or health ID, a name and a date of birth together where the register does not allow it (first at row 3)",
+      "examples": [],
+      "action": "Restrict access now. Remove the government ID or the date of birth if the purpose does not need both. If exposed, this location would likely meet the PIPEDA real-risk-of-significant-harm threshold.",
+      "references": [
+        "PIPEDA s.10.1 (RROSH breach reporting)",
+        "PIPEDA 4.7 safeguards",
+        "GDPR Art. 32-34",
+        "ISO 27001 A.5.34"
+      ]
+    },
+    {
+      "id": "PII-002",
+      "severity": "Critical",
+      "type": "IDENTITY_KIT",
+      "path": "legacy/crm_dump_2014.xlsx",
+      "register": "",
+      "categories": [
+        "SIN",
+        "DOB",
+        "NAME"
+      ],
+      "count": 7,
+      "detail": "7 record(s) hold a government or health ID, a name and a date of birth together where the register does not allow it (first at Clients row 2)",
+      "examples": [],
+      "action": "Restrict access now. Remove the government ID or the date of birth if the purpose does not need both. If exposed, this location would likely meet the PIPEDA real-risk-of-significant-harm threshold.",
+      "references": [
+        "PIPEDA s.10.1 (RROSH breach reporting)",
+        "PIPEDA 4.7 safeguards",
+        "GDPR Art. 32-34",
+        "ISO 27001 A.5.34"
+      ]
+    },
+    {
+      "id": "PII-003",
+      "severity": "Critical",
+      "type": "IDENTITY_KIT",
+      "path": "support/ticket_export_2026-10.json",
+      "register": "SUP-01",
+      "categories": [
+        "SIN",
+        "DOB",
+        "NAME"
+      ],
+      "count": 1,
+      "detail": "1 record(s) hold a government or health ID, a name and a date of birth together where the register does not allow it (first at item 3)",
+      "examples": [],
+      "action": "Restrict access now. Remove the government ID or the date of birth if the purpose does not need both. If exposed, this location would likely meet the PIPEDA real-risk-of-significant-harm threshold.",
+      "references": [
+        "PIPEDA s.10.1 (RROSH breach reporting)",
+        "PIPEDA 4.7 safeguards",
+        "GDPR Art. 32-34",
+        "ISO 27001 A.5.34"
+      ]
+    },
+    {
+      "id": "PII-004",
+      "severity": "High",
+      "type": "OUT_OF_PURPOSE",
+      "path": "app_logs/onboarding-api.log",
+      "register": "LOG-01",
+      "categories": [
+        "SIN"
+      ],
+      "count": 1,
+      "detail": "1 social insurance number value(s); register LOG-01 ('Application security and troubleshooting logs') does not allow SIN (all in test/fictional ranges: confirm they are not real before closing)",
+      "examples": [
+        "***-***-173"
+      ],
+      "action": "Stop writing social insurance numbers to logs: mask at the logger (`pii_scan redact` shows the output), then purge rotated files, the SIEM and log archives. Collect the SIN only where a law requires it (e.g. CRA income reporting); never as a general ID.",
+      "references": [
+        "PIPEDA 4.2 / 4.4 / 4.5 (purposes, limiting collection and use)",
+        "GDPR Art. 5(1)(b)-(c)",
+        "Quebec Law 25 (s.4-5 necessity)",
+        "ISO 27001 A.5.34"
+      ]
+    },
+    {
+      "id": "PII-005",
+      "severity": "High",
+      "type": "OUT_OF_PURPOSE",
+      "path": "kyc/onboarding_2019Q2.csv",
+      "register": "KYC-01",
+      "categories": [
+        "SIN"
+      ],
+      "count": 3,
+      "detail": "3 social insurance number value(s); register KYC-01 ('FINTRAC client identification (PCMLTFR)') does not allow SIN (all in test/fictional ranges: confirm they are not real before closing)",
+      "examples": [
+        "***-***-707",
+        "***-***-085",
+        "***-***-802"
+      ],
+      "action": "Remove the social insurance number values, or move them to a location whose register entry allows them. If the purpose genuinely needs them, document purpose and legal basis in the register first. Collect the SIN only where a law requires it (e.g. CRA income reporting); never as a general ID.",
+      "references": [
+        "PIPEDA 4.2 / 4.4 / 4.5 (purposes, limiting collection and use)",
+        "GDPR Art. 5(1)(b)-(c)",
+        "Quebec Law 25 (s.4-5 necessity)",
+        "ISO 27001 A.5.34"
+      ]
+    },
+    {
+      "id": "PII-006",
+      "severity": "High",
+      "type": "OUT_OF_PURPOSE",
+      "path": "shared/benefits/Benefits_enrolment_A_Tremblay.docx",
+      "register": "SHR-01",
+      "categories": [
+        "HEALTH_ID"
+      ],
+      "count": 1,
+      "detail": "1 provincial health card number value(s); register SHR-01 ('Team collaboration documents') does not allow HEALTH_ID",
+      "examples": [
+        "*********7KT"
+      ],
+      "action": "Remove the provincial health card number values, or move them to a location whose register entry allows them. If the purpose genuinely needs them, document purpose and legal basis in the register first.",
+      "references": [
+        "PIPEDA 4.2 / 4.4 / 4.5 (purposes, limiting collection and use)",
+        "GDPR Art. 5(1)(b)-(c)",
+        "Quebec Law 25 (s.4-5 necessity)",
+        "ISO 27001 A.5.34"
+      ]
+    },
+    {
+      "id": "PII-007",
+      "severity": "High",
+      "type": "OUT_OF_PURPOSE",
+      "path": "support/ticket_export_2026-10.json",
+      "register": "SUP-01",
+      "categories": [
+        "SIN"
+      ],
+      "count": 2,
+      "detail": "2 social insurance number value(s); register SUP-01 ('Member support case handling') does not allow SIN (all in test/fictional ranges: confirm they are not real before closing)",
+      "examples": [
+        "***-***-088",
+        "***-***-511"
+      ],
+      "action": "Purge social insurance numbers from the ticket system and its exports; mask the field at intake and tell customers not to send them by chat or email. Collect the SIN only where a law requires it (e.g. CRA income reporting); never as a general ID.",
+      "references": [
+        "PIPEDA 4.2 / 4.4 / 4.5 (purposes, limiting collection and use)",
+        "GDPR Art. 5(1)(b)-(c)",
+        "Quebec Law 25 (s.4-5 necessity)",
+        "ISO 27001 A.5.34"
+      ]
+    },
+    {
+      "id": "PII-008",
+      "severity": "High",
+      "type": "UNMAPPED_LOCATION",
+      "path": "legacy/crm_dump_2014.xlsx",
+      "register": "",
+      "categories": [
+        "SIN",
+        "DOB",
+        "NAME",
+        "PHONE"
+      ],
+      "count": 7,
+      "detail": "7 record(s) with social insurance number, date of birth, person name, phone number",
+      "examples": [
+        "***-***-088",
+        "****-**-**",
+        "L*** M***",
+        "(***) ***-0136"
+      ],
+      "action": "Assign an accountable owner, purpose and retention period in the register, or securely destroy it. Until then it is uncontrolled personal information.",
+      "references": [
+        "PIPEDA 4.1 accountability",
+        "GDPR Art. 30 records of processing",
+        "ISO 27001 A.5.9 / A.5.12",
+        "NIST CSF 2.0 ID.AM-07"
+      ]
+    },
+    {
+      "id": "PII-009",
+      "severity": "High",
+      "type": "RETENTION_EXCEEDED",
+      "path": "archive/payroll_2018.zip!payroll_2018-12.csv",
+      "register": "ARC-01",
+      "categories": [
+        "SIN",
+        "NAME"
+      ],
+      "count": 5,
+      "detail": "EXPIRED 2025-12-31 (319 days ago); clock starts at 2018-12-31 (file name)",
+      "examples": [],
+      "action": "Destroy, erase or anonymise the location after a legal-hold check, and record the destruction. Fix the process that should have deleted it (lifecycle rule, log rotation, archive purge).",
+      "references": [
+        "PIPEDA 4.5.3 (destroy, erase or anonymise)",
+        "GDPR Art. 5(1)(e) storage limitation",
+        "Quebec Law 25 (s.23)",
+        "ISO 27001 A.8.10"
+      ]
+    },
+    {
+      "id": "PII-010",
+      "severity": "High",
+      "type": "RETENTION_EXCEEDED",
+      "path": "hr/employees_current.csv",
+      "register": "HR-01",
+      "categories": [
+        "SIN",
+        "DOB",
+        "NAME",
+        "EMAIL",
+        "PHONE",
+        "POSTAL_CODE"
+      ],
+      "count": 1,
+      "detail": "1 of 10 rows past 7 years; 2 under statutory minimum; clock starts at each row's 'termination_date'",
+      "examples": [],
+      "action": "Destroy or anonymise the 1 expired row(s) after a legal-hold check; keep the rest. Record the destruction (who, what, when, method).",
+      "references": [
+        "PIPEDA 4.5.3 (destroy, erase or anonymise)",
+        "GDPR Art. 5(1)(e) storage limitation",
+        "Quebec Law 25 (s.23)",
+        "ISO 27001 A.8.10"
+      ]
+    },
+    {
+      "id": "PII-011",
+      "severity": "High",
+      "type": "RETENTION_EXCEEDED",
+      "path": "hr/terminated_employees_2017.csv",
+      "register": "HR-01",
+      "categories": [
+        "SIN",
+        "DOB",
+        "NAME",
+        "EMAIL",
+        "PHONE",
+        "POSTAL_CODE"
+      ],
+      "count": 5,
+      "detail": "5 of 6 rows past 7 years; clock starts at each row's 'termination_date'",
+      "examples": [],
+      "action": "Destroy or anonymise the 5 expired row(s) after a legal-hold check; keep the rest. Record the destruction (who, what, when, method).",
+      "references": [
+        "PIPEDA 4.5.3 (destroy, erase or anonymise)",
+        "GDPR Art. 5(1)(e) storage limitation",
+        "Quebec Law 25 (s.23)",
+        "ISO 27001 A.8.10"
+      ]
+    },
+    {
+      "id": "PII-012",
+      "severity": "High",
+      "type": "RETENTION_EXCEEDED",
+      "path": "kyc/onboarding_2019Q2.csv",
+      "register": "KYC-01",
+      "categories": [
+        "SIN",
+        "PASSPORT",
+        "DOB",
+        "NAME",
+        "EMAIL",
+        "PHONE",
+        "POSTAL_CODE"
+      ],
+      "count": 4,
+      "detail": "4 of 8 rows past 5 years; 2 under statutory minimum; clock starts at each row's 'account_closed'",
+      "examples": [],
+      "action": "Destroy or anonymise the 4 expired row(s) after a legal-hold check; keep the rest. Record the destruction (who, what, when, method).",
+      "references": [
+        "PIPEDA 4.5.3 (destroy, erase or anonymise)",
+        "GDPR Art. 5(1)(e) storage limitation",
+        "Quebec Law 25 (s.23)",
+        "ISO 27001 A.8.10"
+      ]
+    },
+    {
+      "id": "PII-013",
+      "severity": "High",
+      "type": "MINORS_DATA",
+      "path": "marketing/contest_entries_2026.csv",
+      "register": "MKT-02",
+      "categories": [
+        "DOB"
+      ],
+      "count": 2,
+      "detail": "2 date(s) of birth show the person is under 18 (first at row 3)",
+      "examples": [],
+      "action": "Check the age gate and the consent basis; delete entries under the age of majority unless consent from a parent or guardian is on record, and fix the form that let them in.",
+      "references": [
+        "OPC: minors' information is sensitive (PIPEDA 4.3 consent)",
+        "GDPR Art. 8"
+      ]
+    },
+    {
+      "id": "PII-014",
+      "severity": "High",
+      "type": "REIDENTIFICATION_RISK",
+      "path": "analytics/member_extract_deidentified_2026Q3.csv",
+      "register": "ANL-01",
+      "categories": [
+        "DOB",
+        "EMAIL",
+        "POSTAL_CODE"
+      ],
+      "count": 12,
+      "detail": "direct identifiers present: email address; 12 row(s) combine full date of birth and postal code (quasi-identifiers that single out most individuals)",
+      "examples": [
+        "****-**-**",
+        "l***@example.com",
+        "M4C ***"
+      ],
+      "action": "Remove direct identifiers; generalise date of birth to an age band and postal code to the FSA or coarser; then reassess re-identification risk before calling the set de-identified.",
+      "references": [
+        "GDPR Recital 26",
+        "Quebec Law 25 (s.23 anonymisation)",
+        "ISO/IEC 27559 / 20889",
+        "ISO 27001 A.8.11"
+      ]
+    },
+    {
+      "id": "PII-015",
+      "severity": "Medium",
+      "type": "OUT_OF_PURPOSE",
+      "path": "app_logs/onboarding-api-2026-03-02.log",
+      "register": "LOG-01",
+      "categories": [
+        "DOB"
+      ],
+      "count": 2,
+      "detail": "2 date of birth value(s); register LOG-01 ('Application security and troubleshooting logs') does not allow DOB",
+      "examples": [
+        "****-**-**"
+      ],
+      "action": "Stop writing date of births to logs: mask at the logger (`pii_scan redact` shows the output), then purge rotated files, the SIEM and log archives.",
+      "references": [
+        "PIPEDA 4.2 / 4.4 / 4.5 (purposes, limiting collection and use)",
+        "GDPR Art. 5(1)(b)-(c)",
+        "Quebec Law 25 (s.4-5 necessity)",
+        "ISO 27001 A.5.34"
+      ]
+    },
+    {
+      "id": "PII-016",
+      "severity": "Medium",
+      "type": "OUT_OF_PURPOSE",
+      "path": "app_logs/onboarding-api.log",
+      "register": "LOG-01",
+      "categories": [
+        "DOB"
+      ],
+      "count": 2,
+      "detail": "2 date of birth value(s); register LOG-01 ('Application security and troubleshooting logs') does not allow DOB",
+      "examples": [
+        "****-**-**"
+      ],
+      "action": "Stop writing date of births to logs: mask at the logger (`pii_scan redact` shows the output), then purge rotated files, the SIEM and log archives.",
+      "references": [
+        "PIPEDA 4.2 / 4.4 / 4.5 (purposes, limiting collection and use)",
+        "GDPR Art. 5(1)(b)-(c)",
+        "Quebec Law 25 (s.4-5 necessity)",
+        "ISO 27001 A.5.34"
+      ]
+    },
+    {
+      "id": "PII-017",
+      "severity": "Medium",
+      "type": "OUT_OF_PURPOSE",
+      "path": "shared/benefits/Benefits_enrolment_A_Tremblay.docx",
+      "register": "SHR-01",
+      "categories": [
+        "DOB"
+      ],
+      "count": 2,
+      "detail": "2 date of birth value(s); register SHR-01 ('Team collaboration documents') does not allow DOB",
+      "examples": [
+        "****-**-**"
+      ],
+      "action": "Remove the date of birth values, or move them to a location whose register entry allows them. If the purpose genuinely needs them, document purpose and legal basis in the register first.",
+      "references": [
+        "PIPEDA 4.2 / 4.4 / 4.5 (purposes, limiting collection and use)",
+        "GDPR Art. 5(1)(b)-(c)",
+        "Quebec Law 25 (s.4-5 necessity)",
+        "ISO 27001 A.5.34"
+      ]
+    },
+    {
+      "id": "PII-018",
+      "severity": "Medium",
+      "type": "OUT_OF_PURPOSE",
+      "path": "support/ticket_export_2026-10.json",
+      "register": "SUP-01",
+      "categories": [
+        "DOB"
+      ],
+      "count": 1,
+      "detail": "1 date of birth value(s); register SUP-01 ('Member support case handling') does not allow DOB",
+      "examples": [
+        "****-**-**"
+      ],
+      "action": "Purge date of births from the ticket system and its exports; mask the field at intake and tell customers not to send them by chat or email.",
+      "references": [
+        "PIPEDA 4.2 / 4.4 / 4.5 (purposes, limiting collection and use)",
+        "GDPR Art. 5(1)(b)-(c)",
+        "Quebec Law 25 (s.4-5 necessity)",
+        "ISO 27001 A.5.34"
+      ]
+    },
+    {
+      "id": "PII-019",
+      "severity": "Medium",
+      "type": "RETENTION_EXCEEDED",
+      "path": "app_logs/onboarding-api-2026-03-02.log",
+      "register": "LOG-01",
+      "categories": [
+        "DOB",
+        "EMAIL",
+        "PHONE",
+        "IP_ADDRESS"
+      ],
+      "count": 6,
+      "detail": "EXPIRED 2026-05-31 (168 days ago); clock starts at 2026-03-02 (file name)",
+      "examples": [],
+      "action": "Destroy, erase or anonymise the location after a legal-hold check, and record the destruction. Fix the process that should have deleted it (lifecycle rule, log rotation, archive purge).",
+      "references": [
+        "PIPEDA 4.5.3 (destroy, erase or anonymise)",
+        "GDPR Art. 5(1)(e) storage limitation",
+        "Quebec Law 25 (s.23)",
+        "ISO 27001 A.8.10"
+      ]
+    },
+    {
+      "id": "PII-020",
+      "severity": "Medium",
+      "type": "COVERAGE_GAP",
+      "path": "archive/payroll_2018.zip!t4_slips_2018.csv",
+      "register": "",
+      "categories": [],
+      "count": 0,
+      "detail": "encrypted archive member; cannot be inventoried. Encrypted is not the same as absent: record it and its key owner",
+      "examples": [],
+      "action": "Inventory it by other means (decrypt under the key owner's supervision, or export to text) and record the location in the register either way.",
+      "references": [
+        "PIPEDA 4.1 / 4.7",
+        "GDPR Art. 30",
+        "NIST CSF 2.0 ID.AM-07"
+      ]
+    },
+    {
+      "id": "PII-021",
+      "severity": "Medium",
+      "type": "REGISTER_INCOMPLETE",
+      "path": "shared/*",
+      "register": "SHR-01",
+      "categories": [],
+      "count": 0,
+      "detail": "SHR-01: no accountable owner",
+      "examples": [],
+      "action": "Complete the entry: every location of personal information needs an accountable owner and purpose.",
+      "references": [
+        "PIPEDA 4.1.4",
+        "GDPR Art. 30(1)",
+        "ISO 27001 A.5.9"
+      ]
+    },
+    {
+      "id": "PII-022",
+      "severity": "Medium",
+      "type": "REGISTER_NO_RETENTION",
+      "path": "marketing/newsletter*",
+      "register": "MKT-01",
+      "categories": [],
+      "count": 0,
+      "detail": "MKT-01: retention is 'indefinite'",
+      "examples": [],
+      "action": "Set a maximum retention period and the event that starts it; 'indefinite' is not a retention period.",
+      "references": [
+        "PIPEDA 4.5.2 (minimum and maximum retention)",
+        "GDPR Art. 30(1)(f)"
+      ]
+    },
+    {
+      "id": "PII-023",
+      "severity": "Low",
+      "type": "OUT_OF_PURPOSE",
+      "path": "app_logs/onboarding-api-2026-03-02.log",
+      "register": "LOG-01",
+      "categories": [
+        "EMAIL"
+      ],
+      "count": 2,
+      "detail": "2 email address value(s); register LOG-01 ('Application security and troubleshooting logs') does not allow EMAIL (all in test/fictional ranges: confirm they are not real before closing)",
+      "examples": [
+        "l***@example.com",
+        "m***@example.com"
+      ],
+      "action": "Stop writing email addresss to logs: mask at the logger (`pii_scan redact` shows the output), then purge rotated files, the SIEM and log archives.",
+      "references": [
+        "PIPEDA 4.2 / 4.4 / 4.5 (purposes, limiting collection and use)",
+        "GDPR Art. 5(1)(b)-(c)",
+        "Quebec Law 25 (s.4-5 necessity)",
+        "ISO 27001 A.5.34"
+      ]
+    },
+    {
+      "id": "PII-024",
+      "severity": "Low",
+      "type": "OUT_OF_PURPOSE",
+      "path": "app_logs/onboarding-api-2026-03-02.log",
+      "register": "LOG-01",
+      "categories": [
+        "PHONE"
+      ],
+      "count": 2,
+      "detail": "2 phone number value(s); register LOG-01 ('Application security and troubleshooting logs') does not allow PHONE (all in test/fictional ranges: confirm they are not real before closing)",
+      "examples": [
+        "(***) ***-0157",
+        "(***) ***-0193"
+      ],
+      "action": "Stop writing phone numbers to logs: mask at the logger (`pii_scan redact` shows the output), then purge rotated files, the SIEM and log archives.",
+      "references": [
+        "PIPEDA 4.2 / 4.4 / 4.5 (purposes, limiting collection and use)",
+        "GDPR Art. 5(1)(b)-(c)",
+        "Quebec Law 25 (s.4-5 necessity)",
+        "ISO 27001 A.5.34"
+      ]
+    },
+    {
+      "id": "PII-025",
+      "severity": "Low",
+      "type": "OUT_OF_PURPOSE",
+      "path": "app_logs/onboarding-api.log",
+      "register": "LOG-01",
+      "categories": [
+        "EMAIL"
+      ],
+      "count": 2,
+      "detail": "2 email address value(s); register LOG-01 ('Application security and troubleshooting logs') does not allow EMAIL (all in test/fictional ranges: confirm they are not real before closing)",
+      "examples": [
+        "t***@example.com",
+        "a***@example.com"
+      ],
+      "action": "Stop writing email addresss to logs: mask at the logger (`pii_scan redact` shows the output), then purge rotated files, the SIEM and log archives.",
+      "references": [
+        "PIPEDA 4.2 / 4.4 / 4.5 (purposes, limiting collection and use)",
+        "GDPR Art. 5(1)(b)-(c)",
+        "Quebec Law 25 (s.4-5 necessity)",
+        "ISO 27001 A.5.34"
+      ]
+    },
+    {
+      "id": "PII-026",
+      "severity": "Low",
+      "type": "OUT_OF_PURPOSE",
+      "path": "app_logs/onboarding-api.log",
+      "register": "LOG-01",
+      "categories": [
+        "PHONE"
+      ],
+      "count": 2,
+      "detail": "2 phone number value(s); register LOG-01 ('Application security and troubleshooting logs') does not allow PHONE (all in test/fictional ranges: confirm they are not real before closing)",
+      "examples": [
+        "(***) ***-0176",
+        "(***) ***-0184"
+      ],
+      "action": "Stop writing phone numbers to logs: mask at the logger (`pii_scan redact` shows the output), then purge rotated files, the SIEM and log archives.",
+      "references": [
+        "PIPEDA 4.2 / 4.4 / 4.5 (purposes, limiting collection and use)",
+        "GDPR Art. 5(1)(b)-(c)",
+        "Quebec Law 25 (s.4-5 necessity)",
+        "ISO 27001 A.5.34"
+      ]
+    },
+    {
+      "id": "PII-027",
+      "severity": "Low",
+      "type": "REGISTER_UNUSED",
+      "path": "tokenization/*",
+      "register": "TOK-01",
+      "categories": [],
+      "count": 0,
+      "detail": "TOK-01: matched no scanned location",
+      "examples": [],
+      "action": "Remove or correct the entry so the register describes where data actually lives.",
+      "references": [
+        "GDPR Art. 30 (accuracy of the record)"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "path": "archive/payroll_2018.zip!t4_slips_2018.csv",
+      "reason": "encrypted archive member; cannot be inventoried. Encrypted is not the same as absent: record it and its key owner"
+    }
+  ]
+}

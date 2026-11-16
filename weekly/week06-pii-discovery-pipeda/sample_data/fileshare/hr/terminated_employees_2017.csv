@@ -1,0 +1,7 @@
+employee_id,first_name,last_name,sin,date_of_birth,personal_email,mobile,postal_code,hire_date,termination_date
+E0701,Leila,Sharma,087 679 288,1970-10-11,leila.sharma57@example.com,204-555-0143,M5V 3L9,2012-03-01,2016-02-29
+E0702,Amara,Dubois,009 593 252,1989-05-10,amara.dubois13@example.com,416-555-0131,R3C 0V8,2012-03-01,2016-11-30
+E0703,Kwame,Osei,087 175 188,1978-04-17,kwame.osei22@example.com,647-555-0151,K2G 1V8,2012-03-01,2017-05-31
+E0704,Hannah,Sharma,013 250 337,1980-01-24,hannah.sharma17@example.com,613-555-0118,B3H 4R2,2012-03-01,2017-08-18
+E0705,Rahim,Wilson,013 943 113,1993-05-25,rahim.wilson50@example.com,604-555-0119,T2P 2M5,2012-03-01,2017-12-22
+E0706,Wei,Leblanc,073 851 230,1988-07-19,wei.leblanc82@example.com,204-555-0119,M6K 2Z1,2012-03-01,2020-01-10

@@ -1,0 +1,11 @@
+employee_id,first_name,last_name,sin,date_of_birth,personal_email,mobile,postal_code,hire_date,termination_date
+E1001,Sofia,Tremblay,079 252 730,1971-01-08,sofia.tremblay67@example.com,905-555-0119,M4C 1B5,2018-08-15,
+E1002,Mei,Haddad,055 257 521,1999-01-20,mei.haddad55@example.com,416-555-0146,R3C 0V8,2014-06-15,
+E1003,Nadia,Iqbal,056 513 104,1991-11-04,nadia.iqbal57@example.com,403-555-0144,K2G 1V8,2018-02-15,
+E1004,Aisha,Nguyen,014 949 507,1966-05-05,aisha.nguyen40@example.com,514-555-0181,K1P 5J9,2019-03-15,
+E1005,Tariq,Hossain,088 258 512,1997-08-12,tariq.hossain78@example.com,514-555-0169,M6K 2Z1,2011-07-15,
+E1006,Noor,Nguyen,006 722 334,2000-05-25,noor.nguyen53@example.com,416-555-0154,M4C 1B5,2014-04-15,
+E1007,Wei,Kim,001 818 392,1980-10-01,wei.kim33@example.com,905-555-0155,B3H 4R2,2022-06-15,2023-04-28
+E1008,Olivia,Nguyen,026 970 533,1972-12-28,olivia.nguyen4@example.com,902-555-0115,B3H 4R2,2015-04-15,2021-09-30
+E1009,Isabella,Lavoie,095 709 366,1981-01-16,isabella.lavoie43@example.com,647-555-0157,V6B 4Y8,2020-04-15,2018-06-15
+E1010,Priya,Okafor,034 145 425,1976-02-12,priya.okafor22@example.com,514-555-0108,B3H 4R2,2013-08-15,

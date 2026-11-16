@@ -1,0 +1,7 @@
+Vendor: Lakeview Dental Inc., BN 123456782 RT0001, GST/HST registered.
+Purchase order 987654321 approved; SKU 123-456-780 x 40 units.
+Release date 2024-05-01 (no birthday here). Build v10.2.3.4 deployed to 127.0.0.1.
+ISBN 978-0-306-40615-7; tracking 1Z999AA10123456784; invoice INV-2026-1115-0042.
+Questions: support@harbourline.example or privacy@harbourline.example (role mailboxes).
+Branch code M5V3L9X and product code K1A-0B1-Z are not postal codes; neither is 'a1a 1a1'.
+Netmask 255.255.255.0; multicast 239.1.1.1; sin(x) = 0.479 for x = 0.5.

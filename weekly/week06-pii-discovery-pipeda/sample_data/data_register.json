@@ -1,0 +1,141 @@
+{
+  "organisation": "Harbourline Credit Union (fictional)",
+  "as_of": "2026-11-15",
+  "locations": [
+    {
+      "id": "HR-01",
+      "path": "hr/*",
+      "purpose": "Employment and payroll administration",
+      "owner": "Director, People & Culture",
+      "legal_basis": "Employment contract; CRA payroll reporting",
+      "allowed": [
+        "NAME",
+        "SIN",
+        "DOB",
+        "EMAIL",
+        "PHONE",
+        "POSTAL_CODE"
+      ],
+      "retain": "7y",
+      "retain_min": "6y",
+      "trigger_field": "termination_date"
+    },
+    {
+      "id": "KYC-01",
+      "path": "kyc/*",
+      "purpose": "FINTRAC client identification (PCMLTFR)",
+      "owner": "Chief AML Officer",
+      "legal_basis": "PCMLTFA / PCMLTFR legal obligation",
+      "allowed": [
+        "NAME",
+        "DOB",
+        "POSTAL_CODE",
+        "PHONE",
+        "EMAIL",
+        "PASSPORT"
+      ],
+      "retain": "5y",
+      "retain_min": "5y",
+      "trigger_field": "account_closed"
+    },
+    {
+      "id": "SUP-01",
+      "path": "support/*",
+      "purpose": "Member support case handling",
+      "owner": "Head of Member Experience",
+      "legal_basis": "Contract (member agreement)",
+      "allowed": [
+        "NAME",
+        "EMAIL",
+        "PHONE",
+        "POSTAL_CODE"
+      ],
+      "retain": "2y"
+    },
+    {
+      "id": "LOG-01",
+      "path": "app_logs/*",
+      "purpose": "Application security and troubleshooting logs",
+      "owner": "Manager, Platform Engineering",
+      "legal_basis": "Legitimate interest (security)",
+      "allowed": [
+        "IP_ADDRESS"
+      ],
+      "retain": "90d"
+    },
+    {
+      "id": "MKT-01",
+      "path": "marketing/newsletter*",
+      "purpose": "Newsletter (express consent, CASL)",
+      "owner": "Marketing Director",
+      "legal_basis": "Express consent",
+      "allowed": [
+        "EMAIL",
+        "NAME",
+        "POSTAL_CODE"
+      ],
+      "retain": "indefinite"
+    },
+    {
+      "id": "MKT-02",
+      "path": "marketing/contest*",
+      "purpose": "Promotional contest (adults 18+ only)",
+      "owner": "Marketing Director",
+      "legal_basis": "Consent; contest rules",
+      "allowed": [
+        "NAME",
+        "EMAIL",
+        "DOB",
+        "POSTAL_CODE"
+      ],
+      "retain": "1y"
+    },
+    {
+      "id": "ANL-01",
+      "path": "analytics/*",
+      "purpose": "Member analytics on de-identified data",
+      "owner": "Head of Data & Analytics",
+      "legal_basis": "De-identified (outside PIPEDA consent)",
+      "allowed": [],
+      "retain": "3y",
+      "deidentified": true
+    },
+    {
+      "id": "ARC-01",
+      "path": "archive/payroll_*",
+      "purpose": "Payroll records archive",
+      "owner": "Payroll Manager",
+      "legal_basis": "CRA record keeping (6 years)",
+      "allowed": [
+        "NAME",
+        "SIN"
+      ],
+      "retain": "7y",
+      "retain_min": "6y"
+    },
+    {
+      "id": "SHR-01",
+      "path": "shared/*",
+      "purpose": "Team collaboration documents",
+      "owner": "",
+      "legal_basis": "",
+      "allowed": [
+        "NAME",
+        "EMAIL",
+        "PHONE"
+      ],
+      "retain": "3y"
+    },
+    {
+      "id": "TOK-01",
+      "path": "tokenization/*",
+      "purpose": "Token vault exports",
+      "owner": "Manager, Platform Engineering",
+      "legal_basis": "Contract",
+      "allowed": [
+        "NAME"
+      ],
+      "retain": "1y"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+member_id,full_name,date_of_birth,postal_code,phone,email,id_type,passport_no,sin,account_opened,account_closed
+M-190001,Olivia Morales,1968-02-10,M4C 1B5,403-555-0163,olivia.morales62@example.org,passport,ZZ214962,,2019-05-17,
+M-190002,Liam Leblanc,1988-06-21,R3C 0V8,905-555-0147,liam.leblanc67@example.org,drivers_licence,,002 016 707,2019-06-21,2020-03-31
+M-190003,Farhan Hossain,1958-11-03,B3H 4R2,902-555-0106,farhan.hossain32@example.org,passport,ZZ472721,080 741 085,2019-04-23,2020-10-15
+M-190004,Mei Nguyen,1976-03-10,K2G 1V8,905-555-0156,mei.nguyen15@example.org,drivers_licence,,,2019-04-19,2021-06-30
+M-190005,Mei Mensah,1999-03-09,R3C 0V8,403-555-0177,mei.mensah76@example.org,passport,ZZ194280,,2019-06-21,2022-08-31
+M-190006,Tariq Morales,1957-10-24,M6K 2Z1,403-555-0156,tariq.morales13@example.org,drivers_licence,,067 632 802,2019-04-22,
+M-190007,Amara Okafor,1994-03-07,H3B 2Y5,514-555-0198,amara.okafor57@example.org,passport,ZZ690265,,2019-04-13,2024-01-31
+M-190008,Rahim Lavoie,1972-10-27,V6B 4Y8,416-555-0170,rahim.lavoie29@example.org,drivers_licence,,,2019-04-17,2019-12-31

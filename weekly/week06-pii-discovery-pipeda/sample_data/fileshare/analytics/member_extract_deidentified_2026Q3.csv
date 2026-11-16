@@ -1,0 +1,13 @@
+member_key,dob,postal_code,gender,product,balance_band,contact_email
+mk_1cd98a8b92,1986-06-17,M4C 1B5,F,TFSA,25-100k,
+mk_8f1ae54b5c,1971-03-06,B3H 4R2,F,TFSA,25-100k,
+mk_ee2fb3c202,1953-12-10,V6B 4Y8,X,RRSP,25-100k,
+mk_5d72c3cb08,1950-11-20,M5V 3L9,M,TFSA,25-100k,lucas.mensah32@example.com
+mk_7b0547e2fc,1990-06-24,R3C 0V8,F,RRSP,<5k,
+mk_e474e1a4f6,1987-03-02,K1P 5J9,X,chequing,25-100k,
+mk_577e42494f,1995-03-04,H2X 1Y4,X,RRSP,5-25k,
+mk_812969eceb,1975-07-10,M6K 2Z1,F,TFSA,5-25k,
+mk_e99067bced,1975-11-10,M6K 2Z1,X,chequing,<5k,arjun.leblanc16@example.com
+mk_0910364054,1967-06-19,M4C 1B5,X,RRSP,<5k,
+mk_b99b6bad94,1970-06-07,M6K 2Z1,M,chequing,25-100k,
+mk_87f82aaf59,2002-08-21,M4C 1B5,X,chequing,25-100k,

@@ -1,0 +1,50 @@
+{
+  "export": "helpdesk",
+  "tickets": [
+    {
+      "ticket_id": "HL-58211",
+      "created": "2026-10-05T10:11:00Z",
+      "customer_name": "Isabella Bouchard",
+      "customer_email": "isabella.bouchard65@example.com",
+      "subject": "Can't log in",
+      "body": "Hi, locked out again. My SIN is 028 172 088 if you need to verify me. Thanks, Priya",
+      "assignee": "support@harbourline.example"
+    },
+    {
+      "ticket_id": "HL-58212",
+      "created": "2026-10-10T10:12:00Z",
+      "customer_name": "Olivia Petrov",
+      "customer_email": "olivia.petrov70@example.com",
+      "subject": "Address change",
+      "body": "Moving to K2G 1V8. Please update. Call me at 403-555-0116.",
+      "assignee": "support@harbourline.example"
+    },
+    {
+      "ticket_id": "HL-58213",
+      "created": "2026-10-15T10:13:00Z",
+      "customer_name": "Gabrielle Sharma",
+      "customer_email": "gabrielle.sharma93@example.com",
+      "subject": "Mortgage pre-approval",
+      "body": "Attaching my info: DOB 1979-07-21, SIN 009884511, employer Lakeview Dental.",
+      "assignee": "support@harbourline.example"
+    },
+    {
+      "ticket_id": "HL-58214",
+      "created": "2026-10-20T10:14:00Z",
+      "customer_name": "Noor Okafor",
+      "customer_email": "noor.okafor77@example.com",
+      "subject": "Card replacement",
+      "body": "Lost my debit card, please send a new one.",
+      "assignee": "support@harbourline.example"
+    },
+    {
+      "ticket_id": "HL-58215",
+      "created": "2026-10-25T10:15:00Z",
+      "customer_name": "Lucas Okafor",
+      "customer_email": "lucas.okafor38@example.com",
+      "subject": "Statement question",
+      "body": "Why was I charged a fee on Oct 3? Reach me at 204-555-0130.",
+      "assignee": "support@harbourline.example"
+    }
+  ]
+}

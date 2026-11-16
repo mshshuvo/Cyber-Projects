@@ -1,0 +1,10 @@
+2026-11-14T08:10:03Z INFO  onboarding-api POST /v1/applications 201 client_ip=198.51.100.127 ms=212
+2026-11-14T08:10:04Z DEBUG onboarding-api payload={"email":"tariq.sharma5@example.com","phone":"905-555-0176","dob":"1987-10-01","consent_marketing":true}
+2026-11-14T08:11:03Z INFO  onboarding-api POST /v1/applications 201 client_ip=203.0.113.73 ms=212
+2026-11-14T08:12:03Z INFO  onboarding-api POST /v1/applications 201 client_ip=198.51.100.93 ms=212
+2026-11-14T08:13:03Z INFO  onboarding-api POST /v1/applications 201 client_ip=203.0.113.15 ms=212
+2026-11-14T08:13:04Z DEBUG onboarding-api payload={"email":"amara.kim60@example.com","phone":"416-555-0184","dob":"1998-09-27","consent_marketing":true}
+2026-11-14T08:14:03Z INFO  onboarding-api POST /v1/applications 201 client_ip=198.51.100.223 ms=212
+2026-11-14T08:15:03Z INFO  onboarding-api POST /v1/applications 201 client_ip=203.0.113.247 ms=212
+2026-11-14T09:02:41Z WARN  onboarding-api validation failed field=sin value=026 595 173 client_ip=203.0.113.77 reason=checksum
+2026-11-14T09:05:00Z INFO  onboarding-api healthcheck ok build=v10.2.3.4 uptime=86400
