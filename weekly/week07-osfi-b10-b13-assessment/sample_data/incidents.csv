@@ -1,0 +1,6 @@
+id,title,third_party_id,occurred_at,vendor_notified_at,reportable,determined_at,reported_to_osfi_at
+INC-2026-031,Core banking end-of-day batch outage,TP-01,2026-03-14T02:10,2026-03-14T09:40,Y,2026-03-14T11:00,2026-03-14T20:30
+INC-2026-047,Ransomware at managed SOC analytics subcontractor,TP-04,2026-06-02T22:00,2026-06-05T16:00,Y,2026-06-06T10:00,2026-06-07T15:30
+INC-2026-058,Credential stuffing against online banking,,2026-08-19T13:00,,Y,2026-08-19T18:00,2026-08-20T09:00
+INC-2026-066,Misdirected client statement batch,TP-06,2026-09-08T08:00,2026-09-10T12:00,N,,
+INC-2026-071,Document exposure at e-signature provider,TP-15,2026-10-03T09:00,2026-10-04T10:00,Y,2026-10-08T16:00,

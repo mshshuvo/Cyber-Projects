@@ -1,0 +1,48 @@
+question_id,rating,evidence,owner,last_tested,comment,reference,weight,requires_testing,question,expected_evidence
+B13-01,,,,,,"OSFI B-13 s.1.1, P1",3,no,"Senior officers are assigned accountability for technology and cyber risk, with clear roles across the three lines.","Board/committee-approved mandate, RACI, org chart"
+B13-02,,,,,,"OSFI B-13 s.1.1, P1",2,no,Second-line oversight of technology and cyber risk is independent and has adequate skills and resources.,"2LoD charter, staffing and skills assessment"
+B13-03,,,,,,"OSFI B-13 s.1.2, P2",2,no,A technology and cyber strategy is aligned to the business strategy and reviewed periodically.,"Approved strategy, review minutes"
+B13-04,,,,,,"OSFI B-13 s.1.3, P3",3,no,A technology and cyber risk management framework defines risk appetite with measurable indicators and thresholds.,"RMF document, risk appetite statement, KRI definitions"
+B13-05,,,,,,"OSFI B-13 s.1.3, P3",2,no,Technology and cyber risk posture is reported to senior management and the board against appetite.,Last four quarterly risk reports
+B13-06,,,,,,"OSFI B-13 s.2.1, P4",1,no,"An architecture framework sets principles for scalability, resilience and security of the technology estate.","Architecture standards, design review records"
+B13-07,,,,,,"OSFI B-13 s.2.2, P5",3,no,"The technology asset inventory is complete, includes third-party assets, and classifies criticality.","CMDB extract, reconciliation results"
+B13-08,,,,,,"OSFI B-13 s.2.2, P5",2,no,End-of-life and legacy technology is tracked with risk assessments and remediation or retirement plans.,"EOL register, risk acceptances"
+B13-09,,,,,,"OSFI B-13 s.2.3, P6",1,no,Technology projects apply governance with risk assessment at defined gates.,"Project methodology, gate approvals"
+B13-10,,,,,,"OSFI B-13 s.2.4, P7",2,no,The SDLC embeds security requirements and testing; acquired systems are risk assessed before use.,"SDLC standard, SAST/DAST results, vendor software assessments"
+B13-11,,,,,,"OSFI B-13 s.2.5, P8",2,no,"Change and release management enforces approval, segregation of duties, testing and rollback.","Change policy, sample of approved changes"
+B13-12,,,,,,"OSFI B-13 s.2.6, P9",3,no,Patches are applied within risk-based timelines and compliance is tracked and reported.,"Patch standard, SLA compliance report"
+B13-13,,,,,,"OSFI B-13 s.2.7, P10",3,no,"Incident and problem management covers triage, severity, escalation and root-cause analysis.","Incident procedure, sample of major incidents and RCAs"
+B13-14,,,,,,"OSFI B-13 s.2.7.2, P10",2,yes,Notification triggers are defined and incident processes are tested periodically with third parties.,Joint exercise reports with key providers
+B13-15,,,,,,"OSFI B-13 s.2.8, P11",1,no,"Service levels and capacity are defined, monitored and reported for critical services.","SLA dashboards, capacity plans"
+B13-16,,,,,,"OSFI B-13 s.2.9.1, P12",3,no,An enterprise disaster recovery programme sets recovery objectives aligned with business continuity tolerances.,"EDRP, BIA-derived RTO/RPO"
+B13-17,,,,,,"OSFI B-13 s.2.9.3, P13",3,yes,"DR is tested against severe but plausible scenarios, including critical third-party technologies.","DR test reports, issues log"
+B13-18,,,,,,"OSFI B-13 s.2.9.1, P12",3,yes,Backups follow a standard with protected copies and periodic restore testing.,"Backup standard, restore test evidence"
+B13-19,,,,,,"OSFI B-13 s.3.1, P14",2,yes,Vulnerability assessments and penetration or scenario-based testing are performed and scaled to risk.,"Test plans, reports, remediation tracking"
+B13-20,,,,,,"OSFI B-13 s.3.1, P14",1,no,Threat intelligence informs threat assessments and control priorities.,"Threat profile, intel feed usage"
+B13-21,,,,,,"OSFI B-13 s.3.2, P15",3,no,"Identity and access management enforces least privilege and MFA, including privileged, remote and third-party access.","IAM standard, access reviews, MFA coverage report"
+B13-22,,,,,,"OSFI B-13 s.3.2, P15",2,no,"Secure configuration baselines are defined and monitored, including for third-party managed systems.","Baselines, compliance scans"
+B13-23,,,,,,"OSFI B-13 s.3.2, P15",2,no,"Data is protected by classification, encryption and key management proportionate to sensitivity.","Data classification standard, key management procedure"
+B13-24,,,,,,"OSFI B-13 s.3.2, P15",2,no,Networks are segmented with layered preventive controls.,"Network diagrams, firewall rule reviews"
+B13-25,,,,,,"OSFI B-13 s.3.3, P16",3,no,"Security events are logged and monitored continuously, with alert triage and escalation.","SIEM coverage, use-case library, SOC metrics"
+B13-26,,,,,,"OSFI B-13 s.3.4, P17",3,yes,Cyber incident response playbooks and a cyber incident taxonomy exist and are exercised.,"Playbooks, tabletop reports"
+B13-27,,,,,,"OSFI B-13 s.3.4 / A.4, P17",3,no,"Reportable incidents, including those at third parties, are reported to OSFI per the Technology and Cyber Security Incident Reporting Advisory (within 24 hours of determination).","Reporting procedure, log of OSFI reports with timestamps"
+B13-28,,,,,,"OSFI B-13 s.3.4, P17",1,no,Post-incident reviews capture lessons learned and drive control improvements.,"PIR reports, action tracking"
+B10-01,,,,,,"OSFI B-10 s.1.1, P1",3,no,The board and senior management accept that the FRFI remains accountable for risks of all third-party arrangements.,"TPRM policy statement, board minutes"
+B10-02,,,,,,"OSFI B-10 s.1.2, P2",3,no,"A third-party risk management framework is approved, with policies, roles and risk appetite.","TPRMF, approval record"
+B10-03,,,,,,"OSFI B-10 s.1.2.2, P2",3,no,"An inventory of third-party arrangements is maintained, delineated by risk and criticality.",Third-party register extract
+B10-04,,,,,,OSFI B-10 s.2.1,3,no,"A documented risk-based approach tiers arrangements using criticality factors (severity, substitutability, support for critical operations, exit impact).","Tiering methodology, completed tiering records"
+B10-05,,,,,,"OSFI B-10 s.2.2.1, P3",2,no,Risk assessments are performed before entering an arrangement and periodically thereafter.,Risk assessments for a sample of arrangements
+B10-06,,,,,,"OSFI B-10 s.2.2.2, P4",2,no,Due diligence is performed before contracting and refreshed on a risk-based cycle (Annex 1 factors).,"Due diligence files, refresh schedule"
+B10-07,,,,,,OSFI B-10 s.2.2.3,2,no,"Concentration risk is assessed at supplier, subcontractor and geographic level.",Concentration analysis
+B10-08,,,,,,"OSFI B-10 s.2.2.4, P5",2,no,Subcontracting is identified before entry and subcontractors of critical services are assessed.,"Subcontractor lists, assessments, notification clauses"
+B10-09,,,,,,"OSFI B-10 s.2.3.1, P6",3,no,Written agreements cover the Annex 2 provisions proportionate to risk and criticality.,Contract clause review
+B10-10,,,,,,"OSFI B-10 s.2.3.2, P7",3,no,"Arrangements set data security requirements protecting confidentiality, integrity and availability.","Security schedules, assurance reports"
+B10-11,,,,,,"OSFI B-10 s.2.3.3, P8",2,no,Agreements give timely access to information and audit rights for the FRFI and OSFI.,"Audit clauses, SOC reports received"
+B10-12,,,,,,"OSFI B-10 s.2.3.4, P9",2,yes,"Third parties maintain tested BCP/DR, and the FRFI reviews or participates in the tests.",Provider BCP test results
+B10-13,,,,,,OSFI B-10 s.2.3.5,3,yes,"Exit plans exist for critical arrangements, covering stressed and non-stressed exits, and are reviewed.",Exit plans and test or walkthrough records
+B10-14,,,,,,"OSFI B-10 s.2.4.1, P10",2,no,Third-party performance and risk are monitored against metrics and reported.,"Monitoring reports, KPI/KRI packs"
+B10-15,,,,,,"OSFI B-10 s.2.4.2, P11",3,no,Incident processes with third parties ensure prompt notification to the FRFI.,"Notification clauses, incident records"
+B10-16,,,,,,OSFI B-10 s.3,1,no,"Special arrangements (standardized contracts, no written contract, external auditor) are risk assessed with compensating controls.","Risk acceptances, compensating control records"
+B10-17,,,,,,OSFI B-10 s.4.1,2,no,Technology and cyber roles and responsibilities are defined with each provider (shared responsibility).,Shared responsibility matrices
+B10-18,,,,,,OSFI B-10 s.4.3,2,no,Cloud arrangements meet cloud-specific requirements such as data protection and key management.,"Cloud security assessments, key management design"
+B10-19,,,,,,OSFI B-10 s.4.4,1,no,Cloud portability is assessed for critical cloud arrangements.,"Portability assessment, multi-cloud or exit analysis"

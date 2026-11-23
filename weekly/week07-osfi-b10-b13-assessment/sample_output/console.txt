@@ -1,0 +1,48 @@
+OSFI B-10 / B-13 self-assessment: Ridgeview Trust Company (fictional)  (as of 2026-11-22)
+========================================================================================================
+Questions: 47 (2 N/A)   Target maturity: 3 (Established)
+Ratings lowered on validation: 16 (no evidence, untested, or contradicted by the register/incidents)
+Third-party arrangements: 13  (Critical 4, High 5, Medium 2, Low 2)   Incidents reviewed: 5
+Findings: 77  (Critical 1, High 27, Medium 36, Low 13)   Actions: 77  (P1 1, P2 27, P3 36, P4 13)
+
+Maturity scores (weighted; self-assessed vs evidence-validated)
+  B-10                                                 self  73.8%  validated  57.6%  ############........
+  B-13                                                 self  71.7%  validated  63.9%  #############.......
+    B-10 1 Governance                                  self  91.7%  validated  75.0%  ###############.....
+    B-10 2 Management of third-party risk              self  71.6%  validated  54.3%  ###########.........
+    B-10 3 Special arrangements                        self   n/a   validated   n/a   
+    B-10 4 Technology and cyber risk in third-party a… self  55.0%  validated  45.0%  #########...........
+    B-13 1 Governance and risk management              self  81.2%  validated  81.2%  ################....
+    B-13 2 Technology operations and resilience        self  68.5%  validated  58.3%  ############........
+    B-13 3 Cyber security                              self  70.5%  validated  61.4%  ############........
+
+Third-party arrangements by tier (B-10 s.2.1)
+  ID     Tier      Pts  Provider                      Service                         Findings
+  TP-01  Critical  15   LedgerCore Banking Systems    Core banking platform (SaaS)    4 H, 3 M
+  TP-02  Critical  13   Quillstone Card Processing    Card issuing and authorization  -
+  TP-03  Critical  11   PayRelay Networks             EFT and debit payment switchi…  3 H, 1 M
+  TP-11  Critical  11   Tidewater Data Centres        Colocation for the secondary …  1 H
+  TP-04  High      10   Cobalt Managed SOC            24x7 managed detection and re…  1 H, 3 M
+  TP-13  High      10   Vantage Workspace             Email, collaboration and file…  1 M
+  TP-09  High      9    Orchid Conversational AI      Client-facing virtual assista…  2 H, 5 M
+  TP-05  High      8    Aurora KYC Data               Identity verification for cli…  3 H, 4 M
+  TP-08  High      8    Meridian Contact Centre       Outsourced client contact cen…  1 H
+  TP-07  Medium    7    Brightline HR Cloud           HRIS and payroll                -
+  TP-06  Medium    6    Fernhill Print & Mail         Client statement printing and…  4 M, 1 L
+  TP-10  Low       4    Sablewood Legal LLP           External legal counsel          -
+  ... 1 more in report.md
+
+Top findings
+  [Critical] OSFI_NOT_REPORTED          INC-2026-071   Document exposure at e-signature provider: marked reportable with no OSFI report recorded
+  [High    ] OSFI_REPORT_LATE           INC-2026-047   Ransomware at managed SOC analytics subcontractor: reported 29.5h after determination
+  [High    ] UNREGISTERED_THIRD_PARTY   INC-2026-071   Document exposure at e-signature provider: third party 'TP-15' is not in the third-party re…
+  [High    ] VENDOR_NOTICE_LATE         INC-2026-047   Ransomware at managed SOC analytics subcontractor: notified after 66.0h against a 48h contr…
+  [High    ] BCP_NOT_TESTED             TP-03          PayRelay Networks: last 2025-06-10 (17 months; cycle 12)
+  [High    ] CONCENTRATION_FOURTH_PARTY Tessellate Hosting Tessellate Hosting sits behind 3 Critical/High arrangements but hosts only 1 directly; 2 re…
+  [High    ] CONCENTRATION_PROVIDER     Nimbus Cloud   Nimbus Cloud underpins 4 Critical/High arrangements (4 direct hosting, 0 via subcontracting…
+  [High    ] CONTRACT_EXPIRED           TP-11          Tidewater Data Centres: contract ended 2026-09-30
+  [High    ] DUE_DILIGENCE_STALE        TP-01          LedgerCore Banking Systems: last 2025-09-15 (14 months; cycle 12)
+  [High    ] EXIT_PLAN_MISSING          TP-03          PayRelay Networks: Critical-tier arrangement (substitutability 4/5) has no exit plan
+  [High    ] FINANCIAL_HEALTH_WEAK      TP-08          Meridian Contact Centre: step-in and failure risk; confirm contingency and exit readiness
+  [High    ] NO_AUDIT_RIGHTS            TP-05          Aurora KYC Data: agreement gives the FRFI (and OSFI) no audit or information rights
+  ... 65 more in report.md / action_plan.csv

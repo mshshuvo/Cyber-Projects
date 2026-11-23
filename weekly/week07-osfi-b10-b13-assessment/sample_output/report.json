@@ -1,0 +1,2282 @@
+{
+  "institution": "Ridgeview Trust Company (fictional)",
+  "as_of": "2026-11-22",
+  "target": 3,
+  "summary": {
+    "findings": {
+      "Critical": 1,
+      "High": 27,
+      "Medium": 36,
+      "Low": 13
+    },
+    "tiers": {
+      "Critical": 4,
+      "High": 5,
+      "Medium": 2,
+      "Low": 2
+    },
+    "actions": 77,
+    "incidents": 5
+  },
+  "scores": {
+    "guideline": {
+      "B-13": {
+        "self_pct": 71.7,
+        "validated_pct": 63.9,
+        "answered": 27,
+        "na": 1
+      },
+      "B-10": {
+        "self_pct": 73.8,
+        "validated_pct": 57.6,
+        "answered": 18,
+        "na": 1
+      }
+    },
+    "area": {
+      "B-13 1 Governance and risk management": {
+        "self_pct": 81.2,
+        "validated_pct": 81.2,
+        "answered": 5,
+        "na": 0
+      },
+      "B-13 2 Technology operations and resilience": {
+        "self_pct": 68.5,
+        "validated_pct": 58.3,
+        "answered": 12,
+        "na": 1
+      },
+      "B-13 3 Cyber security": {
+        "self_pct": 70.5,
+        "validated_pct": 61.4,
+        "answered": 10,
+        "na": 0
+      },
+      "B-10 1 Governance": {
+        "self_pct": 91.7,
+        "validated_pct": 75.0,
+        "answered": 3,
+        "na": 0
+      },
+      "B-10 2 Management of third-party risk": {
+        "self_pct": 71.6,
+        "validated_pct": 54.3,
+        "answered": 12,
+        "na": 0
+      },
+      "B-10 3 Special arrangements": {
+        "self_pct": null,
+        "validated_pct": null,
+        "answered": 0,
+        "na": 1
+      },
+      "B-10 4 Technology and cyber risk in third-party arrangements": {
+        "self_pct": 55.0,
+        "validated_pct": 45.0,
+        "answered": 3,
+        "na": 0
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "B13-01",
+      "reference": "OSFI B-13 s.1.1, P1",
+      "weight": 3,
+      "self": 4,
+      "validated": 4,
+      "reasons": []
+    },
+    {
+      "id": "B13-02",
+      "reference": "OSFI B-13 s.1.1, P1",
+      "weight": 2,
+      "self": 3,
+      "validated": 3,
+      "reasons": []
+    },
+    {
+      "id": "B13-03",
+      "reference": "OSFI B-13 s.1.2, P2",
+      "weight": 2,
+      "self": 3,
+      "validated": 3,
+      "reasons": []
+    },
+    {
+      "id": "B13-04",
+      "reference": "OSFI B-13 s.1.3, P3",
+      "weight": 3,
+      "self": 3,
+      "validated": 3,
+      "reasons": []
+    },
+    {
+      "id": "B13-05",
+      "reference": "OSFI B-13 s.1.3, P3",
+      "weight": 2,
+      "self": 3,
+      "validated": 3,
+      "reasons": []
+    },
+    {
+      "id": "B13-06",
+      "reference": "OSFI B-13 s.2.1, P4",
+      "weight": 1,
+      "self": 2,
+      "validated": 2,
+      "reasons": []
+    },
+    {
+      "id": "B13-07",
+      "reference": "OSFI B-13 s.2.2, P5",
+      "weight": 3,
+      "self": 3,
+      "validated": 2,
+      "reasons": [
+        "no evidence referenced"
+      ]
+    },
+    {
+      "id": "B13-08",
+      "reference": "OSFI B-13 s.2.2, P5",
+      "weight": 2,
+      "self": null,
+      "validated": null,
+      "reasons": []
+    },
+    {
+      "id": "B13-09",
+      "reference": "OSFI B-13 s.2.3, P6",
+      "weight": 1,
+      "self": 0,
+      "validated": 0,
+      "reasons": [
+        "no response recorded (scored 0)"
+      ]
+    },
+    {
+      "id": "B13-10",
+      "reference": "OSFI B-13 s.2.4, P7",
+      "weight": 2,
+      "self": 2,
+      "validated": 2,
+      "reasons": []
+    },
+    {
+      "id": "B13-11",
+      "reference": "OSFI B-13 s.2.5, P8",
+      "weight": 2,
+      "self": 3,
+      "validated": 3,
+      "reasons": []
+    },
+    {
+      "id": "B13-12",
+      "reference": "OSFI B-13 s.2.6, P9",
+      "weight": 3,
+      "self": 3,
+      "validated": 3,
+      "reasons": []
+    },
+    {
+      "id": "B13-13",
+      "reference": "OSFI B-13 s.2.7, P10",
+      "weight": 3,
+      "self": 3,
+      "validated": 3,
+      "reasons": []
+    },
+    {
+      "id": "B13-14",
+      "reference": "OSFI B-13 s.2.7.2, P10",
+      "weight": 2,
+      "self": 3,
+      "validated": 2,
+      "reasons": [
+        "contradicted by VENDOR_NOTICE_LATE INC-2026-047, VENDOR_NOTICE_LATE INC-2026-066, VENDOR_NOTICE_LATE INC-2026-071"
+      ]
+    },
+    {
+      "id": "B13-15",
+      "reference": "OSFI B-13 s.2.8, P11",
+      "weight": 1,
+      "self": 2,
+      "validated": 2,
+      "reasons": []
+    },
+    {
+      "id": "B13-16",
+      "reference": "OSFI B-13 s.2.9.1, P12",
+      "weight": 3,
+      "self": 3,
+      "validated": 3,
+      "reasons": []
+    },
+    {
+      "id": "B13-17",
+      "reference": "OSFI B-13 s.2.9.3, P13",
+      "weight": 3,
+      "self": 3,
+      "validated": 2,
+      "reasons": [
+        "contradicted by BCP_NOT_TESTED TP-03, BCP_NOT_TESTED TP-04, BCP_NOT_TESTED TP-09"
+      ]
+    },
+    {
+      "id": "B13-18",
+      "reference": "OSFI B-13 s.2.9.1, P12",
+      "weight": 3,
+      "self": 3,
+      "validated": 2,
+      "reasons": [
+        "last tested 2025-04-11 (over 12 months)"
+      ]
+    },
+    {
+      "id": "B13-19",
+      "reference": "OSFI B-13 s.3.1, P14",
+      "weight": 2,
+      "self": 3,
+      "validated": 3,
+      "reasons": []
+    },
+    {
+      "id": "B13-20",
+      "reference": "OSFI B-13 s.3.1, P14",
+      "weight": 1,
+      "self": 2,
+      "validated": 2,
+      "reasons": []
+    },
+    {
+      "id": "B13-21",
+      "reference": "OSFI B-13 s.3.2, P15",
+      "weight": 3,
+      "self": 2,
+      "validated": 2,
+      "reasons": []
+    },
+    {
+      "id": "B13-22",
+      "reference": "OSFI B-13 s.3.2, P15",
+      "weight": 2,
+      "self": 2,
+      "validated": 2,
+      "reasons": []
+    },
+    {
+      "id": "B13-23",
+      "reference": "OSFI B-13 s.3.2, P15",
+      "weight": 2,
+      "self": 3,
+      "validated": 2,
+      "reasons": [
+        "contradicted by CLOUD_KEYS_PROVIDER TP-01, CLOUD_KEYS_PROVIDER TP-05"
+      ]
+    },
+    {
+      "id": "B13-24",
+      "reference": "OSFI B-13 s.3.2, P15",
+      "weight": 2,
+      "self": 3,
+      "validated": 3,
+      "reasons": []
+    },
+    {
+      "id": "B13-25",
+      "reference": "OSFI B-13 s.3.3, P16",
+      "weight": 3,
+      "self": 3,
+      "validated": 3,
+      "reasons": []
+    },
+    {
+      "id": "B13-26",
+      "reference": "OSFI B-13 s.3.4, P17",
+      "weight": 3,
+      "self": 3,
+      "validated": 3,
+      "reasons": []
+    },
+    {
+      "id": "B13-27",
+      "reference": "OSFI B-13 s.3.4 / A.4, P17",
+      "weight": 3,
+      "self": 4,
+      "validated": 2,
+      "reasons": [
+        "contradicted by OSFI_NOT_REPORTED INC-2026-071, OSFI_REPORT_LATE INC-2026-047, VENDOR_SLA_OVER_24H TP-01, VENDOR_SLA_OVER_24H TP-04, VENDOR_SLA_OVER_24H TP-09"
+      ]
+    },
+    {
+      "id": "B13-28",
+      "reference": "OSFI B-13 s.3.4, P17",
+      "weight": 1,
+      "self": 2,
+      "validated": 2,
+      "reasons": []
+    },
+    {
+      "id": "B10-01",
+      "reference": "OSFI B-10 s.1.1, P1",
+      "weight": 3,
+      "self": 4,
+      "validated": 4,
+      "reasons": []
+    },
+    {
+      "id": "B10-02",
+      "reference": "OSFI B-10 s.1.2, P2",
+      "weight": 3,
+      "self": 3,
+      "validated": 3,
+      "reasons": []
+    },
+    {
+      "id": "B10-03",
+      "reference": "OSFI B-10 s.1.2.2, P2",
+      "weight": 3,
+      "self": 4,
+      "validated": 2,
+      "reasons": [
+        "contradicted by REGISTER_INCOMPLETE TP-13, UNREGISTERED_THIRD_PARTY INC-2026-071"
+      ]
+    },
+    {
+      "id": "B10-04",
+      "reference": "OSFI B-10 s.2.1",
+      "weight": 3,
+      "self": 3,
+      "validated": 2,
+      "reasons": [
+        "contradicted by TIER_OVERRIDE_UNJUSTIFIED TP-05"
+      ]
+    },
+    {
+      "id": "B10-05",
+      "reference": "OSFI B-10 s.2.2.1, P3",
+      "weight": 2,
+      "self": 3,
+      "validated": 2,
+      "reasons": [
+        "contradicted by RISK_ASSESSMENT_STALE TP-05"
+      ]
+    },
+    {
+      "id": "B10-06",
+      "reference": "OSFI B-10 s.2.2.2, P4",
+      "weight": 2,
+      "self": 3,
+      "validated": 2,
+      "reasons": [
+        "contradicted by DUE_DILIGENCE_STALE TP-01, FINANCIAL_HEALTH_WEAK TP-08"
+      ]
+    },
+    {
+      "id": "B10-07",
+      "reference": "OSFI B-10 s.2.2.3",
+      "weight": 2,
+      "self": 3,
+      "validated": 2,
+      "reasons": [
+        "contradicted by CONCENTRATION_FOURTH_PARTY Tessellate Hosting, CONCENTRATION_GEOGRAPHY US, CONCENTRATION_PROVIDER Nimbus Cloud"
+      ]
+    },
+    {
+      "id": "B10-08",
+      "reference": "OSFI B-10 s.2.2.4, P5",
+      "weight": 2,
+      "self": 2,
+      "validated": 2,
+      "reasons": []
+    },
+    {
+      "id": "B10-09",
+      "reference": "OSFI B-10 s.2.3.1, P6",
+      "weight": 3,
+      "self": 3,
+      "validated": 2,
+      "reasons": [
+        "contradicted by CONTRACT_EXPIRED TP-11, PROVISIONS_MISSING TP-01, PROVISIONS_MISSING TP-03, PROVISIONS_MISSING TP-05, PROVISIONS_MISSING TP-09"
+      ]
+    },
+    {
+      "id": "B10-10",
+      "reference": "OSFI B-10 s.2.3.2, P7",
+      "weight": 3,
+      "self": 3,
+      "validated": 3,
+      "reasons": []
+    },
+    {
+      "id": "B10-11",
+      "reference": "OSFI B-10 s.2.3.3, P8",
+      "weight": 2,
+      "self": 3,
+      "validated": 2,
+      "reasons": [
+        "contradicted by ASSURANCE_STALE TP-03, ASSURANCE_STALE TP-05, ASSURANCE_STALE TP-09, NO_AUDIT_RIGHTS TP-05, NO_AUDIT_RIGHTS TP-09"
+      ]
+    },
+    {
+      "id": "B10-12",
+      "reference": "OSFI B-10 s.2.3.4, P9",
+      "weight": 2,
+      "self": 2,
+      "validated": 2,
+      "reasons": []
+    },
+    {
+      "id": "B10-13",
+      "reference": "OSFI B-10 s.2.3.5",
+      "weight": 3,
+      "self": 3,
+      "validated": 2,
+      "reasons": [
+        "contradicted by EXIT_PLAN_MISSING TP-03, EXIT_PLAN_MISSING TP-04, EXIT_PLAN_MISSING TP-09, EXIT_PLAN_UNTESTED TP-01"
+      ]
+    },
+    {
+      "id": "B10-14",
+      "reference": "OSFI B-10 s.2.4.1, P10",
+      "weight": 2,
+      "self": 3,
+      "validated": 3,
+      "reasons": []
+    },
+    {
+      "id": "B10-15",
+      "reference": "OSFI B-10 s.2.4.2, P11",
+      "weight": 3,
+      "self": 3,
+      "validated": 2,
+      "reasons": [
+        "contradicted by VENDOR_NOTICE_LATE INC-2026-047, VENDOR_NOTICE_LATE INC-2026-066, VENDOR_NOTICE_LATE INC-2026-071, VENDOR_SLA_OVER_24H TP-01, VENDOR_SLA_OVER_24H TP-04, VENDOR_SLA_OVER_24H TP-09"
+      ]
+    },
+    {
+      "id": "B10-16",
+      "reference": "OSFI B-10 s.3",
+      "weight": 1,
+      "self": null,
+      "validated": null,
+      "reasons": []
+    },
+    {
+      "id": "B10-17",
+      "reference": "OSFI B-10 s.4.1",
+      "weight": 2,
+      "self": 2,
+      "validated": 2,
+      "reasons": []
+    },
+    {
+      "id": "B10-18",
+      "reference": "OSFI B-10 s.4.3",
+      "weight": 2,
+      "self": 3,
+      "validated": 2,
+      "reasons": [
+        "contradicted by CLOUD_KEYS_PROVIDER TP-01, CLOUD_KEYS_PROVIDER TP-05"
+      ]
+    },
+    {
+      "id": "B10-19",
+      "reference": "OSFI B-10 s.4.4",
+      "weight": 1,
+      "self": 1,
+      "validated": 1,
+      "reasons": []
+    }
+  ],
+  "arrangements": [
+    {
+      "id": "TP-01",
+      "name": "LedgerCore Banking Systems",
+      "tier": "Critical",
+      "computed_tier": "Critical",
+      "points": 15,
+      "basis": "sev 5 + subst 5 + exit 5 = 15, supports critical operation",
+      "findings": [
+        "PROVISIONS_MISSING",
+        "VENDOR_SLA_OVER_24H",
+        "DUE_DILIGENCE_STALE",
+        "EXIT_PLAN_UNTESTED",
+        "SUBCONTRACTOR_UNASSESSED",
+        "CLOUD_KEYS_PROVIDER",
+        "CLOUD_PORTABILITY"
+      ]
+    },
+    {
+      "id": "TP-02",
+      "name": "Quillstone Card Processing",
+      "tier": "Critical",
+      "computed_tier": "Critical",
+      "points": 13,
+      "basis": "sev 5 + subst 4 + exit 4 = 13, supports critical operation",
+      "findings": []
+    },
+    {
+      "id": "TP-03",
+      "name": "PayRelay Networks",
+      "tier": "Critical",
+      "computed_tier": "Critical",
+      "points": 11,
+      "basis": "sev 4 + subst 4 + exit 3 = 11, supports critical operation",
+      "findings": [
+        "PROVISIONS_MISSING",
+        "ASSURANCE_STALE",
+        "BCP_NOT_TESTED",
+        "EXIT_PLAN_MISSING"
+      ]
+    },
+    {
+      "id": "TP-11",
+      "name": "Tidewater Data Centres",
+      "tier": "Critical",
+      "computed_tier": "Critical",
+      "points": 11,
+      "basis": "sev 4 + subst 3 + exit 4 = 11, supports critical operation",
+      "findings": [
+        "CONTRACT_EXPIRED"
+      ]
+    },
+    {
+      "id": "TP-04",
+      "name": "Cobalt Managed SOC",
+      "tier": "High",
+      "computed_tier": "High",
+      "points": 10,
+      "basis": "sev 4 + subst 3 + exit 3 = 10, supports critical operation",
+      "findings": [
+        "VENDOR_SLA_OVER_24H",
+        "BCP_NOT_TESTED",
+        "EXIT_PLAN_MISSING",
+        "SUBCONTRACTOR_UNASSESSED"
+      ]
+    },
+    {
+      "id": "TP-13",
+      "name": "Vantage Workspace",
+      "tier": "High",
+      "computed_tier": "High",
+      "points": 10,
+      "basis": "sev 4 + subst 3 + exit 3 = 10",
+      "findings": [
+        "REGISTER_INCOMPLETE"
+      ]
+    },
+    {
+      "id": "TP-09",
+      "name": "Orchid Conversational AI",
+      "tier": "High",
+      "computed_tier": "High",
+      "points": 9,
+      "basis": "sev 3 + subst 3 + exit 3 = 9",
+      "findings": [
+        "PROVISIONS_MISSING",
+        "NO_AUDIT_RIGHTS",
+        "VENDOR_SLA_OVER_24H",
+        "ASSURANCE_STALE",
+        "BCP_NOT_TESTED",
+        "EXIT_PLAN_MISSING",
+        "SUBCONTRACTOR_UNASSESSED"
+      ]
+    },
+    {
+      "id": "TP-05",
+      "name": "Aurora KYC Data",
+      "tier": "High",
+      "computed_tier": "High",
+      "points": 8,
+      "basis": "sev 3 + subst 3 + exit 2 = 8, supports critical operation",
+      "findings": [
+        "TIER_OVERRIDE_UNJUSTIFIED",
+        "PROVISIONS_MISSING",
+        "NO_AUDIT_RIGHTS",
+        "RISK_ASSESSMENT_STALE",
+        "ASSURANCE_STALE",
+        "SUBCONTRACTOR_UNASSESSED",
+        "CLOUD_KEYS_PROVIDER"
+      ]
+    },
+    {
+      "id": "TP-08",
+      "name": "Meridian Contact Centre",
+      "tier": "High",
+      "computed_tier": "High",
+      "points": 8,
+      "basis": "sev 3 + subst 2 + exit 3 = 8, supports critical operation",
+      "findings": [
+        "FINANCIAL_HEALTH_WEAK"
+      ]
+    },
+    {
+      "id": "TP-07",
+      "name": "Brightline HR Cloud",
+      "tier": "Medium",
+      "computed_tier": "Medium",
+      "points": 7,
+      "basis": "sev 3 + subst 2 + exit 2 = 7",
+      "findings": []
+    },
+    {
+      "id": "TP-06",
+      "name": "Fernhill Print & Mail",
+      "tier": "Medium",
+      "computed_tier": "Medium",
+      "points": 6,
+      "basis": "sev 2 + subst 2 + exit 2 = 6",
+      "findings": [
+        "PROVISIONS_MISSING",
+        "VENDOR_SLA_OVER_24H",
+        "RISK_ASSESSMENT_STALE",
+        "DUE_DILIGENCE_STALE",
+        "DATA_SECURITY_GAP"
+      ]
+    },
+    {
+      "id": "TP-10",
+      "name": "Sablewood Legal LLP",
+      "tier": "Low",
+      "computed_tier": "Low",
+      "points": 4,
+      "basis": "sev 2 + subst 1 + exit 1 = 4",
+      "findings": []
+    },
+    {
+      "id": "TP-12",
+      "name": "Pinecrest Office Supplies",
+      "tier": "Low",
+      "computed_tier": "Low",
+      "points": 3,
+      "basis": "sev 1 + subst 1 + exit 1 = 3",
+      "findings": [
+        "NO_WRITTEN_AGREEMENT"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "code": "OSFI_NOT_REPORTED",
+      "severity": "Critical",
+      "subject": "INC-2026-071",
+      "title": "Reportable incident not reported to OSFI",
+      "detail": "Document exposure at e-signature provider: marked reportable with no OSFI report recorded",
+      "reference": "OSFI Incident Reporting Advisory; B-13 s.3.4 (P17)",
+      "owner": "Head of Incident Response",
+      "source": "incidents"
+    },
+    {
+      "code": "OSFI_REPORT_LATE",
+      "severity": "High",
+      "subject": "INC-2026-047",
+      "title": "OSFI report outside 24 hours",
+      "detail": "Ransomware at managed SOC analytics subcontractor: reported 29.5h after determination",
+      "reference": "OSFI Incident Reporting Advisory; B-13 s.3.4 (P17)",
+      "owner": "Head of Incident Response",
+      "source": "incidents"
+    },
+    {
+      "code": "UNREGISTERED_THIRD_PARTY",
+      "severity": "High",
+      "subject": "INC-2026-071",
+      "title": "Incident at a provider missing from the register",
+      "detail": "Document exposure at e-signature provider: third party 'TP-15' is not in the third-party register",
+      "reference": "B-10 s.1.2.2, s.2.4.2",
+      "owner": "Head of Incident Response",
+      "source": "incidents"
+    },
+    {
+      "code": "VENDOR_NOTICE_LATE",
+      "severity": "High",
+      "subject": "INC-2026-047",
+      "title": "Provider breached its notification obligation",
+      "detail": "Ransomware at managed SOC analytics subcontractor: notified after 66.0h against a 48h contractual obligation",
+      "reference": "B-10 s.2.4.2 (P11), Annex 2 #8",
+      "owner": "CISO",
+      "source": "incidents"
+    },
+    {
+      "code": "BCP_NOT_TESTED",
+      "severity": "High",
+      "subject": "TP-03",
+      "title": "Provider BCP/DR not tested",
+      "detail": "PayRelay Networks: last 2025-06-10 (17 months; cycle 12)",
+      "reference": "B-10 s.2.3.4 (P9); B-13 s.2.9.3 (P13)",
+      "owner": "Head of Payments",
+      "source": "register"
+    },
+    {
+      "code": "CONCENTRATION_FOURTH_PARTY",
+      "severity": "High",
+      "subject": "Tessellate Hosting",
+      "title": "Hidden fourth-party concentration",
+      "detail": "Tessellate Hosting sits behind 3 Critical/High arrangements but hosts only 1 directly; 2 reach it through subcontractors: TP-05, TP-08, TP-09",
+      "reference": "B-10 s.2.2.3, s.2.2.4 (P5)",
+      "owner": "",
+      "source": "register"
+    },
+    {
+      "code": "CONCENTRATION_PROVIDER",
+      "severity": "High",
+      "subject": "Nimbus Cloud",
+      "title": "Provider concentration",
+      "detail": "Nimbus Cloud underpins 4 Critical/High arrangements (4 direct hosting, 0 via subcontracting): TP-01, TP-03, TP-04, TP-09",
+      "reference": "B-10 s.2.2.3, Annex 1 #10; B-13 s.2.9.2",
+      "owner": "",
+      "source": "register"
+    },
+    {
+      "code": "CONTRACT_EXPIRED",
+      "severity": "High",
+      "subject": "TP-11",
+      "title": "Service continuing on an expired contract",
+      "detail": "Tidewater Data Centres: contract ended 2026-09-30",
+      "reference": "B-10 s.2.3.1 (P6)",
+      "owner": "Head of IT Operations",
+      "source": "register"
+    },
+    {
+      "code": "DUE_DILIGENCE_STALE",
+      "severity": "High",
+      "subject": "TP-01",
+      "title": "Due diligence overdue",
+      "detail": "LedgerCore Banking Systems: last 2025-09-15 (14 months; cycle 12)",
+      "reference": "B-10 s.2.2.2 (P4), Annex 1",
+      "owner": "VP Deposit Operations",
+      "source": "register"
+    },
+    {
+      "code": "EXIT_PLAN_MISSING",
+      "severity": "High",
+      "subject": "TP-03",
+      "title": "No exit plan",
+      "detail": "PayRelay Networks: Critical-tier arrangement (substitutability 4/5) has no exit plan",
+      "reference": "B-10 s.2.3.5",
+      "owner": "Head of Payments",
+      "source": "register"
+    },
+    {
+      "code": "FINANCIAL_HEALTH_WEAK",
+      "severity": "High",
+      "subject": "TP-08",
+      "title": "Weak financial health at a material provider",
+      "detail": "Meridian Contact Centre: step-in and failure risk; confirm contingency and exit readiness",
+      "reference": "B-10 s.2.1.2, Annex 1",
+      "owner": "Head of Client Experience",
+      "source": "register"
+    },
+    {
+      "code": "NO_AUDIT_RIGHTS",
+      "severity": "High",
+      "subject": "TP-05",
+      "title": "No right to audit or access information",
+      "detail": "Aurora KYC Data: agreement gives the FRFI (and OSFI) no audit or information rights",
+      "reference": "B-10 s.2.3.3 (P8)",
+      "owner": "Chief AML Officer",
+      "source": "register"
+    },
+    {
+      "code": "NO_AUDIT_RIGHTS",
+      "severity": "High",
+      "subject": "TP-09",
+      "title": "No right to audit or access information",
+      "detail": "Orchid Conversational AI: agreement gives the FRFI (and OSFI) no audit or information rights",
+      "reference": "B-10 s.2.3.3 (P8)",
+      "owner": "Head of Digital",
+      "source": "register"
+    },
+    {
+      "code": "PROVISIONS_MISSING",
+      "severity": "High",
+      "subject": "TP-01",
+      "title": "2 Annex 2 provision(s) missing",
+      "detail": "LedgerCore Banking Systems: missing for a Critical-tier agreement: 13 Insurance, 14 Prudent risk management",
+      "reference": "B-10 s.2.3.1 (P6), Annex 2",
+      "owner": "VP Deposit Operations",
+      "source": "register"
+    },
+    {
+      "code": "PROVISIONS_MISSING",
+      "severity": "High",
+      "subject": "TP-03",
+      "title": "1 Annex 2 provision(s) missing",
+      "detail": "PayRelay Networks: missing for a Critical-tier agreement: 13 Insurance",
+      "reference": "B-10 s.2.3.1 (P6), Annex 2",
+      "owner": "Head of Payments",
+      "source": "register"
+    },
+    {
+      "code": "SUBCONTRACTOR_UNASSESSED",
+      "severity": "High",
+      "subject": "TP-01",
+      "title": "Subcontractor(s) not assessed",
+      "detail": "LedgerCore Banking Systems: no assessment of Kestrel Support Desk",
+      "reference": "B-10 s.2.2.4 (P5)",
+      "owner": "VP Deposit Operations",
+      "source": "register"
+    },
+    {
+      "code": "SUBCONTRACTOR_UNASSESSED",
+      "severity": "High",
+      "subject": "TP-05",
+      "title": "Subcontractor(s) not assessed",
+      "detail": "Aurora KYC Data: no assessment of Tessellate Hosting",
+      "reference": "B-10 s.2.2.4 (P5)",
+      "owner": "Chief AML Officer",
+      "source": "register"
+    },
+    {
+      "code": "TIER_OVERRIDE_UNJUSTIFIED",
+      "severity": "High",
+      "subject": "TP-05",
+      "title": "Tier lowered without rationale",
+      "detail": "Aurora KYC Data: scored High (sev 3 + subst 3 + exit 2 = 8, supports critical operation) but recorded as Medium with no rationale",
+      "reference": "B-10 s.2.1",
+      "owner": "Chief AML Officer",
+      "source": "register"
+    },
+    {
+      "code": "VENDOR_SLA_OVER_24H",
+      "severity": "High",
+      "subject": "TP-01",
+      "title": "Vendor incident notice slower than the OSFI reporting clock",
+      "detail": "LedgerCore Banking Systems: vendor has 72h to notify; the FRFI must report to OSFI within 24h",
+      "reference": "B-10 s.2.4.2 (P11), Annex 2 #8",
+      "owner": "VP Deposit Operations",
+      "source": "register"
+    },
+    {
+      "code": "VENDOR_SLA_OVER_24H",
+      "severity": "High",
+      "subject": "TP-04",
+      "title": "Vendor incident notice slower than the OSFI reporting clock",
+      "detail": "Cobalt Managed SOC: vendor has 48h to notify; the FRFI must report to OSFI within 24h",
+      "reference": "B-10 s.2.4.2 (P11), Annex 2 #8",
+      "owner": "CISO",
+      "source": "register"
+    },
+    {
+      "code": "VENDOR_SLA_OVER_24H",
+      "severity": "High",
+      "subject": "TP-09",
+      "title": "Vendor incident notice slower than the OSFI reporting clock",
+      "detail": "Orchid Conversational AI: vendor has 72h to notify; the FRFI must report to OSFI within 24h",
+      "reference": "B-10 s.2.4.2 (P11), Annex 2 #8",
+      "owner": "Head of Digital",
+      "source": "register"
+    },
+    {
+      "code": "CONTRADICTED_RATING",
+      "severity": "High",
+      "subject": "B10-03",
+      "title": "B-10 1.2.2: below target maturity",
+      "detail": "An inventory of third-party arrangements is maintained, delineated by risk and criticality. Self 4, validated 2, target 3 (contradicted by REGISTER_INCOMPLETE TP-13, UNREGISTERED_THIRD_PARTY INC-2026-071).",
+      "reference": "OSFI B-10 s.1.2.2, P2",
+      "owner": "Head of Third-Party Risk",
+      "source": "questionnaire"
+    },
+    {
+      "code": "CONTRADICTED_RATING",
+      "severity": "High",
+      "subject": "B10-04",
+      "title": "B-10 2.1: below target maturity",
+      "detail": "A documented risk-based approach tiers arrangements using criticality factors (severity, substitutability, support for critical operations, exit impact). Self 3, validated 2, target 3 (contradicted by TIER_OVERRIDE_UNJUSTIFIED TP-05).",
+      "reference": "OSFI B-10 s.2.1",
+      "owner": "Head of Third-Party Risk",
+      "source": "questionnaire"
+    },
+    {
+      "code": "CONTRADICTED_RATING",
+      "severity": "High",
+      "subject": "B10-09",
+      "title": "B-10 2.3.1: below target maturity",
+      "detail": "Written agreements cover the Annex 2 provisions proportionate to risk and criticality. Self 3, validated 2, target 3 (contradicted by CONTRACT_EXPIRED TP-11, PROVISIONS_MISSING TP-01, PROVISIONS_MISSING TP-03, PROVISIONS_MISSING TP-05, PROVISIONS_MISSING TP-09).",
+      "reference": "OSFI B-10 s.2.3.1, P6",
+      "owner": "General Counsel",
+      "source": "questionnaire"
+    },
+    {
+      "code": "CONTRADICTED_RATING",
+      "severity": "High",
+      "subject": "B10-13",
+      "title": "B-10 2.3.5: below target maturity",
+      "detail": "Exit plans exist for critical arrangements, covering stressed and non-stressed exits, and are reviewed. Self 3, validated 2, target 3 (contradicted by EXIT_PLAN_MISSING TP-03, EXIT_PLAN_MISSING TP-04, EXIT_PLAN_MISSING TP-09, EXIT_PLAN_UNTESTED TP-01).",
+      "reference": "OSFI B-10 s.2.3.5",
+      "owner": "Head of Third-Party Risk",
+      "source": "questionnaire"
+    },
+    {
+      "code": "CONTRADICTED_RATING",
+      "severity": "High",
+      "subject": "B10-15",
+      "title": "B-10 2.4.2: below target maturity",
+      "detail": "Incident processes with third parties ensure prompt notification to the FRFI. Self 3, validated 2, target 3 (contradicted by VENDOR_NOTICE_LATE INC-2026-047, VENDOR_NOTICE_LATE INC-2026-066, VENDOR_NOTICE_LATE INC-2026-071, VENDOR_SLA_OVER_24H TP-01, VENDOR_SLA_OVER_24H TP-04, VENDOR_SLA_OVER_24H TP-09).",
+      "reference": "OSFI B-10 s.2.4.2, P11",
+      "owner": "Head of Third-Party Risk",
+      "source": "questionnaire"
+    },
+    {
+      "code": "CONTRADICTED_RATING",
+      "severity": "High",
+      "subject": "B13-17",
+      "title": "B-13 2.9.3: below target maturity",
+      "detail": "DR is tested against severe but plausible scenarios, including critical third-party technologies. Self 3, validated 2, target 3 (contradicted by BCP_NOT_TESTED TP-03, BCP_NOT_TESTED TP-04, BCP_NOT_TESTED TP-09).",
+      "reference": "OSFI B-13 s.2.9.3, P13",
+      "owner": "Head of IT Operations",
+      "source": "questionnaire"
+    },
+    {
+      "code": "CONTRADICTED_RATING",
+      "severity": "High",
+      "subject": "B13-27",
+      "title": "B-13 3.4 / A.4: below target maturity",
+      "detail": "Reportable incidents, including those at third parties, are reported to OSFI per the Technology and Cyber Security Incident Reporting Advisory (within 24 hours of determination). Self 4, validated 2, target 3 (contradicted by OSFI_NOT_REPORTED INC-2026-071, OSFI_REPORT_LATE INC-2026-047, VENDOR_SLA_OVER_24H TP-01, VENDOR_SLA_OVER_24H TP-04, VENDOR_SLA_OVER_24H TP-09).",
+      "reference": "OSFI B-13 s.3.4 / A.4, P17",
+      "owner": "Head of Incident Response",
+      "source": "questionnaire"
+    },
+    {
+      "code": "VENDOR_NOTICE_LATE",
+      "severity": "Medium",
+      "subject": "INC-2026-066",
+      "title": "Slow provider notification",
+      "detail": "Misdirected client statement batch: notified after 52.0h with no contractual obligation to measure against",
+      "reference": "B-10 s.2.4.2 (P11), Annex 2 #8",
+      "owner": "Head of Client Operations",
+      "source": "incidents"
+    },
+    {
+      "code": "VENDOR_NOTICE_LATE",
+      "severity": "Medium",
+      "subject": "INC-2026-071",
+      "title": "Slow provider notification",
+      "detail": "Document exposure at e-signature provider: notified after 25.0h with no contractual obligation to measure against",
+      "reference": "B-10 s.2.4.2 (P11), Annex 2 #8",
+      "owner": "Head of Incident Response",
+      "source": "incidents"
+    },
+    {
+      "code": "ASSURANCE_STALE",
+      "severity": "Medium",
+      "subject": "TP-03",
+      "title": "Independent assurance report missing or out of date",
+      "detail": "PayRelay Networks: SOC 2 / equivalent last 2025-05-31 (17 months; cycle 15)",
+      "reference": "B-10 s.2.3.3 (P8), s.2.4.1 (P10)",
+      "owner": "Head of Payments",
+      "source": "register"
+    },
+    {
+      "code": "ASSURANCE_STALE",
+      "severity": "Medium",
+      "subject": "TP-05",
+      "title": "Independent assurance report missing or out of date",
+      "detail": "Aurora KYC Data: SOC 2 / equivalent never performed",
+      "reference": "B-10 s.2.3.3 (P8), s.2.4.1 (P10)",
+      "owner": "Chief AML Officer",
+      "source": "register"
+    },
+    {
+      "code": "ASSURANCE_STALE",
+      "severity": "Medium",
+      "subject": "TP-09",
+      "title": "Independent assurance report missing or out of date",
+      "detail": "Orchid Conversational AI: SOC 2 / equivalent never performed",
+      "reference": "B-10 s.2.3.3 (P8), s.2.4.1 (P10)",
+      "owner": "Head of Digital",
+      "source": "register"
+    },
+    {
+      "code": "BCP_NOT_TESTED",
+      "severity": "Medium",
+      "subject": "TP-04",
+      "title": "Provider BCP/DR not tested",
+      "detail": "Cobalt Managed SOC: last 2025-08-12 (15 months; cycle 12)",
+      "reference": "B-10 s.2.3.4 (P9); B-13 s.2.9.3 (P13)",
+      "owner": "CISO",
+      "source": "register"
+    },
+    {
+      "code": "BCP_NOT_TESTED",
+      "severity": "Medium",
+      "subject": "TP-09",
+      "title": "Provider BCP/DR not tested",
+      "detail": "Orchid Conversational AI: never performed",
+      "reference": "B-10 s.2.3.4 (P9); B-13 s.2.9.3 (P13)",
+      "owner": "Head of Digital",
+      "source": "register"
+    },
+    {
+      "code": "CLOUD_KEYS_PROVIDER",
+      "severity": "Medium",
+      "subject": "TP-01",
+      "title": "Provider holds the keys to restricted data",
+      "detail": "LedgerCore Banking Systems: consider customer-managed or external keys",
+      "reference": "B-10 s.4.3; B-13 s.3.2 (P15)",
+      "owner": "VP Deposit Operations",
+      "source": "register"
+    },
+    {
+      "code": "CLOUD_KEYS_PROVIDER",
+      "severity": "Medium",
+      "subject": "TP-05",
+      "title": "Provider holds the keys to restricted data",
+      "detail": "Aurora KYC Data: consider customer-managed or external keys",
+      "reference": "B-10 s.4.3; B-13 s.3.2 (P15)",
+      "owner": "Chief AML Officer",
+      "source": "register"
+    },
+    {
+      "code": "CLOUD_PORTABILITY",
+      "severity": "Medium",
+      "subject": "TP-01",
+      "title": "Cloud portability not assessed",
+      "detail": "LedgerCore Banking Systems: no assessment of how workloads and data would move",
+      "reference": "B-10 s.4.4, s.2.3.5",
+      "owner": "VP Deposit Operations",
+      "source": "register"
+    },
+    {
+      "code": "CONCENTRATION_GEOGRAPHY",
+      "severity": "Medium",
+      "subject": "US",
+      "title": "Geographic concentration",
+      "detail": "4 Critical/High arrangements operate from US: TP-02, TP-04, TP-13, TP-09",
+      "reference": "B-10 s.2.2.3, Annex 1 #11",
+      "owner": "",
+      "source": "register"
+    },
+    {
+      "code": "DATA_SECURITY_GAP",
+      "severity": "Medium",
+      "subject": "TP-06",
+      "title": "Sensitive data not encrypted at rest",
+      "detail": "Fernhill Print & Mail: confidential data without encryption at rest",
+      "reference": "B-10 s.2.3.2 (P7); B-13 s.3.2 (P15)",
+      "owner": "Head of Client Operations",
+      "source": "register"
+    },
+    {
+      "code": "DUE_DILIGENCE_STALE",
+      "severity": "Medium",
+      "subject": "TP-06",
+      "title": "Due diligence overdue",
+      "detail": "Fernhill Print & Mail: last 2023-10-02 (37 months; cycle 36)",
+      "reference": "B-10 s.2.2.2 (P4), Annex 1",
+      "owner": "Head of Client Operations",
+      "source": "register"
+    },
+    {
+      "code": "EXIT_PLAN_MISSING",
+      "severity": "Medium",
+      "subject": "TP-04",
+      "title": "No exit plan",
+      "detail": "Cobalt Managed SOC: High-tier arrangement (substitutability 3/5) has no exit plan",
+      "reference": "B-10 s.2.3.5",
+      "owner": "CISO",
+      "source": "register"
+    },
+    {
+      "code": "EXIT_PLAN_MISSING",
+      "severity": "Medium",
+      "subject": "TP-09",
+      "title": "No exit plan",
+      "detail": "Orchid Conversational AI: High-tier arrangement (substitutability 3/5) has no exit plan",
+      "reference": "B-10 s.2.3.5",
+      "owner": "Head of Digital",
+      "source": "register"
+    },
+    {
+      "code": "EXIT_PLAN_UNTESTED",
+      "severity": "Medium",
+      "subject": "TP-01",
+      "title": "Exit plan not tested or reviewed",
+      "detail": "LedgerCore Banking Systems: exit plan documented but never tested or walked through",
+      "reference": "B-10 s.2.3.5",
+      "owner": "VP Deposit Operations",
+      "source": "register"
+    },
+    {
+      "code": "PROVISIONS_MISSING",
+      "severity": "Medium",
+      "subject": "TP-05",
+      "title": "1 Annex 2 provision(s) missing",
+      "detail": "Aurora KYC Data: missing for a High-tier agreement: 11 Business continuity and recovery",
+      "reference": "B-10 s.2.3.1 (P6), Annex 2",
+      "owner": "Chief AML Officer",
+      "source": "register"
+    },
+    {
+      "code": "PROVISIONS_MISSING",
+      "severity": "Medium",
+      "subject": "TP-09",
+      "title": "2 Annex 2 provision(s) missing",
+      "detail": "Orchid Conversational AI: missing for a High-tier agreement: 3 Use of subcontractors, 11 Business continuity and recovery",
+      "reference": "B-10 s.2.3.1 (P6), Annex 2",
+      "owner": "Head of Digital",
+      "source": "register"
+    },
+    {
+      "code": "REGISTER_INCOMPLETE",
+      "severity": "Medium",
+      "subject": "TP-13",
+      "title": "No accountable relationship owner",
+      "detail": "Vantage Workspace: register entry has no owner",
+      "reference": "B-10 s.1.1, s.1.2.2",
+      "owner": "",
+      "source": "register"
+    },
+    {
+      "code": "RISK_ASSESSMENT_STALE",
+      "severity": "Medium",
+      "subject": "TP-05",
+      "title": "Risk assessment overdue",
+      "detail": "Aurora KYC Data: last 2025-07-30 (15 months; cycle 12)",
+      "reference": "B-10 s.2.2.1 (P3)",
+      "owner": "Chief AML Officer",
+      "source": "register"
+    },
+    {
+      "code": "RISK_ASSESSMENT_STALE",
+      "severity": "Medium",
+      "subject": "TP-06",
+      "title": "Risk assessment overdue",
+      "detail": "Fernhill Print & Mail: last 2024-06-11 (29 months; cycle 24)",
+      "reference": "B-10 s.2.2.1 (P3)",
+      "owner": "Head of Client Operations",
+      "source": "register"
+    },
+    {
+      "code": "SUBCONTRACTOR_UNASSESSED",
+      "severity": "Medium",
+      "subject": "TP-04",
+      "title": "Subcontractor(s) not assessed",
+      "detail": "Cobalt Managed SOC: no assessment of Orbitel Analytics",
+      "reference": "B-10 s.2.2.4 (P5)",
+      "owner": "CISO",
+      "source": "register"
+    },
+    {
+      "code": "SUBCONTRACTOR_UNASSESSED",
+      "severity": "Medium",
+      "subject": "TP-09",
+      "title": "Subcontractor(s) not assessed",
+      "detail": "Orchid Conversational AI: no assessment of Tessellate Hosting, Lumen Model Labs",
+      "reference": "B-10 s.2.2.4 (P5)",
+      "owner": "Head of Digital",
+      "source": "register"
+    },
+    {
+      "code": "VENDOR_SLA_OVER_24H",
+      "severity": "Medium",
+      "subject": "TP-06",
+      "title": "Weak incident notification for a provider holding sensitive data",
+      "detail": "Fernhill Print & Mail: no notification obligation",
+      "reference": "B-10 s.2.4.2 (P11), Annex 2 #8",
+      "owner": "Head of Client Operations",
+      "source": "register"
+    },
+    {
+      "code": "CONTRADICTED_RATING",
+      "severity": "Medium",
+      "subject": "B10-05",
+      "title": "B-10 2.2.1: below target maturity",
+      "detail": "Risk assessments are performed before entering an arrangement and periodically thereafter. Self 3, validated 2, target 3 (contradicted by RISK_ASSESSMENT_STALE TP-05).",
+      "reference": "OSFI B-10 s.2.2.1, P3",
+      "owner": "Head of Third-Party Risk",
+      "source": "questionnaire"
+    },
+    {
+      "code": "CONTRADICTED_RATING",
+      "severity": "Medium",
+      "subject": "B10-06",
+      "title": "B-10 2.2.2: below target maturity",
+      "detail": "Due diligence is performed before contracting and refreshed on a risk-based cycle (Annex 1 factors). Self 3, validated 2, target 3 (contradicted by DUE_DILIGENCE_STALE TP-01, FINANCIAL_HEALTH_WEAK TP-08).",
+      "reference": "OSFI B-10 s.2.2.2, P4",
+      "owner": "Procurement",
+      "source": "questionnaire"
+    },
+    {
+      "code": "CONTRADICTED_RATING",
+      "severity": "Medium",
+      "subject": "B10-07",
+      "title": "B-10 2.2.3: below target maturity",
+      "detail": "Concentration risk is assessed at supplier, subcontractor and geographic level. Self 3, validated 2, target 3 (contradicted by CONCENTRATION_FOURTH_PARTY Tessellate Hosting, CONCENTRATION_GEOGRAPHY US, CONCENTRATION_PROVIDER Nimbus Cloud).",
+      "reference": "OSFI B-10 s.2.2.3",
+      "owner": "Head of Third-Party Risk",
+      "source": "questionnaire"
+    },
+    {
+      "code": "CONTRADICTED_RATING",
+      "severity": "Medium",
+      "subject": "B10-11",
+      "title": "B-10 2.3.3: below target maturity",
+      "detail": "Agreements give timely access to information and audit rights for the FRFI and OSFI. Self 3, validated 2, target 3 (contradicted by ASSURANCE_STALE TP-03, ASSURANCE_STALE TP-05, ASSURANCE_STALE TP-09, NO_AUDIT_RIGHTS TP-05, NO_AUDIT_RIGHTS TP-09).",
+      "reference": "OSFI B-10 s.2.3.3, P8",
+      "owner": "General Counsel",
+      "source": "questionnaire"
+    },
+    {
+      "code": "CONTRADICTED_RATING",
+      "severity": "Medium",
+      "subject": "B10-18",
+      "title": "B-10 4.3: below target maturity",
+      "detail": "Cloud arrangements meet cloud-specific requirements such as data protection and key management. Self 3, validated 2, target 3 (contradicted by CLOUD_KEYS_PROVIDER TP-01, CLOUD_KEYS_PROVIDER TP-05).",
+      "reference": "OSFI B-10 s.4.3",
+      "owner": "CISO",
+      "source": "questionnaire"
+    },
+    {
+      "code": "CONTRADICTED_RATING",
+      "severity": "Medium",
+      "subject": "B13-14",
+      "title": "B-13 2.7.2: below target maturity",
+      "detail": "Notification triggers are defined and incident processes are tested periodically with third parties. Self 3, validated 2, target 3 (contradicted by VENDOR_NOTICE_LATE INC-2026-047, VENDOR_NOTICE_LATE INC-2026-066, VENDOR_NOTICE_LATE INC-2026-071).",
+      "reference": "OSFI B-13 s.2.7.2, P10",
+      "owner": "Head of Incident Response",
+      "source": "questionnaire"
+    },
+    {
+      "code": "CONTRADICTED_RATING",
+      "severity": "Medium",
+      "subject": "B13-23",
+      "title": "B-13 3.2: below target maturity",
+      "detail": "Data is protected by classification, encryption and key management proportionate to sensitivity. Self 3, validated 2, target 3 (contradicted by CLOUD_KEYS_PROVIDER TP-01, CLOUD_KEYS_PROVIDER TP-05).",
+      "reference": "OSFI B-13 s.3.2, P15",
+      "owner": "CISO",
+      "source": "questionnaire"
+    },
+    {
+      "code": "MATURITY_GAP",
+      "severity": "Medium",
+      "subject": "B13-21",
+      "title": "B-13 3.2: below target maturity",
+      "detail": "Identity and access management enforces least privilege and MFA, including privileged, remote and third-party access. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-13 s.3.2, P15",
+      "owner": "CISO",
+      "source": "questionnaire"
+    },
+    {
+      "code": "NA_CORE_EXPECTATION",
+      "severity": "Medium",
+      "subject": "B13-08",
+      "title": "Expectation marked not applicable",
+      "detail": "End-of-life and legacy technology is tracked with risk assessments and remediation or retirement plans. Marked N/A (no justification recorded). B-10 and B-13 apply to all FRFIs, scaled to size and complexity.",
+      "reference": "OSFI B-13 s.2.2, P5",
+      "owner": "CIO",
+      "source": "questionnaire"
+    },
+    {
+      "code": "NOT_ASSESSED",
+      "severity": "Medium",
+      "subject": "B13-09",
+      "title": "B-13 2.3: below target maturity",
+      "detail": "Technology projects apply governance with risk assessment at defined gates. Self 0, validated 0, target 3 (no response recorded (scored 0)).",
+      "reference": "OSFI B-13 s.2.3, P6",
+      "owner": "CISO",
+      "source": "questionnaire"
+    },
+    {
+      "code": "UNSUPPORTED_RATING",
+      "severity": "Medium",
+      "subject": "B13-07",
+      "title": "B-13 2.2: below target maturity",
+      "detail": "The technology asset inventory is complete, includes third-party assets, and classifies criticality. Self 3, validated 2, target 3 (no evidence referenced).",
+      "reference": "OSFI B-13 s.2.2, P5",
+      "owner": "Head of IT Operations",
+      "source": "questionnaire"
+    },
+    {
+      "code": "UNSUPPORTED_RATING",
+      "severity": "Medium",
+      "subject": "B13-18",
+      "title": "B-13 2.9.1: below target maturity",
+      "detail": "Backups follow a standard with protected copies and periodic restore testing. Self 3, validated 2, target 3 (last tested 2025-04-11 (over 12 months)).",
+      "reference": "OSFI B-13 s.2.9.1, P12",
+      "owner": "Head of IT Operations",
+      "source": "questionnaire"
+    },
+    {
+      "code": "SLOW_DETERMINATION",
+      "severity": "Low",
+      "subject": "INC-2026-071",
+      "title": "Slow reportability determination",
+      "detail": "Document exposure at e-signature provider: 102.0h from awareness to determination; a slow determination quietly delays the OSFI clock",
+      "reference": "OSFI Incident Reporting Advisory; B-13 s.3.4",
+      "owner": "Head of Incident Response",
+      "source": "incidents"
+    },
+    {
+      "code": "NO_WRITTEN_AGREEMENT",
+      "severity": "Low",
+      "subject": "TP-12",
+      "title": "No written agreement",
+      "detail": "Pinecrest Office Supplies: Low-tier arrangement operating without a written contract",
+      "reference": "B-10 s.2.3.1 (P6), s.3.2",
+      "owner": "Facilities Manager",
+      "source": "register"
+    },
+    {
+      "code": "PROVISIONS_MISSING",
+      "severity": "Low",
+      "subject": "TP-06",
+      "title": "1 Annex 2 provision(s) missing",
+      "detail": "Fernhill Print & Mail: missing for a Medium-tier agreement: 8 Notifications to the FRFI",
+      "reference": "B-10 s.2.3.1 (P6), Annex 2",
+      "owner": "Head of Client Operations",
+      "source": "register"
+    },
+    {
+      "code": "MATURITY_GAP",
+      "severity": "Low",
+      "subject": "B10-08",
+      "title": "B-10 2.2.4: below target maturity",
+      "detail": "Subcontracting is identified before entry and subcontractors of critical services are assessed. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-10 s.2.2.4, P5",
+      "owner": "Head of Third-Party Risk",
+      "source": "questionnaire"
+    },
+    {
+      "code": "MATURITY_GAP",
+      "severity": "Low",
+      "subject": "B10-12",
+      "title": "B-10 2.3.4: below target maturity",
+      "detail": "Third parties maintain tested BCP/DR, and the FRFI reviews or participates in the tests. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-10 s.2.3.4, P9",
+      "owner": "Head of Third-Party Risk",
+      "source": "questionnaire"
+    },
+    {
+      "code": "MATURITY_GAP",
+      "severity": "Low",
+      "subject": "B10-17",
+      "title": "B-10 4.1: below target maturity",
+      "detail": "Technology and cyber roles and responsibilities are defined with each provider (shared responsibility). Self 2, validated 2, target 3.",
+      "reference": "OSFI B-10 s.4.1",
+      "owner": "CISO",
+      "source": "questionnaire"
+    },
+    {
+      "code": "MATURITY_GAP",
+      "severity": "Low",
+      "subject": "B10-19",
+      "title": "B-10 4.4: below target maturity",
+      "detail": "Cloud portability is assessed for critical cloud arrangements. Self 1, validated 1, target 3.",
+      "reference": "OSFI B-10 s.4.4",
+      "owner": "CIO",
+      "source": "questionnaire"
+    },
+    {
+      "code": "MATURITY_GAP",
+      "severity": "Low",
+      "subject": "B13-06",
+      "title": "B-13 2.1: below target maturity",
+      "detail": "An architecture framework sets principles for scalability, resilience and security of the technology estate. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-13 s.2.1, P4",
+      "owner": "CIO",
+      "source": "questionnaire"
+    },
+    {
+      "code": "MATURITY_GAP",
+      "severity": "Low",
+      "subject": "B13-10",
+      "title": "B-13 2.4: below target maturity",
+      "detail": "The SDLC embeds security requirements and testing; acquired systems are risk assessed before use. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-13 s.2.4, P7",
+      "owner": "CIO",
+      "source": "questionnaire"
+    },
+    {
+      "code": "MATURITY_GAP",
+      "severity": "Low",
+      "subject": "B13-15",
+      "title": "B-13 2.8: below target maturity",
+      "detail": "Service levels and capacity are defined, monitored and reported for critical services. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-13 s.2.8, P11",
+      "owner": "Head of IT Operations",
+      "source": "questionnaire"
+    },
+    {
+      "code": "MATURITY_GAP",
+      "severity": "Low",
+      "subject": "B13-20",
+      "title": "B-13 3.1: below target maturity",
+      "detail": "Threat intelligence informs threat assessments and control priorities. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-13 s.3.1, P14",
+      "owner": "CISO",
+      "source": "questionnaire"
+    },
+    {
+      "code": "MATURITY_GAP",
+      "severity": "Low",
+      "subject": "B13-22",
+      "title": "B-13 3.2: below target maturity",
+      "detail": "Secure configuration baselines are defined and monitored, including for third-party managed systems. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-13 s.3.2, P15",
+      "owner": "CISO",
+      "source": "questionnaire"
+    },
+    {
+      "code": "MATURITY_GAP",
+      "severity": "Low",
+      "subject": "B13-28",
+      "title": "B-13 3.4: below target maturity",
+      "detail": "Post-incident reviews capture lessons learned and drive control improvements. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-13 s.3.4, P17",
+      "owner": "Head of Incident Response",
+      "source": "questionnaire"
+    }
+  ],
+  "actions": [
+    {
+      "id": "A-001",
+      "priority": "P1",
+      "due": "2026-12-22",
+      "severity": "Critical",
+      "owner": "Head of Incident Response",
+      "subject": "INC-2026-071",
+      "action": "Report to OSFI now and review why the reporting procedure failed",
+      "finding": "OSFI_NOT_REPORTED: Document exposure at e-signature provider: marked reportable with no OSFI report recorded",
+      "reference": "OSFI Incident Reporting Advisory; B-13 s.3.4 (P17)"
+    },
+    {
+      "id": "A-002",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Head of Incident Response",
+      "subject": "INC-2026-047",
+      "action": "Review the reporting workflow; record determination and report timestamps",
+      "finding": "OSFI_REPORT_LATE: Ransomware at managed SOC analytics subcontractor: reported 29.5h after determination",
+      "reference": "OSFI Incident Reporting Advisory; B-13 s.3.4 (P17)"
+    },
+    {
+      "id": "A-003",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Head of Incident Response",
+      "subject": "INC-2026-071",
+      "action": "Add the provider to the register, tier it and complete onboarding controls",
+      "finding": "UNREGISTERED_THIRD_PARTY: Document exposure at e-signature provider: third party 'TP-15' is not in the third-party register",
+      "reference": "B-10 s.1.2.2, s.2.4.2"
+    },
+    {
+      "id": "A-004",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "CISO",
+      "subject": "INC-2026-047",
+      "action": "Raise the breach with the provider; record notification times on every incident",
+      "finding": "VENDOR_NOTICE_LATE: Ransomware at managed SOC analytics subcontractor: notified after 66.0h against a 48h contractual obligation",
+      "reference": "B-10 s.2.4.2 (P11), Annex 2 #8"
+    },
+    {
+      "id": "A-005",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Head of Payments",
+      "subject": "TP-03",
+      "action": "Obtain provider BCP/DR test results or run a joint test",
+      "finding": "BCP_NOT_TESTED: PayRelay Networks: last 2025-06-10 (17 months; cycle 12)",
+      "reference": "B-10 s.2.3.4 (P9); B-13 s.2.9.3 (P13)"
+    },
+    {
+      "id": "A-006",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Chief Risk Officer",
+      "subject": "Tessellate Hosting",
+      "action": "Map fourth-party dependencies for critical services and add to concentration reporting",
+      "finding": "CONCENTRATION_FOURTH_PARTY: Tessellate Hosting sits behind 3 Critical/High arrangements but hosts only 1 directly; 2 reach it through subcontractors: TP-05, TP-08, TP-09",
+      "reference": "B-10 s.2.2.3, s.2.2.4 (P5)"
+    },
+    {
+      "id": "A-007",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Chief Risk Officer",
+      "subject": "Nimbus Cloud",
+      "action": "Report the concentration to senior management; assess substitutes and multi-region or multi-provider options",
+      "finding": "CONCENTRATION_PROVIDER: Nimbus Cloud underpins 4 Critical/High arrangements (4 direct hosting, 0 via subcontracting): TP-01, TP-03, TP-04, TP-09",
+      "reference": "B-10 s.2.2.3, Annex 1 #10; B-13 s.2.9.2"
+    },
+    {
+      "id": "A-008",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Head of IT Operations",
+      "subject": "TP-11",
+      "action": "Renew or formally extend the agreement; confirm terms that survive expiry",
+      "finding": "CONTRACT_EXPIRED: Tidewater Data Centres: contract ended 2026-09-30",
+      "reference": "B-10 s.2.3.1 (P6)"
+    },
+    {
+      "id": "A-009",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Head of Third-Party Risk",
+      "subject": "B10-03",
+      "action": "Correct the self-assessment and remediate the register exceptions that contradict it",
+      "finding": "CONTRADICTED_RATING: An inventory of third-party arrangements is maintained, delineated by risk and criticality. Self 4, validated 2, target 3 (contradicted by REGISTER_INCOMPLETE TP-13, UNREGISTERED_THIRD_PARTY INC-2026-071).",
+      "reference": "OSFI B-10 s.1.2.2, P2"
+    },
+    {
+      "id": "A-010",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Head of Third-Party Risk",
+      "subject": "B10-04",
+      "action": "Correct the self-assessment and remediate the register exceptions that contradict it",
+      "finding": "CONTRADICTED_RATING: A documented risk-based approach tiers arrangements using criticality factors (severity, substitutability, support for critical operations, exit impact). Self 3, validated 2, target 3 (contradicted by TIER_OVERRIDE_UNJUSTIFIED TP-05).",
+      "reference": "OSFI B-10 s.2.1"
+    },
+    {
+      "id": "A-011",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "General Counsel",
+      "subject": "B10-09",
+      "action": "Correct the self-assessment and remediate the register exceptions that contradict it",
+      "finding": "CONTRADICTED_RATING: Written agreements cover the Annex 2 provisions proportionate to risk and criticality. Self 3, validated 2, target 3 (contradicted by CONTRACT_EXPIRED TP-11, PROVISIONS_MISSING TP-01, PROVISIONS_MISSING TP-03, PROVISIONS_MISSING TP-05, PROVISIONS_MISSING TP-09).",
+      "reference": "OSFI B-10 s.2.3.1, P6"
+    },
+    {
+      "id": "A-012",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Head of Third-Party Risk",
+      "subject": "B10-13",
+      "action": "Correct the self-assessment and remediate the register exceptions that contradict it",
+      "finding": "CONTRADICTED_RATING: Exit plans exist for critical arrangements, covering stressed and non-stressed exits, and are reviewed. Self 3, validated 2, target 3 (contradicted by EXIT_PLAN_MISSING TP-03, EXIT_PLAN_MISSING TP-04, EXIT_PLAN_MISSING TP-09, EXIT_PLAN_UNTESTED TP-01).",
+      "reference": "OSFI B-10 s.2.3.5"
+    },
+    {
+      "id": "A-013",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Head of Third-Party Risk",
+      "subject": "B10-15",
+      "action": "Correct the self-assessment and remediate the register exceptions that contradict it",
+      "finding": "CONTRADICTED_RATING: Incident processes with third parties ensure prompt notification to the FRFI. Self 3, validated 2, target 3 (contradicted by VENDOR_NOTICE_LATE INC-2026-047, VENDOR_NOTICE_LATE INC-2026-066, VENDOR_NOTICE_LATE INC-2026-071, VENDOR_SLA_OVER_24H TP-01, VENDOR_SLA_OVER_24H TP-04, VENDOR_SLA_OVER_24H TP-09).",
+      "reference": "OSFI B-10 s.2.4.2, P11"
+    },
+    {
+      "id": "A-014",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Head of IT Operations",
+      "subject": "B13-17",
+      "action": "Correct the self-assessment and remediate the register exceptions that contradict it",
+      "finding": "CONTRADICTED_RATING: DR is tested against severe but plausible scenarios, including critical third-party technologies. Self 3, validated 2, target 3 (contradicted by BCP_NOT_TESTED TP-03, BCP_NOT_TESTED TP-04, BCP_NOT_TESTED TP-09).",
+      "reference": "OSFI B-13 s.2.9.3, P13"
+    },
+    {
+      "id": "A-015",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Head of Incident Response",
+      "subject": "B13-27",
+      "action": "Correct the self-assessment and remediate the register exceptions that contradict it",
+      "finding": "CONTRADICTED_RATING: Reportable incidents, including those at third parties, are reported to OSFI per the Technology and Cyber Security Incident Reporting Advisory (within 24 hours of determination). Self 4, validated 2, target 3 (contradicted by OSFI_NOT_REPORTED INC-2026-071, OSFI_REPORT_LATE INC-2026-047, VENDOR_SLA_OVER_24H TP-01, VENDOR_SLA_OVER_24H TP-04, VENDOR_SLA_OVER_24H TP-09).",
+      "reference": "OSFI B-13 s.3.4 / A.4, P17"
+    },
+    {
+      "id": "A-016",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "VP Deposit Operations",
+      "subject": "TP-01",
+      "action": "Refresh due diligence against the Annex 1 factors",
+      "finding": "DUE_DILIGENCE_STALE: LedgerCore Banking Systems: last 2025-09-15 (14 months; cycle 12)",
+      "reference": "B-10 s.2.2.2 (P4), Annex 1"
+    },
+    {
+      "id": "A-017",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Head of Payments",
+      "subject": "TP-03",
+      "action": "Develop stressed and non-stressed exit plans with triggers and playbooks",
+      "finding": "EXIT_PLAN_MISSING: PayRelay Networks: Critical-tier arrangement (substitutability 4/5) has no exit plan",
+      "reference": "B-10 s.2.3.5"
+    },
+    {
+      "id": "A-018",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Head of Client Experience",
+      "subject": "TP-08",
+      "action": "Escalate to the CRO; confirm contingency and exit readiness; increase monitoring",
+      "finding": "FINANCIAL_HEALTH_WEAK: Meridian Contact Centre: step-in and failure risk; confirm contingency and exit readiness",
+      "reference": "B-10 s.2.1.2, Annex 1"
+    },
+    {
+      "id": "A-019",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Chief AML Officer",
+      "subject": "TP-05",
+      "action": "Add audit and information-access rights for the FRFI and OSFI",
+      "finding": "NO_AUDIT_RIGHTS: Aurora KYC Data: agreement gives the FRFI (and OSFI) no audit or information rights",
+      "reference": "B-10 s.2.3.3 (P8)"
+    },
+    {
+      "id": "A-020",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Head of Digital",
+      "subject": "TP-09",
+      "action": "Add audit and information-access rights for the FRFI and OSFI",
+      "finding": "NO_AUDIT_RIGHTS: Orchid Conversational AI: agreement gives the FRFI (and OSFI) no audit or information rights",
+      "reference": "B-10 s.2.3.3 (P8)"
+    },
+    {
+      "id": "A-021",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "VP Deposit Operations",
+      "subject": "TP-01",
+      "action": "Negotiate the missing Annex 2 provisions at amendment or renewal",
+      "finding": "PROVISIONS_MISSING: LedgerCore Banking Systems: missing for a Critical-tier agreement: 13 Insurance, 14 Prudent risk management",
+      "reference": "B-10 s.2.3.1 (P6), Annex 2"
+    },
+    {
+      "id": "A-022",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Head of Payments",
+      "subject": "TP-03",
+      "action": "Negotiate the missing Annex 2 provisions at amendment or renewal",
+      "finding": "PROVISIONS_MISSING: PayRelay Networks: missing for a Critical-tier agreement: 13 Insurance",
+      "reference": "B-10 s.2.3.1 (P6), Annex 2"
+    },
+    {
+      "id": "A-023",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "VP Deposit Operations",
+      "subject": "TP-01",
+      "action": "Assess the material subcontractor(s) or obtain the provider's assessment",
+      "finding": "SUBCONTRACTOR_UNASSESSED: LedgerCore Banking Systems: no assessment of Kestrel Support Desk",
+      "reference": "B-10 s.2.2.4 (P5)"
+    },
+    {
+      "id": "A-024",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Chief AML Officer",
+      "subject": "TP-05",
+      "action": "Assess the material subcontractor(s) or obtain the provider's assessment",
+      "finding": "SUBCONTRACTOR_UNASSESSED: Aurora KYC Data: no assessment of Tessellate Hosting",
+      "reference": "B-10 s.2.2.4 (P5)"
+    },
+    {
+      "id": "A-025",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Chief AML Officer",
+      "subject": "TP-05",
+      "action": "Record an approved rationale for the override or restore the scored tier",
+      "finding": "TIER_OVERRIDE_UNJUSTIFIED: Aurora KYC Data: scored High (sev 3 + subst 3 + exit 2 = 8, supports critical operation) but recorded as Medium with no rationale",
+      "reference": "B-10 s.2.1"
+    },
+    {
+      "id": "A-026",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "VP Deposit Operations",
+      "subject": "TP-01",
+      "action": "Amend the notification clause to a few hours for suspected incidents, well inside 24h",
+      "finding": "VENDOR_SLA_OVER_24H: LedgerCore Banking Systems: vendor has 72h to notify; the FRFI must report to OSFI within 24h",
+      "reference": "B-10 s.2.4.2 (P11), Annex 2 #8"
+    },
+    {
+      "id": "A-027",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "CISO",
+      "subject": "TP-04",
+      "action": "Amend the notification clause to a few hours for suspected incidents, well inside 24h",
+      "finding": "VENDOR_SLA_OVER_24H: Cobalt Managed SOC: vendor has 48h to notify; the FRFI must report to OSFI within 24h",
+      "reference": "B-10 s.2.4.2 (P11), Annex 2 #8"
+    },
+    {
+      "id": "A-028",
+      "priority": "P2",
+      "due": "2027-02-20",
+      "severity": "High",
+      "owner": "Head of Digital",
+      "subject": "TP-09",
+      "action": "Amend the notification clause to a few hours for suspected incidents, well inside 24h",
+      "finding": "VENDOR_SLA_OVER_24H: Orchid Conversational AI: vendor has 72h to notify; the FRFI must report to OSFI within 24h",
+      "reference": "B-10 s.2.4.2 (P11), Annex 2 #8"
+    },
+    {
+      "id": "A-029",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Client Operations",
+      "subject": "INC-2026-066",
+      "action": "Raise the breach with the provider; record notification times on every incident",
+      "finding": "VENDOR_NOTICE_LATE: Misdirected client statement batch: notified after 52.0h with no contractual obligation to measure against",
+      "reference": "B-10 s.2.4.2 (P11), Annex 2 #8"
+    },
+    {
+      "id": "A-030",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Incident Response",
+      "subject": "INC-2026-071",
+      "action": "Raise the breach with the provider; record notification times on every incident",
+      "finding": "VENDOR_NOTICE_LATE: Document exposure at e-signature provider: notified after 25.0h with no contractual obligation to measure against",
+      "reference": "B-10 s.2.4.2 (P11), Annex 2 #8"
+    },
+    {
+      "id": "A-031",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Payments",
+      "subject": "TP-03",
+      "action": "Obtain a current SOC 2 Type II or equivalent and review exceptions and CUECs",
+      "finding": "ASSURANCE_STALE: PayRelay Networks: SOC 2 / equivalent last 2025-05-31 (17 months; cycle 15)",
+      "reference": "B-10 s.2.3.3 (P8), s.2.4.1 (P10)"
+    },
+    {
+      "id": "A-032",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Chief AML Officer",
+      "subject": "TP-05",
+      "action": "Obtain a current SOC 2 Type II or equivalent and review exceptions and CUECs",
+      "finding": "ASSURANCE_STALE: Aurora KYC Data: SOC 2 / equivalent never performed",
+      "reference": "B-10 s.2.3.3 (P8), s.2.4.1 (P10)"
+    },
+    {
+      "id": "A-033",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Digital",
+      "subject": "TP-09",
+      "action": "Obtain a current SOC 2 Type II or equivalent and review exceptions and CUECs",
+      "finding": "ASSURANCE_STALE: Orchid Conversational AI: SOC 2 / equivalent never performed",
+      "reference": "B-10 s.2.3.3 (P8), s.2.4.1 (P10)"
+    },
+    {
+      "id": "A-034",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "CISO",
+      "subject": "TP-04",
+      "action": "Obtain provider BCP/DR test results or run a joint test",
+      "finding": "BCP_NOT_TESTED: Cobalt Managed SOC: last 2025-08-12 (15 months; cycle 12)",
+      "reference": "B-10 s.2.3.4 (P9); B-13 s.2.9.3 (P13)"
+    },
+    {
+      "id": "A-035",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Digital",
+      "subject": "TP-09",
+      "action": "Obtain provider BCP/DR test results or run a joint test",
+      "finding": "BCP_NOT_TESTED: Orchid Conversational AI: never performed",
+      "reference": "B-10 s.2.3.4 (P9); B-13 s.2.9.3 (P13)"
+    },
+    {
+      "id": "A-036",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "VP Deposit Operations",
+      "subject": "TP-01",
+      "action": "Evaluate customer-managed or external key management for restricted data",
+      "finding": "CLOUD_KEYS_PROVIDER: LedgerCore Banking Systems: consider customer-managed or external keys",
+      "reference": "B-10 s.4.3; B-13 s.3.2 (P15)"
+    },
+    {
+      "id": "A-037",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Chief AML Officer",
+      "subject": "TP-05",
+      "action": "Evaluate customer-managed or external key management for restricted data",
+      "finding": "CLOUD_KEYS_PROVIDER: Aurora KYC Data: consider customer-managed or external keys",
+      "reference": "B-10 s.4.3; B-13 s.3.2 (P15)"
+    },
+    {
+      "id": "A-038",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "VP Deposit Operations",
+      "subject": "TP-01",
+      "action": "Assess portability of workloads and data; reflect in the exit plan",
+      "finding": "CLOUD_PORTABILITY: LedgerCore Banking Systems: no assessment of how workloads and data would move",
+      "reference": "B-10 s.4.4, s.2.3.5"
+    },
+    {
+      "id": "A-039",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Chief Risk Officer",
+      "subject": "US",
+      "action": "Assess legal, political and data-residency risk for the jurisdiction",
+      "finding": "CONCENTRATION_GEOGRAPHY: 4 Critical/High arrangements operate from US: TP-02, TP-04, TP-13, TP-09",
+      "reference": "B-10 s.2.2.3, Annex 1 #11"
+    },
+    {
+      "id": "A-040",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Third-Party Risk",
+      "subject": "B10-05",
+      "action": "Correct the self-assessment and remediate the register exceptions that contradict it",
+      "finding": "CONTRADICTED_RATING: Risk assessments are performed before entering an arrangement and periodically thereafter. Self 3, validated 2, target 3 (contradicted by RISK_ASSESSMENT_STALE TP-05).",
+      "reference": "OSFI B-10 s.2.2.1, P3"
+    },
+    {
+      "id": "A-041",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Procurement",
+      "subject": "B10-06",
+      "action": "Correct the self-assessment and remediate the register exceptions that contradict it",
+      "finding": "CONTRADICTED_RATING: Due diligence is performed before contracting and refreshed on a risk-based cycle (Annex 1 factors). Self 3, validated 2, target 3 (contradicted by DUE_DILIGENCE_STALE TP-01, FINANCIAL_HEALTH_WEAK TP-08).",
+      "reference": "OSFI B-10 s.2.2.2, P4"
+    },
+    {
+      "id": "A-042",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Third-Party Risk",
+      "subject": "B10-07",
+      "action": "Correct the self-assessment and remediate the register exceptions that contradict it",
+      "finding": "CONTRADICTED_RATING: Concentration risk is assessed at supplier, subcontractor and geographic level. Self 3, validated 2, target 3 (contradicted by CONCENTRATION_FOURTH_PARTY Tessellate Hosting, CONCENTRATION_GEOGRAPHY US, CONCENTRATION_PROVIDER Nimbus Cloud).",
+      "reference": "OSFI B-10 s.2.2.3"
+    },
+    {
+      "id": "A-043",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "General Counsel",
+      "subject": "B10-11",
+      "action": "Correct the self-assessment and remediate the register exceptions that contradict it",
+      "finding": "CONTRADICTED_RATING: Agreements give timely access to information and audit rights for the FRFI and OSFI. Self 3, validated 2, target 3 (contradicted by ASSURANCE_STALE TP-03, ASSURANCE_STALE TP-05, ASSURANCE_STALE TP-09, NO_AUDIT_RIGHTS TP-05, NO_AUDIT_RIGHTS TP-09).",
+      "reference": "OSFI B-10 s.2.3.3, P8"
+    },
+    {
+      "id": "A-044",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "CISO",
+      "subject": "B10-18",
+      "action": "Correct the self-assessment and remediate the register exceptions that contradict it",
+      "finding": "CONTRADICTED_RATING: Cloud arrangements meet cloud-specific requirements such as data protection and key management. Self 3, validated 2, target 3 (contradicted by CLOUD_KEYS_PROVIDER TP-01, CLOUD_KEYS_PROVIDER TP-05).",
+      "reference": "OSFI B-10 s.4.3"
+    },
+    {
+      "id": "A-045",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Incident Response",
+      "subject": "B13-14",
+      "action": "Correct the self-assessment and remediate the register exceptions that contradict it",
+      "finding": "CONTRADICTED_RATING: Notification triggers are defined and incident processes are tested periodically with third parties. Self 3, validated 2, target 3 (contradicted by VENDOR_NOTICE_LATE INC-2026-047, VENDOR_NOTICE_LATE INC-2026-066, VENDOR_NOTICE_LATE INC-2026-071).",
+      "reference": "OSFI B-13 s.2.7.2, P10"
+    },
+    {
+      "id": "A-046",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "CISO",
+      "subject": "B13-23",
+      "action": "Correct the self-assessment and remediate the register exceptions that contradict it",
+      "finding": "CONTRADICTED_RATING: Data is protected by classification, encryption and key management proportionate to sensitivity. Self 3, validated 2, target 3 (contradicted by CLOUD_KEYS_PROVIDER TP-01, CLOUD_KEYS_PROVIDER TP-05).",
+      "reference": "OSFI B-13 s.3.2, P15"
+    },
+    {
+      "id": "A-047",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Client Operations",
+      "subject": "TP-06",
+      "action": "Require encryption at rest and verify it through assurance or testing",
+      "finding": "DATA_SECURITY_GAP: Fernhill Print & Mail: confidential data without encryption at rest",
+      "reference": "B-10 s.2.3.2 (P7); B-13 s.3.2 (P15)"
+    },
+    {
+      "id": "A-048",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Client Operations",
+      "subject": "TP-06",
+      "action": "Refresh due diligence against the Annex 1 factors",
+      "finding": "DUE_DILIGENCE_STALE: Fernhill Print & Mail: last 2023-10-02 (37 months; cycle 36)",
+      "reference": "B-10 s.2.2.2 (P4), Annex 1"
+    },
+    {
+      "id": "A-049",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "CISO",
+      "subject": "TP-04",
+      "action": "Develop stressed and non-stressed exit plans with triggers and playbooks",
+      "finding": "EXIT_PLAN_MISSING: Cobalt Managed SOC: High-tier arrangement (substitutability 3/5) has no exit plan",
+      "reference": "B-10 s.2.3.5"
+    },
+    {
+      "id": "A-050",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Digital",
+      "subject": "TP-09",
+      "action": "Develop stressed and non-stressed exit plans with triggers and playbooks",
+      "finding": "EXIT_PLAN_MISSING: Orchid Conversational AI: High-tier arrangement (substitutability 3/5) has no exit plan",
+      "reference": "B-10 s.2.3.5"
+    },
+    {
+      "id": "A-051",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "VP Deposit Operations",
+      "subject": "TP-01",
+      "action": "Walk through or test the exit plan and record the results",
+      "finding": "EXIT_PLAN_UNTESTED: LedgerCore Banking Systems: exit plan documented but never tested or walked through",
+      "reference": "B-10 s.2.3.5"
+    },
+    {
+      "id": "A-052",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "CISO",
+      "subject": "B13-21",
+      "action": "Close the maturity gap: document, apply consistently and retain evidence",
+      "finding": "MATURITY_GAP: Identity and access management enforces least privilege and MFA, including privileged, remote and third-party access. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-13 s.3.2, P15"
+    },
+    {
+      "id": "A-053",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "CIO",
+      "subject": "B13-08",
+      "action": "Document a proportionality rationale approved by 2LoD, or assess the expectation",
+      "finding": "NA_CORE_EXPECTATION: End-of-life and legacy technology is tracked with risk assessments and remediation or retirement plans. Marked N/A (no justification recorded). B-10 and B-13 apply to all FRFIs, scaled to size and complexity.",
+      "reference": "OSFI B-13 s.2.2, P5"
+    },
+    {
+      "id": "A-054",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "CISO",
+      "subject": "B13-09",
+      "action": "Assign an owner and complete the assessment",
+      "finding": "NOT_ASSESSED: Technology projects apply governance with risk assessment at defined gates. Self 0, validated 0, target 3 (no response recorded (scored 0)).",
+      "reference": "OSFI B-13 s.2.3, P6"
+    },
+    {
+      "id": "A-055",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Chief AML Officer",
+      "subject": "TP-05",
+      "action": "Negotiate the missing Annex 2 provisions at amendment or renewal",
+      "finding": "PROVISIONS_MISSING: Aurora KYC Data: missing for a High-tier agreement: 11 Business continuity and recovery",
+      "reference": "B-10 s.2.3.1 (P6), Annex 2"
+    },
+    {
+      "id": "A-056",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Digital",
+      "subject": "TP-09",
+      "action": "Negotiate the missing Annex 2 provisions at amendment or renewal",
+      "finding": "PROVISIONS_MISSING: Orchid Conversational AI: missing for a High-tier agreement: 3 Use of subcontractors, 11 Business continuity and recovery",
+      "reference": "B-10 s.2.3.1 (P6), Annex 2"
+    },
+    {
+      "id": "A-057",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Third-Party Risk",
+      "subject": "TP-13",
+      "action": "Complete the register entry (owner, hosting provider, location)",
+      "finding": "REGISTER_INCOMPLETE: Vantage Workspace: register entry has no owner",
+      "reference": "B-10 s.1.1, s.1.2.2"
+    },
+    {
+      "id": "A-058",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Chief AML Officer",
+      "subject": "TP-05",
+      "action": "Refresh the third-party risk assessment",
+      "finding": "RISK_ASSESSMENT_STALE: Aurora KYC Data: last 2025-07-30 (15 months; cycle 12)",
+      "reference": "B-10 s.2.2.1 (P3)"
+    },
+    {
+      "id": "A-059",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Client Operations",
+      "subject": "TP-06",
+      "action": "Refresh the third-party risk assessment",
+      "finding": "RISK_ASSESSMENT_STALE: Fernhill Print & Mail: last 2024-06-11 (29 months; cycle 24)",
+      "reference": "B-10 s.2.2.1 (P3)"
+    },
+    {
+      "id": "A-060",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "CISO",
+      "subject": "TP-04",
+      "action": "Assess the material subcontractor(s) or obtain the provider's assessment",
+      "finding": "SUBCONTRACTOR_UNASSESSED: Cobalt Managed SOC: no assessment of Orbitel Analytics",
+      "reference": "B-10 s.2.2.4 (P5)"
+    },
+    {
+      "id": "A-061",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Digital",
+      "subject": "TP-09",
+      "action": "Assess the material subcontractor(s) or obtain the provider's assessment",
+      "finding": "SUBCONTRACTOR_UNASSESSED: Orchid Conversational AI: no assessment of Tessellate Hosting, Lumen Model Labs",
+      "reference": "B-10 s.2.2.4 (P5)"
+    },
+    {
+      "id": "A-062",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of IT Operations",
+      "subject": "B13-07",
+      "action": "Attach evidence (or test the control) to support the rating, or lower the rating",
+      "finding": "UNSUPPORTED_RATING: The technology asset inventory is complete, includes third-party assets, and classifies criticality. Self 3, validated 2, target 3 (no evidence referenced).",
+      "reference": "OSFI B-13 s.2.2, P5"
+    },
+    {
+      "id": "A-063",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of IT Operations",
+      "subject": "B13-18",
+      "action": "Attach evidence (or test the control) to support the rating, or lower the rating",
+      "finding": "UNSUPPORTED_RATING: Backups follow a standard with protected copies and periodic restore testing. Self 3, validated 2, target 3 (last tested 2025-04-11 (over 12 months)).",
+      "reference": "OSFI B-13 s.2.9.1, P12"
+    },
+    {
+      "id": "A-064",
+      "priority": "P3",
+      "due": "2027-05-21",
+      "severity": "Medium",
+      "owner": "Head of Client Operations",
+      "subject": "TP-06",
+      "action": "Amend the notification clause to a few hours for suspected incidents, well inside 24h",
+      "finding": "VENDOR_SLA_OVER_24H: Fernhill Print & Mail: no notification obligation",
+      "reference": "B-10 s.2.4.2 (P11), Annex 2 #8"
+    },
+    {
+      "id": "A-065",
+      "priority": "P4",
+      "due": "2027-11-22",
+      "severity": "Low",
+      "owner": "Head of Incident Response",
+      "subject": "INC-2026-071",
+      "action": "Set a time limit for reportability determination in the incident procedure",
+      "finding": "SLOW_DETERMINATION: Document exposure at e-signature provider: 102.0h from awareness to determination; a slow determination quietly delays the OSFI clock",
+      "reference": "OSFI Incident Reporting Advisory; B-13 s.3.4"
+    },
+    {
+      "id": "A-066",
+      "priority": "P4",
+      "due": "2027-11-22",
+      "severity": "Low",
+      "owner": "Head of Third-Party Risk",
+      "subject": "B10-08",
+      "action": "Close the maturity gap: document, apply consistently and retain evidence",
+      "finding": "MATURITY_GAP: Subcontracting is identified before entry and subcontractors of critical services are assessed. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-10 s.2.2.4, P5"
+    },
+    {
+      "id": "A-067",
+      "priority": "P4",
+      "due": "2027-11-22",
+      "severity": "Low",
+      "owner": "Head of Third-Party Risk",
+      "subject": "B10-12",
+      "action": "Close the maturity gap: document, apply consistently and retain evidence",
+      "finding": "MATURITY_GAP: Third parties maintain tested BCP/DR, and the FRFI reviews or participates in the tests. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-10 s.2.3.4, P9"
+    },
+    {
+      "id": "A-068",
+      "priority": "P4",
+      "due": "2027-11-22",
+      "severity": "Low",
+      "owner": "CISO",
+      "subject": "B10-17",
+      "action": "Close the maturity gap: document, apply consistently and retain evidence",
+      "finding": "MATURITY_GAP: Technology and cyber roles and responsibilities are defined with each provider (shared responsibility). Self 2, validated 2, target 3.",
+      "reference": "OSFI B-10 s.4.1"
+    },
+    {
+      "id": "A-069",
+      "priority": "P4",
+      "due": "2027-11-22",
+      "severity": "Low",
+      "owner": "CIO",
+      "subject": "B10-19",
+      "action": "Close the maturity gap: document, apply consistently and retain evidence",
+      "finding": "MATURITY_GAP: Cloud portability is assessed for critical cloud arrangements. Self 1, validated 1, target 3.",
+      "reference": "OSFI B-10 s.4.4"
+    },
+    {
+      "id": "A-070",
+      "priority": "P4",
+      "due": "2027-11-22",
+      "severity": "Low",
+      "owner": "CIO",
+      "subject": "B13-06",
+      "action": "Close the maturity gap: document, apply consistently and retain evidence",
+      "finding": "MATURITY_GAP: An architecture framework sets principles for scalability, resilience and security of the technology estate. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-13 s.2.1, P4"
+    },
+    {
+      "id": "A-071",
+      "priority": "P4",
+      "due": "2027-11-22",
+      "severity": "Low",
+      "owner": "CIO",
+      "subject": "B13-10",
+      "action": "Close the maturity gap: document, apply consistently and retain evidence",
+      "finding": "MATURITY_GAP: The SDLC embeds security requirements and testing; acquired systems are risk assessed before use. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-13 s.2.4, P7"
+    },
+    {
+      "id": "A-072",
+      "priority": "P4",
+      "due": "2027-11-22",
+      "severity": "Low",
+      "owner": "Head of IT Operations",
+      "subject": "B13-15",
+      "action": "Close the maturity gap: document, apply consistently and retain evidence",
+      "finding": "MATURITY_GAP: Service levels and capacity are defined, monitored and reported for critical services. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-13 s.2.8, P11"
+    },
+    {
+      "id": "A-073",
+      "priority": "P4",
+      "due": "2027-11-22",
+      "severity": "Low",
+      "owner": "CISO",
+      "subject": "B13-20",
+      "action": "Close the maturity gap: document, apply consistently and retain evidence",
+      "finding": "MATURITY_GAP: Threat intelligence informs threat assessments and control priorities. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-13 s.3.1, P14"
+    },
+    {
+      "id": "A-074",
+      "priority": "P4",
+      "due": "2027-11-22",
+      "severity": "Low",
+      "owner": "CISO",
+      "subject": "B13-22",
+      "action": "Close the maturity gap: document, apply consistently and retain evidence",
+      "finding": "MATURITY_GAP: Secure configuration baselines are defined and monitored, including for third-party managed systems. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-13 s.3.2, P15"
+    },
+    {
+      "id": "A-075",
+      "priority": "P4",
+      "due": "2027-11-22",
+      "severity": "Low",
+      "owner": "Head of Incident Response",
+      "subject": "B13-28",
+      "action": "Close the maturity gap: document, apply consistently and retain evidence",
+      "finding": "MATURITY_GAP: Post-incident reviews capture lessons learned and drive control improvements. Self 2, validated 2, target 3.",
+      "reference": "OSFI B-13 s.3.4, P17"
+    },
+    {
+      "id": "A-076",
+      "priority": "P4",
+      "due": "2027-11-22",
+      "severity": "Low",
+      "owner": "Facilities Manager",
+      "subject": "TP-12",
+      "action": "Put a written agreement in place or document compensating controls (B-10 s.3.2)",
+      "finding": "NO_WRITTEN_AGREEMENT: Pinecrest Office Supplies: Low-tier arrangement operating without a written contract",
+      "reference": "B-10 s.2.3.1 (P6), s.3.2"
+    },
+    {
+      "id": "A-077",
+      "priority": "P4",
+      "due": "2027-11-22",
+      "severity": "Low",
+      "owner": "Head of Client Operations",
+      "subject": "TP-06",
+      "action": "Negotiate the missing Annex 2 provisions at amendment or renewal",
+      "finding": "PROVISIONS_MISSING: Fernhill Print & Mail: missing for a Medium-tier agreement: 8 Notifications to the FRFI",
+      "reference": "B-10 s.2.3.1 (P6), Annex 2"
+    }
+  ],
+  "warnings": []
+}
