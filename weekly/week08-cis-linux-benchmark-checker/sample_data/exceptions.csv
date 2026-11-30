@@ -1,0 +1,6 @@
+id,check_id,host,justification,approved_by,expires
+EX-01,NET-IP-FORWARD,mc-web01,Docker bridge networking requires IPv4 forwarding until migration to the managed container platform (CHG-4471),Head of Infrastructure,2027-03-31
+EX-02,SSH-MAX-AUTH,mc-jump01,Smart-card middleware retries count as auth attempts during the PIV pilot,CISO,2026-09-30
+EX-03,ACC-SYS-SHELL,mc-db01,Vendor maintenance scripts run as postgres with a login shell,,2027-06-30
+EX-04,SVC-CUPS,mc-web01,Label printing for the branch kiosk project,Head of Infrastructure,2027-01-31
+EX-05,SUDO-LOG,mc-jump01,Sudo activity is captured by the PAM session recorder instead,IT Operations Manager,

@@ -1,0 +1,4 @@
+auth required pam_env.so
+auth required pam_faillock.so preauth silent
+auth sufficient pam_unix.so
+auth [default=die] pam_faillock.so authfail

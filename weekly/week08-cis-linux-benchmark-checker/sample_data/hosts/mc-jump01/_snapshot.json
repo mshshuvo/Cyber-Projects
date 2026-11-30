@@ -1,0 +1,63 @@
+{
+  "hostname": "mc-jump01",
+  "os": "Rocky Linux 9.4 (Blue Onyx)",
+  "collected_at": "2026-11-27T21:40:00+00:00",
+  "collected_from_root": "/",
+  "skipped_unreadable": [],
+  "stat": {
+    "/boot/grub2/grub.cfg": {
+      "mode": "0600",
+      "uid": 0,
+      "gid": 0,
+      "is_dir": false
+    },
+    "/etc/cron.d": {
+      "mode": "0700",
+      "uid": 0,
+      "gid": 0,
+      "is_dir": true
+    },
+    "/etc/crontab": {
+      "mode": "0644",
+      "uid": 0,
+      "gid": 0,
+      "is_dir": false
+    },
+    "/etc/group": {
+      "mode": "0644",
+      "uid": 0,
+      "gid": 0,
+      "is_dir": false
+    },
+    "/etc/gshadow": {
+      "mode": "0000",
+      "uid": 0,
+      "gid": 0,
+      "is_dir": false
+    },
+    "/etc/passwd": {
+      "mode": "0644",
+      "uid": 0,
+      "gid": 0,
+      "is_dir": false
+    },
+    "/etc/shadow": {
+      "mode": "0000",
+      "uid": 0,
+      "gid": 0,
+      "is_dir": false
+    },
+    "/etc/ssh/sshd_config": {
+      "mode": "0600",
+      "uid": 0,
+      "gid": 0,
+      "is_dir": false
+    },
+    "/var/lib/rpm": {
+      "mode": "0755",
+      "uid": 0,
+      "gid": 0,
+      "is_dir": true
+    }
+  }
+}

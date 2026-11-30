@@ -1,0 +1,6 @@
+Defaults !visiblepw
+Defaults always_set_home
+Defaults use_pty
+root ALL=(ALL) ALL
+%wheel ALL=(ALL) ALL
+#includedir /etc/sudoers.d

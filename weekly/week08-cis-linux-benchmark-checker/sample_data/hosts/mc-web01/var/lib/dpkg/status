@@ -1,0 +1,35 @@
+Package: openssh-server
+Status: install ok installed
+Architecture: amd64
+
+Package: nginx
+Status: install ok installed
+Architecture: amd64
+
+Package: chrony
+Status: install ok installed
+Architecture: amd64
+
+Package: ufw
+Status: install ok installed
+Architecture: amd64
+
+Package: rsyslog
+Status: install ok installed
+Architecture: amd64
+
+Package: sudo
+Status: install ok installed
+Architecture: amd64
+
+Package: docker.io
+Status: install ok installed
+Architecture: amd64
+
+Package: libpam-pwquality
+Status: install ok installed
+Architecture: amd64
+
+Package: inetutils-telnet
+Status: install ok installed
+Architecture: amd64

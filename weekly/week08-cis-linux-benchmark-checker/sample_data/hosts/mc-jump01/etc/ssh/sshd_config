@@ -1,0 +1,21 @@
+# Maplecrest baseline sshd_config
+Include /etc/ssh/sshd_config.d/*.conf
+
+Port 22
+PermitRootLogin no
+PermitEmptyPasswords no
+PasswordAuthentication no
+HostbasedAuthentication no
+IgnoreRhosts yes
+X11Forwarding no
+LoginGraceTime 60
+ClientAliveInterval 900
+ClientAliveCountMax 3
+LogLevel VERBOSE
+PermitUserEnvironment no
+Banner /etc/issue.net
+Subsystem sftp /usr/libexec/openssh/sftp-server
+
+Match Group sftp-only
+    X11Forwarding yes
+    ForceCommand internal-sftp

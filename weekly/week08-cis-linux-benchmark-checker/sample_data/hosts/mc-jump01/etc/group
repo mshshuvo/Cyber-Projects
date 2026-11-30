@@ -1,0 +1,4 @@
+root:x:0:
+bin:x:1:
+wheel:x:10:s.nguyen,a.okafor
+sshd:x:74:

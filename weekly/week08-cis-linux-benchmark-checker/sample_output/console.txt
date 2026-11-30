@@ -1,0 +1,51 @@
+CIS Linux Benchmark checker (read-only)  as of 2026-11-29
+Checks: 78 (Level 1: 76, Level 2: 2)   Hosts: 3
+====================================================================================================
+Host        OS                          Score  w/ exc  PASS FAIL  EXC  MAN   NA  ERR  High fails
+mc-db01     Ubuntu 22.04.5 LTS          89.7%   89.7%    70    8    0    0    0    0           1
+mc-jump01   Rocky Linux 9.4 (Blue On…   89.3%   89.3%    65    8    0    5    0    0           0
+mc-web01    Ubuntu 24.04.1 LTS          86.3%   87.8%    65    9    1    0    3    0           1
+Score = severity-weighted pass rate (High 3, Medium 2, Low 1). 'w/ exc' credits approved exceptions.
+
+Systemic failures: fail on every host where they apply (fix the build image, not each host)
+  [Medium] MOD-USBSTORAGE       Ensure usb-storage kernel module is not available
+  [Low   ] SUDO-LOG             Ensure sudo has a dedicated log file
+
+mc-db01: 8 failure(s), top:
+  [High  ] ACC-EMPTY-PW         accounts with an empty password: svc_backup
+  [Medium] MOD-USBSTORAGE       not loaded now, but loadable on demand (no install directive)
+  [Medium] ACC-SYS-SHELL        system accounts with a login shell: postgres (/bin/bash), svc_backup …
+  [Medium] PWD-LOCKOUT          pam_faillock is not in the PAM auth stack, so no lockout is enforced …
+  [Medium] PWD-MAX-DAYS         1 user(s) with a password exceed it in /etc/shadow: j.tremblay
+  [Low   ] NET-LOG-MARTIANS     net.ipv4.conf.all.log_martians: /etc/sysctl.d/60-cis.conf:15 sets 1 b…
+  [Low   ] NET-SEND-REDIRECTS   net.ipv4.conf.all.send_redirects: running 0 but /etc/sysctl.d/99-dbve…
+  [Low   ] SUDO-LOG             Defaults logfile not set
+
+mc-jump01: 8 failure(s), top:
+  [Medium] MNT-DEVSHM-NOEXEC    /dev/shm mounted without noexec (options: nodev,nosuid,relatime,rw)
+  [Medium] MOD-USBSTORAGE       blacklisted only: blacklist stops alias autoloading, an explicit `mod…
+  [Medium] PERM-CRONTAB         /etc/crontab 0644 root:root: mode more permissive than 0600
+  [Medium] SSH-IDLE             ClientAliveInterval 900 (/etc/ssh/sshd_config:12), ClientAliveCountMa…
+  [Medium] SSH-MAX-AUTH         MaxAuthTries 6 (compiled-in default); expected 4 or less
+  [Medium] AUD-IDENTITY         not watched for write/attribute changes: /etc/sudoers
+  [Low   ] SSH-X11              X11Forwarding yes (/etc/ssh/sshd_config.d/50-redhat.conf:7); ignored …
+  [Low   ] SUDO-LOG             Defaults logfile not set
+
+mc-web01: 9 failure(s), top:
+  [High  ] SSH-ROOT-LOGIN       PermitRootLogin yes (/etc/ssh/sshd_config.d/10-provisioning.conf:2); …
+  [Medium] MNT-TMP              /tmp is not a separate mount; it shares the root filesystem
+  [Medium] MOD-USBSTORAGE       not loaded now, but loadable on demand (no install directive)
+  [Medium] PERM-GRUB            /boot/grub/grub.cfg 0444 root:root: mode more permissive than 0600
+  [Medium] SVC-AVAHI            enabled: avahi-daemon.service, avahi-daemon.socket
+  [Medium] AUD-ENABLED          auditd.service not enabled
+  [Low   ] BAN-ISSUE-NET        /etc/issue.net discloses OS details: Ubuntu
+  [Low   ] PKG-TELNET           installed: inetutils-telnet
+  ... 1 more in report.md
+
+Exception register issues
+  EX-02    EXPIRED        SSH-MAX-AUTH on mc-jump01: expired 2026-09-30; finding stands
+  EX-03    NO_APPROVER    ACC-SYS-SHELL on mc-db01: no approver recorded; not applied
+  EX-04    STALE          SVC-CUPS now passes on mc-web01; retire the exception
+  EX-05    NO_EXPIRY      SUDO-LOG on mc-jump01: no expiry date; not applied
+
+Reports written to sample_output/ (report.md, report.json, results.csv)

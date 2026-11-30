@@ -1,0 +1,3844 @@
+{
+  "organization": "Maplecrest Credit Union (fictional)",
+  "as_of": "2026-11-29",
+  "hosts": [
+    {
+      "hostname": "mc-db01",
+      "os": "Ubuntu 22.04.5 LTS",
+      "source": "snapshot",
+      "collected_at": "2026-11-27T21:40:00+00:00",
+      "score": 89.7,
+      "score_with_exceptions": 89.7,
+      "counts": {
+        "PASS": 70,
+        "FAIL": 8,
+        "EXCEPTION": 0,
+        "MANUAL": 0,
+        "NA": 0,
+        "ERROR": 0
+      },
+      "results": [
+        {
+          "id": "MOD-CRAMFS",
+          "title": "Ensure cramfs kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-FREEVXFS",
+          "title": "Ensure freevxfs kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-HFS",
+          "title": "Ensure hfs kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-HFSPLUS",
+          "title": "Ensure hfsplus kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-JFFS2",
+          "title": "Ensure jffs2 kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-UDF",
+          "title": "Ensure udf kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-USBSTORAGE",
+          "title": "Ensure usb-storage kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "FAIL",
+          "evidence": "not loaded now, but loadable on demand (no install directive)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-TMP",
+          "title": "Ensure /tmp is a separate partition",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/tmp is a separate mount",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-TMP-NODEV",
+          "title": "Ensure nodev option set on /tmp",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "/tmp mounted with nodev",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-TMP-NOSUID",
+          "title": "Ensure nosuid option set on /tmp",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/tmp mounted with nosuid",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-TMP-NOEXEC",
+          "title": "Ensure noexec option set on /tmp",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/tmp mounted with noexec",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-DEVSHM-NODEV",
+          "title": "Ensure nodev option set on /dev/shm",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "/dev/shm mounted with nodev",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-DEVSHM-NOSUID",
+          "title": "Ensure nosuid option set on /dev/shm",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/dev/shm mounted with nosuid",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-DEVSHM-NOEXEC",
+          "title": "Ensure noexec option set on /dev/shm",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/dev/shm mounted with noexec",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "SYS-ASLR",
+          "title": "Ensure address space layout randomization is enabled",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "kernel.randomize_va_space=2",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "SYS-SUID-DUMP",
+          "title": "Ensure core dumps of setuid programs are restricted",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "fs.suid_dumpable=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "SYS-PTRACE",
+          "title": "Ensure ptrace_scope is restricted",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "kernel.yama.ptrace_scope=1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MAC-ENABLED",
+          "title": "Ensure a mandatory access control system (AppArmor/SELinux) is enabled",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "AppArmor enabled in the running kernel",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "BAN-ISSUE",
+          "title": "Ensure /etc/issue does not disclose OS information",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "/etc/issue has no OS or kernel details",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "BAN-ISSUE-NET",
+          "title": "Ensure /etc/issue.net does not disclose OS information",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "/etc/issue.net has no OS or kernel details",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "PERM-GRUB",
+          "title": "Ensure permissions on /boot/grub/grub.cfg are configured",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/boot/grub/grub.cfg 0600 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "SVC-AVAHI",
+          "title": "Ensure Avahi (mDNS) daemon is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "SVC-CUPS",
+          "title": "Ensure CUPS print server is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "SVC-RPCBIND",
+          "title": "Ensure rpcbind is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "SVC-NFS",
+          "title": "Ensure NFS server is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "SVC-SNMP",
+          "title": "Ensure SNMP daemon is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "SVC-FTP",
+          "title": "Ensure FTP server is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "SVC-TELNETD",
+          "title": "Ensure telnet server / inetd is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "SVC-RSYNC",
+          "title": "Ensure rsync daemon is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "PKG-TELNET",
+          "title": "Ensure telnet client is not installed",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not installed",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "PKG-RSH",
+          "title": "Ensure rsh client is not installed",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not installed",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "PKG-NIS",
+          "title": "Ensure NIS client is not installed",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not installed",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "PKG-TALK",
+          "title": "Ensure talk client is not installed",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not installed",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "PKG-FTP",
+          "title": "Ensure FTP client is not installed",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not installed",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "TIME-SYNC",
+          "title": "Ensure a single time synchronization daemon is in use",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "chrony.service enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "8.4",
+            "nist_csf": "PR.PS-04",
+            "iso27001": "A.8.17",
+            "pci_dss": "10.6.1"
+          }
+        },
+        {
+          "id": "PERM-CRONTAB",
+          "title": "Ensure permissions on /etc/crontab are configured",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/crontab 0600 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "PERM-CRON-D",
+          "title": "Ensure permissions on /etc/cron.d are configured",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/cron.d 0700 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "NET-IP-FORWARD",
+          "title": "Ensure IP forwarding is disabled",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "net.ipv4.ip_forward=0, net.ipv6.conf.all.forwarding=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-SEND-REDIRECTS",
+          "title": "Ensure packet redirect sending is disabled",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Low",
+          "status": "FAIL",
+          "evidence": "net.ipv4.conf.all.send_redirects: running 0 but /etc/sysctl.d/99-dbvendor-tuning.conf:3 sets 1, so it reverts at reboot",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-ACCEPT-REDIRECTS",
+          "title": "Ensure ICMP redirects are not accepted",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "net.ipv4.conf.all.accept_redirects=0, net.ipv4.conf.default.accept_redirects=0, net.ipv6.conf.all.accept_redirects=0, net.ipv6.conf.default.accept_redirects=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-SOURCE-ROUTE",
+          "title": "Ensure source routed packets are not accepted",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "net.ipv4.conf.all.accept_source_route=0, net.ipv4.conf.default.accept_source_route=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-LOG-MARTIANS",
+          "title": "Ensure suspicious packets are logged",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Low",
+          "status": "FAIL",
+          "evidence": "net.ipv4.conf.all.log_martians: /etc/sysctl.d/60-cis.conf:15 sets 1 but running value is 0 (config never loaded, or changed at runtime); net.ipv4.conf.default.log_martians: /etc/sysctl.d/60-cis.conf:16 sets 1 but running value is 0 (config never loaded, or changed at runtime)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-ICMP-BCAST",
+          "title": "Ensure broadcast ICMP requests are ignored",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "net.ipv4.icmp_echo_ignore_broadcasts=1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-RP-FILTER",
+          "title": "Ensure reverse path filtering is enabled",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "net.ipv4.conf.all.rp_filter=1, net.ipv4.conf.default.rp_filter=1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-SYNCOOKIES",
+          "title": "Ensure TCP SYN cookies are enabled",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "net.ipv4.tcp_syncookies=1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-IPV6-RA",
+          "title": "Ensure IPv6 router advertisements are not accepted",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "net.ipv6.conf.all.accept_ra=0, net.ipv6.conf.default.accept_ra=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "FW-ENABLED",
+          "title": "Ensure a single host-based firewall is enabled",
+          "section": "4 Host Based Firewall",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "ufw (ENABLED=yes)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.4",
+            "nist_csf": "PR.IR-01",
+            "iso27001": "A.8.20",
+            "pci_dss": "1.2.1"
+          }
+        },
+        {
+          "id": "SSH-ROOT-LOGIN",
+          "title": "Ensure sshd PermitRootLogin is no",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "PermitRootLogin no (/etc/ssh/sshd_config:5)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-EMPTY-PW",
+          "title": "Ensure sshd PermitEmptyPasswords is no",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "PermitEmptyPasswords no (/etc/ssh/sshd_config:6)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-HOSTBASED",
+          "title": "Ensure sshd HostbasedAuthentication is no",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "HostbasedAuthentication no (/etc/ssh/sshd_config:8)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-IGNORE-RHOSTS",
+          "title": "Ensure sshd IgnoreRhosts is yes",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "IgnoreRhosts yes (/etc/ssh/sshd_config:9)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-X11",
+          "title": "Ensure sshd X11Forwarding is no",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "X11Forwarding no (/etc/ssh/sshd_config:10)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-MAX-AUTH",
+          "title": "Ensure sshd MaxAuthTries is 4 or less",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "MaxAuthTries 4 (/etc/ssh/sshd_config:11)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-GRACE",
+          "title": "Ensure sshd LoginGraceTime is 1-60 seconds",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "LoginGraceTime 60 (/etc/ssh/sshd_config:12)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-LOGLEVEL",
+          "title": "Ensure sshd LogLevel is INFO or VERBOSE",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "LogLevel VERBOSE (/etc/ssh/sshd_config:15)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-USER-ENV",
+          "title": "Ensure sshd PermitUserEnvironment is no",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "PermitUserEnvironment no (/etc/ssh/sshd_config:16)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-BANNER",
+          "title": "Ensure sshd Banner is a path to the warning banner",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "Banner /etc/issue.net (/etc/ssh/sshd_config:17)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-IDLE",
+          "title": "Ensure sshd idle sessions are terminated (15 minutes or less)",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "ClientAliveInterval 300 (/etc/ssh/sshd_config:13), ClientAliveCountMax 3 (/etc/ssh/sshd_config:14); idle sessions end after 900s",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "8.2.8"
+          }
+        },
+        {
+          "id": "PERM-SSHD-CONFIG",
+          "title": "Ensure permissions on /etc/ssh/sshd_config are configured",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/ssh/sshd_config 0600 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SUDO-PTY",
+          "title": "Ensure sudo commands use a pseudo terminal",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "Defaults use_pty (/etc/sudoers:2)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.4, 8.5",
+            "nist_csf": "PR.AA-05, PR.PS-04",
+            "iso27001": "A.8.2, A.8.15",
+            "pci_dss": "10.2.1.2"
+          }
+        },
+        {
+          "id": "SUDO-LOG",
+          "title": "Ensure sudo has a dedicated log file",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "FAIL",
+          "evidence": "Defaults logfile not set",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.4, 8.5",
+            "nist_csf": "PR.AA-05, PR.PS-04",
+            "iso27001": "A.8.2, A.8.15",
+            "pci_dss": "10.2.1.2"
+          }
+        },
+        {
+          "id": "PWD-MAX-DAYS",
+          "title": "Ensure password expiration is 365 days or less",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "FAIL",
+          "evidence": "1 user(s) with a password exceed it in /etc/shadow: j.tremblay",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3.9"
+          }
+        },
+        {
+          "id": "PWD-MIN-DAYS",
+          "title": "Ensure minimum days between password changes is configured",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "PASS_MIN_DAYS 1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3.7"
+          }
+        },
+        {
+          "id": "PWD-WARN",
+          "title": "Ensure password expiration warning is 7 days or more",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "PASS_WARN_AGE 7",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3"
+          }
+        },
+        {
+          "id": "PWD-MINLEN",
+          "title": "Ensure minimum password length is 14 or more",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "minlen = 14",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3.6"
+          }
+        },
+        {
+          "id": "PWD-LOCKOUT",
+          "title": "Ensure account lockout after 5 or fewer failed attempts",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "FAIL",
+          "evidence": "pam_faillock is not in the PAM auth stack, so no lockout is enforced (faillock.conf deny = 5 has no effect)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3.4"
+          }
+        },
+        {
+          "id": "ACC-UMASK",
+          "title": "Ensure default user umask is 027 or more restrictive",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "UMASK 027",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.7, 5.4",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.2, A.5.18",
+            "pci_dss": "8.2.2"
+          }
+        },
+        {
+          "id": "ACC-SYS-SHELL",
+          "title": "Ensure system accounts do not have a valid login shell",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "FAIL",
+          "evidence": "system accounts with a login shell: postgres (/bin/bash), svc_backup (/bin/sh)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.7, 5.4",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.2, A.5.18",
+            "pci_dss": "8.2.2"
+          }
+        },
+        {
+          "id": "LOG-PERSIST",
+          "title": "Ensure system logs are persisted (rsyslog or persistent journald)",
+          "section": "6 Logging and Auditing",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "rsyslog/syslog-ng enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "8.2",
+            "nist_csf": "PR.PS-04",
+            "iso27001": "A.8.15",
+            "pci_dss": "10.2.1"
+          }
+        },
+        {
+          "id": "AUD-ENABLED",
+          "title": "Ensure auditd is installed and enabled",
+          "section": "6 Logging and Auditing",
+          "level": 2,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "auditd.service enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "8.5",
+            "nist_csf": "PR.PS-04, DE.CM-09",
+            "iso27001": "A.8.15, A.8.16",
+            "pci_dss": "10.2.1"
+          }
+        },
+        {
+          "id": "AUD-IDENTITY",
+          "title": "Ensure changes to users, groups and sudoers are audited",
+          "section": "6 Logging and Auditing",
+          "level": 2,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "all identity files watched with -p wa",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "8.5",
+            "nist_csf": "PR.PS-04, DE.CM-09",
+            "iso27001": "A.8.15, A.8.16",
+            "pci_dss": "10.2.1.5"
+          }
+        },
+        {
+          "id": "PERM-PASSWD",
+          "title": "Ensure permissions on /etc/passwd are configured",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/passwd 0644 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "PERM-GROUP",
+          "title": "Ensure permissions on /etc/group are configured",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/group 0644 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "PERM-SHADOW",
+          "title": "Ensure permissions on /etc/shadow are configured",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "/etc/shadow 0640 root:shadow",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "PERM-GSHADOW",
+          "title": "Ensure permissions on /etc/gshadow are configured",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/gshadow 0640 root:shadow",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "ACC-UID0",
+          "title": "Ensure root is the only UID 0 account",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "only root has UID 0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.7, 5.4",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.2, A.5.18",
+            "pci_dss": "8.2.2"
+          }
+        },
+        {
+          "id": "ACC-EMPTY-PW",
+          "title": "Ensure no account has an empty password field",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "High",
+          "status": "FAIL",
+          "evidence": "accounts with an empty password: svc_backup",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3.1"
+          }
+        },
+        {
+          "id": "ACC-ROOT-GID",
+          "title": "Ensure root's primary group is GID 0",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "root primary GID 0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.7, 5.4",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.2, A.5.18",
+            "pci_dss": "8.2.2"
+          }
+        }
+      ]
+    },
+    {
+      "hostname": "mc-jump01",
+      "os": "Rocky Linux 9.4 (Blue Onyx)",
+      "source": "snapshot",
+      "collected_at": "2026-11-27T21:40:00+00:00",
+      "score": 89.3,
+      "score_with_exceptions": 89.3,
+      "counts": {
+        "PASS": 65,
+        "FAIL": 8,
+        "EXCEPTION": 0,
+        "MANUAL": 5,
+        "NA": 0,
+        "ERROR": 0
+      },
+      "results": [
+        {
+          "id": "MOD-CRAMFS",
+          "title": "Ensure cramfs kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-FREEVXFS",
+          "title": "Ensure freevxfs kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-HFS",
+          "title": "Ensure hfs kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-HFSPLUS",
+          "title": "Ensure hfsplus kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-JFFS2",
+          "title": "Ensure jffs2 kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-UDF",
+          "title": "Ensure udf kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-USBSTORAGE",
+          "title": "Ensure usb-storage kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "FAIL",
+          "evidence": "blacklisted only: blacklist stops alias autoloading, an explicit `modprobe usb-storage` still loads it",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-TMP",
+          "title": "Ensure /tmp is a separate partition",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/tmp is a separate mount",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-TMP-NODEV",
+          "title": "Ensure nodev option set on /tmp",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "/tmp mounted with nodev",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-TMP-NOSUID",
+          "title": "Ensure nosuid option set on /tmp",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/tmp mounted with nosuid",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-TMP-NOEXEC",
+          "title": "Ensure noexec option set on /tmp",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/tmp mounted with noexec",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-DEVSHM-NODEV",
+          "title": "Ensure nodev option set on /dev/shm",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "/dev/shm mounted with nodev",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-DEVSHM-NOSUID",
+          "title": "Ensure nosuid option set on /dev/shm",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/dev/shm mounted with nosuid",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-DEVSHM-NOEXEC",
+          "title": "Ensure noexec option set on /dev/shm",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "FAIL",
+          "evidence": "/dev/shm mounted without noexec (options: nodev,nosuid,relatime,rw)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "SYS-ASLR",
+          "title": "Ensure address space layout randomization is enabled",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "kernel.randomize_va_space=2",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "SYS-SUID-DUMP",
+          "title": "Ensure core dumps of setuid programs are restricted",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "fs.suid_dumpable=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "SYS-PTRACE",
+          "title": "Ensure ptrace_scope is restricted",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "kernel.yama.ptrace_scope=1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MAC-ENABLED",
+          "title": "Ensure a mandatory access control system (AppArmor/SELinux) is enabled",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "SELinux enforcing (/etc/selinux/config)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "BAN-ISSUE",
+          "title": "Ensure /etc/issue does not disclose OS information",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "/etc/issue has no OS or kernel details",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "BAN-ISSUE-NET",
+          "title": "Ensure /etc/issue.net does not disclose OS information",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "/etc/issue.net has no OS or kernel details",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "PERM-GRUB",
+          "title": "Ensure permissions on /boot/grub/grub.cfg are configured",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/boot/grub2/grub.cfg 0600 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "SVC-AVAHI",
+          "title": "Ensure Avahi (mDNS) daemon is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "SVC-CUPS",
+          "title": "Ensure CUPS print server is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "SVC-RPCBIND",
+          "title": "Ensure rpcbind is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "SVC-NFS",
+          "title": "Ensure NFS server is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "SVC-SNMP",
+          "title": "Ensure SNMP daemon is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "SVC-FTP",
+          "title": "Ensure FTP server is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "SVC-TELNETD",
+          "title": "Ensure telnet server / inetd is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "SVC-RSYNC",
+          "title": "Ensure rsync daemon is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "PKG-TELNET",
+          "title": "Ensure telnet client is not installed",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "MANUAL",
+          "evidence": "RPM-based host: verify with rpm -q telnet inetutils-telnet",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "PKG-RSH",
+          "title": "Ensure rsh client is not installed",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "MANUAL",
+          "evidence": "RPM-based host: verify with rpm -q rsh-client rsh-redone-client",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "PKG-NIS",
+          "title": "Ensure NIS client is not installed",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "MANUAL",
+          "evidence": "RPM-based host: verify with rpm -q nis",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "PKG-TALK",
+          "title": "Ensure talk client is not installed",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "MANUAL",
+          "evidence": "RPM-based host: verify with rpm -q talk ntalk",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "PKG-FTP",
+          "title": "Ensure FTP client is not installed",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "MANUAL",
+          "evidence": "RPM-based host: verify with rpm -q ftp tnftp",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "TIME-SYNC",
+          "title": "Ensure a single time synchronization daemon is in use",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "chronyd.service enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "8.4",
+            "nist_csf": "PR.PS-04",
+            "iso27001": "A.8.17",
+            "pci_dss": "10.6.1"
+          }
+        },
+        {
+          "id": "PERM-CRONTAB",
+          "title": "Ensure permissions on /etc/crontab are configured",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "FAIL",
+          "evidence": "/etc/crontab 0644 root:root: mode more permissive than 0600",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "PERM-CRON-D",
+          "title": "Ensure permissions on /etc/cron.d are configured",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/cron.d 0700 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "NET-IP-FORWARD",
+          "title": "Ensure IP forwarding is disabled",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "net.ipv4.ip_forward=0, net.ipv6.conf.all.forwarding=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-SEND-REDIRECTS",
+          "title": "Ensure packet redirect sending is disabled",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "net.ipv4.conf.all.send_redirects=0, net.ipv4.conf.default.send_redirects=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-ACCEPT-REDIRECTS",
+          "title": "Ensure ICMP redirects are not accepted",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "net.ipv4.conf.all.accept_redirects=0, net.ipv4.conf.default.accept_redirects=0, net.ipv6.conf.all.accept_redirects=0, net.ipv6.conf.default.accept_redirects=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-SOURCE-ROUTE",
+          "title": "Ensure source routed packets are not accepted",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "net.ipv4.conf.all.accept_source_route=0, net.ipv4.conf.default.accept_source_route=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-LOG-MARTIANS",
+          "title": "Ensure suspicious packets are logged",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "net.ipv4.conf.all.log_martians=1, net.ipv4.conf.default.log_martians=1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-ICMP-BCAST",
+          "title": "Ensure broadcast ICMP requests are ignored",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "net.ipv4.icmp_echo_ignore_broadcasts=1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-RP-FILTER",
+          "title": "Ensure reverse path filtering is enabled",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "net.ipv4.conf.all.rp_filter=1, net.ipv4.conf.default.rp_filter=1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-SYNCOOKIES",
+          "title": "Ensure TCP SYN cookies are enabled",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "net.ipv4.tcp_syncookies=1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-IPV6-RA",
+          "title": "Ensure IPv6 router advertisements are not accepted",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "net.ipv6.conf.all.accept_ra=0, net.ipv6.conf.default.accept_ra=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "FW-ENABLED",
+          "title": "Ensure a single host-based firewall is enabled",
+          "section": "4 Host Based Firewall",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "firewalld.service",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.4",
+            "nist_csf": "PR.IR-01",
+            "iso27001": "A.8.20",
+            "pci_dss": "1.2.1"
+          }
+        },
+        {
+          "id": "SSH-ROOT-LOGIN",
+          "title": "Ensure sshd PermitRootLogin is no",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "PermitRootLogin no (/etc/ssh/sshd_config:5)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-EMPTY-PW",
+          "title": "Ensure sshd PermitEmptyPasswords is no",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "PermitEmptyPasswords no (/etc/ssh/sshd_config:6)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-HOSTBASED",
+          "title": "Ensure sshd HostbasedAuthentication is no",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "HostbasedAuthentication no (/etc/ssh/sshd_config:8)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-IGNORE-RHOSTS",
+          "title": "Ensure sshd IgnoreRhosts is yes",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "IgnoreRhosts yes (/etc/ssh/sshd_config:9)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-X11",
+          "title": "Ensure sshd X11Forwarding is no",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "FAIL",
+          "evidence": "X11Forwarding yes (/etc/ssh/sshd_config.d/50-redhat.conf:7); ignored because the first value wins: /etc/ssh/sshd_config:10 sets no; expected no",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-MAX-AUTH",
+          "title": "Ensure sshd MaxAuthTries is 4 or less",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "FAIL",
+          "evidence": "MaxAuthTries 6 (compiled-in default); expected 4 or less",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-GRACE",
+          "title": "Ensure sshd LoginGraceTime is 1-60 seconds",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "LoginGraceTime 60 (/etc/ssh/sshd_config:11)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-LOGLEVEL",
+          "title": "Ensure sshd LogLevel is INFO or VERBOSE",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "LogLevel VERBOSE (/etc/ssh/sshd_config:14)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-USER-ENV",
+          "title": "Ensure sshd PermitUserEnvironment is no",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "PermitUserEnvironment no (/etc/ssh/sshd_config:15)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-BANNER",
+          "title": "Ensure sshd Banner is a path to the warning banner",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "Banner /etc/issue.net (/etc/ssh/sshd_config:16)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-IDLE",
+          "title": "Ensure sshd idle sessions are terminated (15 minutes or less)",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "FAIL",
+          "evidence": "ClientAliveInterval 900 (/etc/ssh/sshd_config:12), ClientAliveCountMax 3 (/etc/ssh/sshd_config:13); idle sessions survive 2700s, over 15 minutes",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "8.2.8"
+          }
+        },
+        {
+          "id": "PERM-SSHD-CONFIG",
+          "title": "Ensure permissions on /etc/ssh/sshd_config are configured",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/ssh/sshd_config 0600 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SUDO-PTY",
+          "title": "Ensure sudo commands use a pseudo terminal",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "Defaults use_pty (/etc/sudoers:3)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.4, 8.5",
+            "nist_csf": "PR.AA-05, PR.PS-04",
+            "iso27001": "A.8.2, A.8.15",
+            "pci_dss": "10.2.1.2"
+          }
+        },
+        {
+          "id": "SUDO-LOG",
+          "title": "Ensure sudo has a dedicated log file",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "FAIL",
+          "evidence": "Defaults logfile not set",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.4, 8.5",
+            "nist_csf": "PR.AA-05, PR.PS-04",
+            "iso27001": "A.8.2, A.8.15",
+            "pci_dss": "10.2.1.2"
+          }
+        },
+        {
+          "id": "PWD-MAX-DAYS",
+          "title": "Ensure password expiration is 365 days or less",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "PASS_MAX_DAYS 365",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3.9"
+          }
+        },
+        {
+          "id": "PWD-MIN-DAYS",
+          "title": "Ensure minimum days between password changes is configured",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "PASS_MIN_DAYS 1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3.7"
+          }
+        },
+        {
+          "id": "PWD-WARN",
+          "title": "Ensure password expiration warning is 7 days or more",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "PASS_WARN_AGE 7",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3"
+          }
+        },
+        {
+          "id": "PWD-MINLEN",
+          "title": "Ensure minimum password length is 14 or more",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "minlen = 14",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3.6"
+          }
+        },
+        {
+          "id": "PWD-LOCKOUT",
+          "title": "Ensure account lockout after 5 or fewer failed attempts",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "deny = 5; pam_faillock in /etc/pam.d/system-auth, /etc/pam.d/password-auth",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3.4"
+          }
+        },
+        {
+          "id": "ACC-UMASK",
+          "title": "Ensure default user umask is 027 or more restrictive",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "UMASK 027",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.7, 5.4",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.2, A.5.18",
+            "pci_dss": "8.2.2"
+          }
+        },
+        {
+          "id": "ACC-SYS-SHELL",
+          "title": "Ensure system accounts do not have a valid login shell",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "all system accounts (UID < 1000) use nologin/false",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.7, 5.4",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.2, A.5.18",
+            "pci_dss": "8.2.2"
+          }
+        },
+        {
+          "id": "LOG-PERSIST",
+          "title": "Ensure system logs are persisted (rsyslog or persistent journald)",
+          "section": "6 Logging and Auditing",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "rsyslog/syslog-ng enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "8.2",
+            "nist_csf": "PR.PS-04",
+            "iso27001": "A.8.15",
+            "pci_dss": "10.2.1"
+          }
+        },
+        {
+          "id": "AUD-ENABLED",
+          "title": "Ensure auditd is installed and enabled",
+          "section": "6 Logging and Auditing",
+          "level": 2,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "auditd.service enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "8.5",
+            "nist_csf": "PR.PS-04, DE.CM-09",
+            "iso27001": "A.8.15, A.8.16",
+            "pci_dss": "10.2.1"
+          }
+        },
+        {
+          "id": "AUD-IDENTITY",
+          "title": "Ensure changes to users, groups and sudoers are audited",
+          "section": "6 Logging and Auditing",
+          "level": 2,
+          "severity": "Medium",
+          "status": "FAIL",
+          "evidence": "not watched for write/attribute changes: /etc/sudoers",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "8.5",
+            "nist_csf": "PR.PS-04, DE.CM-09",
+            "iso27001": "A.8.15, A.8.16",
+            "pci_dss": "10.2.1.5"
+          }
+        },
+        {
+          "id": "PERM-PASSWD",
+          "title": "Ensure permissions on /etc/passwd are configured",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/passwd 0644 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "PERM-GROUP",
+          "title": "Ensure permissions on /etc/group are configured",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/group 0644 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "PERM-SHADOW",
+          "title": "Ensure permissions on /etc/shadow are configured",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "/etc/shadow 0000 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "PERM-GSHADOW",
+          "title": "Ensure permissions on /etc/gshadow are configured",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/gshadow 0000 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "ACC-UID0",
+          "title": "Ensure root is the only UID 0 account",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "only root has UID 0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.7, 5.4",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.2, A.5.18",
+            "pci_dss": "8.2.2"
+          }
+        },
+        {
+          "id": "ACC-EMPTY-PW",
+          "title": "Ensure no account has an empty password field",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "no empty password fields (hashes are never read into the report)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3.1"
+          }
+        },
+        {
+          "id": "ACC-ROOT-GID",
+          "title": "Ensure root's primary group is GID 0",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "root primary GID 0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.7, 5.4",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.2, A.5.18",
+            "pci_dss": "8.2.2"
+          }
+        }
+      ]
+    },
+    {
+      "hostname": "mc-web01",
+      "os": "Ubuntu 24.04.1 LTS",
+      "source": "snapshot",
+      "collected_at": "2026-11-27T21:40:00+00:00",
+      "score": 86.3,
+      "score_with_exceptions": 87.8,
+      "counts": {
+        "PASS": 65,
+        "FAIL": 9,
+        "EXCEPTION": 1,
+        "MANUAL": 0,
+        "NA": 3,
+        "ERROR": 0
+      },
+      "results": [
+        {
+          "id": "MOD-CRAMFS",
+          "title": "Ensure cramfs kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-FREEVXFS",
+          "title": "Ensure freevxfs kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-HFS",
+          "title": "Ensure hfs kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-HFSPLUS",
+          "title": "Ensure hfsplus kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-JFFS2",
+          "title": "Ensure jffs2 kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-UDF",
+          "title": "Ensure udf kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not loaded; install directive -> /bin/false; blacklisted",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MOD-USBSTORAGE",
+          "title": "Ensure usb-storage kernel module is not available",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "FAIL",
+          "evidence": "not loaded now, but loadable on demand (no install directive)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-TMP",
+          "title": "Ensure /tmp is a separate partition",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "FAIL",
+          "evidence": "/tmp is not a separate mount; it shares the root filesystem",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-TMP-NODEV",
+          "title": "Ensure nodev option set on /tmp",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "NA",
+          "evidence": "/tmp is not a separate mount (see the partition check)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-TMP-NOSUID",
+          "title": "Ensure nosuid option set on /tmp",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "NA",
+          "evidence": "/tmp is not a separate mount (see the partition check)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-TMP-NOEXEC",
+          "title": "Ensure noexec option set on /tmp",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "NA",
+          "evidence": "/tmp is not a separate mount (see the partition check)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-DEVSHM-NODEV",
+          "title": "Ensure nodev option set on /dev/shm",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "/dev/shm mounted with nodev",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-DEVSHM-NOSUID",
+          "title": "Ensure nosuid option set on /dev/shm",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/dev/shm mounted with nosuid",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MNT-DEVSHM-NOEXEC",
+          "title": "Ensure noexec option set on /dev/shm",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/dev/shm mounted with noexec",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "SYS-ASLR",
+          "title": "Ensure address space layout randomization is enabled",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "kernel.randomize_va_space=2",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "SYS-SUID-DUMP",
+          "title": "Ensure core dumps of setuid programs are restricted",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "fs.suid_dumpable=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "SYS-PTRACE",
+          "title": "Ensure ptrace_scope is restricted",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "kernel.yama.ptrace_scope=1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "MAC-ENABLED",
+          "title": "Ensure a mandatory access control system (AppArmor/SELinux) is enabled",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "AppArmor enabled in the running kernel",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "BAN-ISSUE",
+          "title": "Ensure /etc/issue does not disclose OS information",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "/etc/issue has no OS or kernel details",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "BAN-ISSUE-NET",
+          "title": "Ensure /etc/issue.net does not disclose OS information",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Low",
+          "status": "FAIL",
+          "evidence": "/etc/issue.net discloses OS details: Ubuntu",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "PERM-GRUB",
+          "title": "Ensure permissions on /boot/grub/grub.cfg are configured",
+          "section": "1 Initial Setup",
+          "level": 1,
+          "severity": "Medium",
+          "status": "FAIL",
+          "evidence": "/boot/grub/grub.cfg 0444 root:root: mode more permissive than 0600",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.PS-01",
+            "iso27001": "A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "SVC-AVAHI",
+          "title": "Ensure Avahi (mDNS) daemon is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "FAIL",
+          "evidence": "enabled: avahi-daemon.service, avahi-daemon.socket",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "SVC-CUPS",
+          "title": "Ensure CUPS print server is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "SVC-RPCBIND",
+          "title": "Ensure rpcbind is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "SVC-NFS",
+          "title": "Ensure NFS server is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "SVC-SNMP",
+          "title": "Ensure SNMP daemon is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "SVC-FTP",
+          "title": "Ensure FTP server is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "SVC-TELNETD",
+          "title": "Ensure telnet server / inetd is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "SVC-RSYNC",
+          "title": "Ensure rsync daemon is not enabled unless required",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.4"
+          }
+        },
+        {
+          "id": "PKG-TELNET",
+          "title": "Ensure telnet client is not installed",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "FAIL",
+          "evidence": "installed: inetutils-telnet",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "PKG-RSH",
+          "title": "Ensure rsh client is not installed",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not installed",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "PKG-NIS",
+          "title": "Ensure NIS client is not installed",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not installed",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "PKG-TALK",
+          "title": "Ensure talk client is not installed",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not installed",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "PKG-FTP",
+          "title": "Ensure FTP client is not installed",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "not installed",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.8",
+            "nist_csf": "PR.PS-01, PR.PS-02",
+            "iso27001": "A.8.9, A.8.19",
+            "pci_dss": "2.2.5"
+          }
+        },
+        {
+          "id": "TIME-SYNC",
+          "title": "Ensure a single time synchronization daemon is in use",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "chrony.service enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "8.4",
+            "nist_csf": "PR.PS-04",
+            "iso27001": "A.8.17",
+            "pci_dss": "10.6.1"
+          }
+        },
+        {
+          "id": "PERM-CRONTAB",
+          "title": "Ensure permissions on /etc/crontab are configured",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/crontab 0600 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "PERM-CRON-D",
+          "title": "Ensure permissions on /etc/cron.d are configured",
+          "section": "2 Services",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/cron.d 0700 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "NET-IP-FORWARD",
+          "title": "Ensure IP forwarding is disabled",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Medium",
+          "status": "EXCEPTION",
+          "evidence": "net.ipv4.ip_forward: /etc/sysctl.d/60-cis.conf:5 sets 0 but running value is 1 (config never loaded, or changed at runtime) [exception EX-01, approved by Head of Infrastructure, until 2027-03-31]",
+          "exception_id": "EX-01",
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-SEND-REDIRECTS",
+          "title": "Ensure packet redirect sending is disabled",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "net.ipv4.conf.all.send_redirects=0, net.ipv4.conf.default.send_redirects=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-ACCEPT-REDIRECTS",
+          "title": "Ensure ICMP redirects are not accepted",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "net.ipv4.conf.all.accept_redirects=0, net.ipv4.conf.default.accept_redirects=0, net.ipv6.conf.all.accept_redirects=0, net.ipv6.conf.default.accept_redirects=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-SOURCE-ROUTE",
+          "title": "Ensure source routed packets are not accepted",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "net.ipv4.conf.all.accept_source_route=0, net.ipv4.conf.default.accept_source_route=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-LOG-MARTIANS",
+          "title": "Ensure suspicious packets are logged",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "net.ipv4.conf.all.log_martians=1, net.ipv4.conf.default.log_martians=1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-ICMP-BCAST",
+          "title": "Ensure broadcast ICMP requests are ignored",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "net.ipv4.icmp_echo_ignore_broadcasts=1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-RP-FILTER",
+          "title": "Ensure reverse path filtering is enabled",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "net.ipv4.conf.all.rp_filter=1, net.ipv4.conf.default.rp_filter=1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-SYNCOOKIES",
+          "title": "Ensure TCP SYN cookies are enabled",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "net.ipv4.tcp_syncookies=1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "NET-IPV6-RA",
+          "title": "Ensure IPv6 router advertisements are not accepted",
+          "section": "3 Network",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "net.ipv6.conf.all.accept_ra=0, net.ipv6.conf.default.accept_ra=0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1",
+            "nist_csf": "PR.IR-01, PR.PS-01",
+            "iso27001": "A.8.20, A.8.9",
+            "pci_dss": "2.2.6"
+          }
+        },
+        {
+          "id": "FW-ENABLED",
+          "title": "Ensure a single host-based firewall is enabled",
+          "section": "4 Host Based Firewall",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "ufw (ENABLED=yes)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.4",
+            "nist_csf": "PR.IR-01",
+            "iso27001": "A.8.20",
+            "pci_dss": "1.2.1"
+          }
+        },
+        {
+          "id": "SSH-ROOT-LOGIN",
+          "title": "Ensure sshd PermitRootLogin is no",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "High",
+          "status": "FAIL",
+          "evidence": "PermitRootLogin yes (/etc/ssh/sshd_config.d/10-provisioning.conf:2); ignored because the first value wins: /etc/ssh/sshd_config:5 sets no; expected no",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-EMPTY-PW",
+          "title": "Ensure sshd PermitEmptyPasswords is no",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "PermitEmptyPasswords no (/etc/ssh/sshd_config:6)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-HOSTBASED",
+          "title": "Ensure sshd HostbasedAuthentication is no",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "HostbasedAuthentication no (/etc/ssh/sshd_config:8)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-IGNORE-RHOSTS",
+          "title": "Ensure sshd IgnoreRhosts is yes",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "IgnoreRhosts yes (/etc/ssh/sshd_config:9)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-X11",
+          "title": "Ensure sshd X11Forwarding is no",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "X11Forwarding no (/etc/ssh/sshd_config:10)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-MAX-AUTH",
+          "title": "Ensure sshd MaxAuthTries is 4 or less",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "MaxAuthTries 4 (/etc/ssh/sshd_config:11)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-GRACE",
+          "title": "Ensure sshd LoginGraceTime is 1-60 seconds",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "LoginGraceTime 60 (/etc/ssh/sshd_config:12)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-LOGLEVEL",
+          "title": "Ensure sshd LogLevel is INFO or VERBOSE",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "LogLevel VERBOSE (/etc/ssh/sshd_config:15)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-USER-ENV",
+          "title": "Ensure sshd PermitUserEnvironment is no",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "PermitUserEnvironment no (/etc/ssh/sshd_config:16)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-BANNER",
+          "title": "Ensure sshd Banner is a path to the warning banner",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "Banner /etc/issue.net (/etc/ssh/sshd_config:17)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SSH-IDLE",
+          "title": "Ensure sshd idle sessions are terminated (15 minutes or less)",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "ClientAliveInterval 300 (/etc/ssh/sshd_config:13), ClientAliveCountMax 3 (/etc/ssh/sshd_config:14); idle sessions end after 900s",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "8.2.8"
+          }
+        },
+        {
+          "id": "PERM-SSHD-CONFIG",
+          "title": "Ensure permissions on /etc/ssh/sshd_config are configured",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/ssh/sshd_config 0600 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.1, 4.6",
+            "nist_csf": "PR.AA-05, PR.PS-01",
+            "iso27001": "A.8.5, A.8.9",
+            "pci_dss": "2.2.7"
+          }
+        },
+        {
+          "id": "SUDO-PTY",
+          "title": "Ensure sudo commands use a pseudo terminal",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "Defaults use_pty (/etc/sudoers:2)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.4, 8.5",
+            "nist_csf": "PR.AA-05, PR.PS-04",
+            "iso27001": "A.8.2, A.8.15",
+            "pci_dss": "10.2.1.2"
+          }
+        },
+        {
+          "id": "SUDO-LOG",
+          "title": "Ensure sudo has a dedicated log file",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "FAIL",
+          "evidence": "Defaults logfile not set",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.4, 8.5",
+            "nist_csf": "PR.AA-05, PR.PS-04",
+            "iso27001": "A.8.2, A.8.15",
+            "pci_dss": "10.2.1.2"
+          }
+        },
+        {
+          "id": "PWD-MAX-DAYS",
+          "title": "Ensure password expiration is 365 days or less",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "PASS_MAX_DAYS 365",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3.9"
+          }
+        },
+        {
+          "id": "PWD-MIN-DAYS",
+          "title": "Ensure minimum days between password changes is configured",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "PASS_MIN_DAYS 1",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3.7"
+          }
+        },
+        {
+          "id": "PWD-WARN",
+          "title": "Ensure password expiration warning is 7 days or more",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "PASS_WARN_AGE 7",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3"
+          }
+        },
+        {
+          "id": "PWD-MINLEN",
+          "title": "Ensure minimum password length is 14 or more",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "minlen = 14",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3.6"
+          }
+        },
+        {
+          "id": "PWD-LOCKOUT",
+          "title": "Ensure account lockout after 5 or fewer failed attempts",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "deny = 5; pam_faillock in /etc/pam.d/common-auth",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3.4"
+          }
+        },
+        {
+          "id": "ACC-UMASK",
+          "title": "Ensure default user umask is 027 or more restrictive",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "UMASK 027",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.7, 5.4",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.2, A.5.18",
+            "pci_dss": "8.2.2"
+          }
+        },
+        {
+          "id": "ACC-SYS-SHELL",
+          "title": "Ensure system accounts do not have a valid login shell",
+          "section": "5 Access Control",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "all system accounts (UID < 1000) use nologin/false",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.7, 5.4",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.2, A.5.18",
+            "pci_dss": "8.2.2"
+          }
+        },
+        {
+          "id": "LOG-PERSIST",
+          "title": "Ensure system logs are persisted (rsyslog or persistent journald)",
+          "section": "6 Logging and Auditing",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "rsyslog/syslog-ng enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "8.2",
+            "nist_csf": "PR.PS-04",
+            "iso27001": "A.8.15",
+            "pci_dss": "10.2.1"
+          }
+        },
+        {
+          "id": "AUD-ENABLED",
+          "title": "Ensure auditd is installed and enabled",
+          "section": "6 Logging and Auditing",
+          "level": 2,
+          "severity": "Medium",
+          "status": "FAIL",
+          "evidence": "auditd.service not enabled",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "8.5",
+            "nist_csf": "PR.PS-04, DE.CM-09",
+            "iso27001": "A.8.15, A.8.16",
+            "pci_dss": "10.2.1"
+          }
+        },
+        {
+          "id": "AUD-IDENTITY",
+          "title": "Ensure changes to users, groups and sudoers are audited",
+          "section": "6 Logging and Auditing",
+          "level": 2,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "all identity files watched with -p wa",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "8.5",
+            "nist_csf": "PR.PS-04, DE.CM-09",
+            "iso27001": "A.8.15, A.8.16",
+            "pci_dss": "10.2.1.5"
+          }
+        },
+        {
+          "id": "PERM-PASSWD",
+          "title": "Ensure permissions on /etc/passwd are configured",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/passwd 0644 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "PERM-GROUP",
+          "title": "Ensure permissions on /etc/group are configured",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/group 0644 root:root",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "PERM-SHADOW",
+          "title": "Ensure permissions on /etc/shadow are configured",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "/etc/shadow 0640 root:shadow",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "PERM-GSHADOW",
+          "title": "Ensure permissions on /etc/gshadow are configured",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "Medium",
+          "status": "PASS",
+          "evidence": "/etc/gshadow 0640 root:shadow",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "3.3",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.3, A.8.9",
+            "pci_dss": "2.2.6, 7.2"
+          }
+        },
+        {
+          "id": "ACC-UID0",
+          "title": "Ensure root is the only UID 0 account",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "only root has UID 0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.7, 5.4",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.2, A.5.18",
+            "pci_dss": "8.2.2"
+          }
+        },
+        {
+          "id": "ACC-EMPTY-PW",
+          "title": "Ensure no account has an empty password field",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "High",
+          "status": "PASS",
+          "evidence": "no empty password fields (hashes are never read into the report)",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "5.2",
+            "nist_csf": "PR.AA-01",
+            "iso27001": "A.5.17, A.8.5",
+            "pci_dss": "8.3.1"
+          }
+        },
+        {
+          "id": "ACC-ROOT-GID",
+          "title": "Ensure root's primary group is GID 0",
+          "section": "7 System Maintenance",
+          "level": 1,
+          "severity": "Low",
+          "status": "PASS",
+          "evidence": "root primary GID 0",
+          "exception_id": null,
+          "references": {
+            "cis_v8": "4.7, 5.4",
+            "nist_csf": "PR.AA-05",
+            "iso27001": "A.8.2, A.5.18",
+            "pci_dss": "8.2.2"
+          }
+        }
+      ]
+    }
+  ],
+  "systemic_failures": [
+    {
+      "id": "MOD-USBSTORAGE",
+      "hosts": [
+        "mc-db01",
+        "mc-jump01",
+        "mc-web01"
+      ]
+    },
+    {
+      "id": "SUDO-LOG",
+      "hosts": [
+        "mc-db01",
+        "mc-jump01",
+        "mc-web01"
+      ]
+    }
+  ],
+  "exception_register_issues": [
+    {
+      "exception_id": "EX-02",
+      "code": "EXPIRED",
+      "detail": "SSH-MAX-AUTH on mc-jump01: expired 2026-09-30; finding stands"
+    },
+    {
+      "exception_id": "EX-03",
+      "code": "NO_APPROVER",
+      "detail": "ACC-SYS-SHELL on mc-db01: no approver recorded; not applied"
+    },
+    {
+      "exception_id": "EX-04",
+      "code": "STALE",
+      "detail": "SVC-CUPS now passes on mc-web01; retire the exception"
+    },
+    {
+      "exception_id": "EX-05",
+      "code": "NO_EXPIRY",
+      "detail": "SUDO-LOG on mc-jump01: no expiry date; not applied"
+    }
+  ]
+}

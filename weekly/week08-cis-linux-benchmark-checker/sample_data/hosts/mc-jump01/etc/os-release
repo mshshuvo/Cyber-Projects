@@ -1,0 +1,3 @@
+PRETTY_NAME="Rocky Linux 9.4 (Blue Onyx)"
+ID="rocky"
+ID_LIKE="rhel centos fedora"
