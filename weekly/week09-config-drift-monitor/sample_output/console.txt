@@ -1,0 +1,53 @@
+Configuration drift report  (as of 2026-12-06 12:00 UTC)
+========================================================================
+3 hosts, 84 snapshots, 15 drift episodes: 2 authorised, 13 need attention
+Open now: 4 (1 High)   Mean days to revert: 2.0   Recurrences: 2
+A baseline comparison today would miss 8 of the 12 weakening changes found in the history.
+
+Unauthorised drift over time (severity-weighted):
+  nl-db01      ▁▁▁▁▁▃▃▆▆▆▆▆▁▁▂▂▂▂▂▂▂▂▂▂▂▂  now 2, peak 8  (baseline v2)
+  nl-jump01    ▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂██▂▂▂▂▂▂  now 2, peak 11  (baseline v1)
+  nl-web01     ▁▁▁▁▁▁▃▃▁▁▄▄▄▆▆▄▄▄▄▄▆▆▄▄▄▄▄▄▄  now 5, peak 8  (baseline v1)
+
+Needs attention:
+  [High  ] nl-web01   OPEN       UNAUTHORISED   -         listen.tcp.0.0.0.0:8080
+           New network listener: (absent) -> open  (Nov 18, 18d)
+  [Medium] nl-web01   OPEN       UNAUTHORISED   -         service.app-debug.service
+           New service starts at boot: (absent) -> enabled  (Nov 18, 18d)
+  [Medium] nl-jump01  OPEN       VALUE_MISMATCH CHG-1002  sshd.clientaliveinterval
+           SSH clientaliveinterval limit relaxed: 300 -> 900  (Nov 19, 17d)
+  [Medium] nl-db01    OPEN       INVALID_CHANGE CHG-1005  modprobe.usb-storage
+           Kernel module is loadable again: blocked -> (absent)  (Nov 25, 11d)
+  [High  ] nl-db01    ABSORBED   OVERSTAYED     CHG-1003  sudoers.dbvendor ALL=(postgres) NOPASSWD: /usr/bin/…
+           New sudo grant: (absent) -> present  (Nov 13, 10d)
+  [High  ] nl-web01   REVERTED   UNAUTHORISED   -         sshd.passwordauthentication
+           SSH passwordauthentication is now less restrictive: no -> yes  (Nov 14, 2d)
+  [High  ] nl-db01    ABSORBED   UNAUTHORISED   -         account.dbtools
+           New login account: (absent) -> uid=1050 shell=/bin/bash password=s…  (Nov 18, 5d)
+  [High  ] nl-web01   REVERTED   UNAUTHORISED   -         sshd.passwordauthentication x2
+           SSH passwordauthentication is now less restrictive: no -> yes  (Nov 21, 2d)
+  [High  ] nl-web01   REVERTED   UNAUTHORISED   -         sshd.passwordauthentication x3
+           SSH passwordauthentication is now less restrictive: no -> yes  (Nov 28, 2d)
+  [High  ] nl-jump01  REVERTED   UNAUTHORISED   -         account.svc-sync
+           Second account with UID 0 (full root): (absent) -> uid=0 shell=/bin/bash password=set  (Nov 29, 2d)
+  [High  ] nl-jump01  REVERTED   UNAUTHORISED   -         sshkey.root.SHA256:sjpqhDnA3eVRWJPnyQweMjO4YW5jRHDy…
+           New SSH key can log in: (absent) -> ssh-ed25519  (Nov 29, 2d)
+  [High  ] nl-jump01  REVERTED   UNAUTHORISED   -         file./etc/audit/rules.d/50-hardening.rules
+           Audit, PAM or firewall file changed: mode=0640 owner=0:0 sha256=b81f37a0… -> mode=0640 owner=0:0 sha256=b2265bc0…  (Nov 29, 2d)
+  [Medium] nl-db01    ABSORBED   UNAUTHORISED   -         sysctl.net.ipv4.conf.all.accept_redirects
+           Kernel parameter moved off its hardened value: 0 -> 1  (Nov 18, 5d)
+
+Baseline erosion (weaker than baseline v1):
+  [High  ] nl-db01    v2  account.dbtools: (absent) -> uid=1050 shell=/bin/bas…  reason: Monthly baseline refresh
+  [High  ] nl-db01    v2  sudoers.dbvendor ALL=(postgres) NOPASSWD: /…: (absent) -> present  reason: Monthly baseline refresh
+  [Medium] nl-db01    v2  sysctl.net.ipv4.conf.all.accept_redirects: 0 -> 1  reason: Monthly baseline refresh
+
+Change register problems:
+  CHG-1005  SELF_APPROVED  Implementer approved their own change
+  CHG-1006  NOT_OBSERVED   Marked closed, but no matching change ever appeared on a host
+
+Blind spots:
+  nl-db01    No snapshot for 96h: 2026-11-14 06:00 to 2026-11-18 06:00 UTC
+  nl-jump01  'sudoers' not fully readable in 3 of 29 snapshots, last on 2026-12-06
+
+Reports written to sample_output/

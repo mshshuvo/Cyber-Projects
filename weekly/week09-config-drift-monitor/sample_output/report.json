@@ -1,0 +1,704 @@
+{
+  "as_of": "2026-12-06T12:00:00Z",
+  "summary": {
+    "hosts": 3,
+    "snapshots": 84,
+    "episodes": 15,
+    "authorised": 2,
+    "alerts": 13,
+    "alerts_open": 4,
+    "open_high": 1,
+    "alerts_closed": 9,
+    "absorbed": 3,
+    "recurring": 2,
+    "weakening": 12,
+    "weakening_invisible": 8,
+    "mean_days_to_revert": 2.0,
+    "review": 1
+  },
+  "hosts": [
+    {
+      "host": "nl-db01",
+      "snapshots": 26,
+      "baseline_version": 2,
+      "integrity": [],
+      "blind_spots": [
+        "No snapshot for 96h: 2026-11-14 06:00 to 2026-11-18 06:00 UTC"
+      ],
+      "trend": [
+        [
+          "2026-11-08T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-09T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-10T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-11T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-12T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-13T06:00:00Z",
+          3
+        ],
+        [
+          "2026-11-14T06:00:00Z",
+          3
+        ],
+        [
+          "2026-11-18T06:00:00Z",
+          8
+        ],
+        [
+          "2026-11-19T06:00:00Z",
+          8
+        ],
+        [
+          "2026-11-20T06:00:00Z",
+          8
+        ],
+        [
+          "2026-11-21T06:00:00Z",
+          8
+        ],
+        [
+          "2026-11-22T06:00:00Z",
+          8
+        ],
+        [
+          "2026-11-23T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-24T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-25T06:00:00Z",
+          2
+        ],
+        [
+          "2026-11-26T06:00:00Z",
+          2
+        ],
+        [
+          "2026-11-27T06:00:00Z",
+          2
+        ],
+        [
+          "2026-11-28T06:00:00Z",
+          2
+        ],
+        [
+          "2026-11-29T06:00:00Z",
+          2
+        ],
+        [
+          "2026-11-30T06:00:00Z",
+          2
+        ],
+        [
+          "2026-12-01T06:00:00Z",
+          2
+        ],
+        [
+          "2026-12-02T06:00:00Z",
+          2
+        ],
+        [
+          "2026-12-03T06:00:00Z",
+          2
+        ],
+        [
+          "2026-12-04T06:00:00Z",
+          2
+        ],
+        [
+          "2026-12-05T06:00:00Z",
+          2
+        ],
+        [
+          "2026-12-06T06:00:00Z",
+          2
+        ]
+      ],
+      "erosion": [
+        {
+          "version": 2,
+          "key": "account.dbtools",
+          "v1": "(absent)",
+          "now": "uid=1050 shell=/bin/bash password=set",
+          "severity": "High",
+          "reason": "Monthly baseline refresh"
+        },
+        {
+          "version": 2,
+          "key": "sudoers.dbvendor ALL=(postgres) NOPASSWD: /usr/bin/pg_upgrade",
+          "v1": "(absent)",
+          "now": "present",
+          "severity": "High",
+          "reason": "Monthly baseline refresh"
+        },
+        {
+          "version": 2,
+          "key": "sysctl.net.ipv4.conf.all.accept_redirects",
+          "v1": "0",
+          "now": "1",
+          "severity": "Medium",
+          "reason": "Monthly baseline refresh"
+        }
+      ],
+      "episodes": [
+        {
+          "host": "nl-db01",
+          "key": "sudoers.dbvendor ALL=(postgres) NOPASSWD: /usr/bin/pg_upgrade",
+          "baseline": null,
+          "observed": "present",
+          "severity": "High",
+          "direction": "weaker",
+          "why": "New sudo grant",
+          "authorisation": "OVERSTAYED",
+          "change_id": "CHG-1003",
+          "state": "ABSORBED",
+          "needs_attention": true,
+          "occurrence": 1,
+          "not_before": "2026-11-12T06:00:00Z",
+          "first_seen": "2026-11-13T06:00:00Z",
+          "closed_at": "2026-11-23T06:00:00Z",
+          "days": 10.0
+        },
+        {
+          "host": "nl-db01",
+          "key": "account.dbtools",
+          "baseline": null,
+          "observed": "uid=1050 shell=/bin/bash password=set",
+          "severity": "High",
+          "direction": "weaker",
+          "why": "New login account",
+          "authorisation": "UNAUTHORISED",
+          "change_id": "",
+          "state": "ABSORBED",
+          "needs_attention": true,
+          "occurrence": 1,
+          "not_before": "2026-11-14T06:00:00Z",
+          "first_seen": "2026-11-18T06:00:00Z",
+          "closed_at": "2026-11-23T06:00:00Z",
+          "days": 5.0
+        },
+        {
+          "host": "nl-db01",
+          "key": "sysctl.net.ipv4.conf.all.accept_redirects",
+          "baseline": "0",
+          "observed": "1",
+          "severity": "Medium",
+          "direction": "weaker",
+          "why": "Kernel parameter moved off its hardened value",
+          "authorisation": "UNAUTHORISED",
+          "change_id": "",
+          "state": "ABSORBED",
+          "needs_attention": true,
+          "occurrence": 1,
+          "not_before": "2026-11-14T06:00:00Z",
+          "first_seen": "2026-11-18T06:00:00Z",
+          "closed_at": "2026-11-23T06:00:00Z",
+          "days": 5.0
+        },
+        {
+          "host": "nl-db01",
+          "key": "modprobe.usb-storage",
+          "baseline": "blocked",
+          "observed": null,
+          "severity": "Medium",
+          "direction": "weaker",
+          "why": "Kernel module is loadable again",
+          "authorisation": "INVALID_CHANGE",
+          "change_id": "CHG-1005",
+          "state": "OPEN",
+          "needs_attention": true,
+          "occurrence": 1,
+          "not_before": "2026-11-24T06:00:00Z",
+          "first_seen": "2026-11-25T06:00:00Z",
+          "closed_at": null,
+          "days": 11.2
+        }
+      ]
+    },
+    {
+      "host": "nl-jump01",
+      "snapshots": 29,
+      "baseline_version": 1,
+      "integrity": [],
+      "blind_spots": [
+        "'sudoers' not fully readable in 3 of 29 snapshots, last on 2026-12-06"
+      ],
+      "trend": [
+        [
+          "2026-11-08T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-09T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-10T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-11T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-12T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-13T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-14T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-15T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-16T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-17T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-18T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-19T06:00:00Z",
+          2
+        ],
+        [
+          "2026-11-20T06:00:00Z",
+          2
+        ],
+        [
+          "2026-11-21T06:00:00Z",
+          2
+        ],
+        [
+          "2026-11-22T06:00:00Z",
+          2
+        ],
+        [
+          "2026-11-23T06:00:00Z",
+          2
+        ],
+        [
+          "2026-11-24T06:00:00Z",
+          2
+        ],
+        [
+          "2026-11-25T06:00:00Z",
+          2
+        ],
+        [
+          "2026-11-26T06:00:00Z",
+          2
+        ],
+        [
+          "2026-11-27T06:00:00Z",
+          2
+        ],
+        [
+          "2026-11-28T06:00:00Z",
+          2
+        ],
+        [
+          "2026-11-29T06:00:00Z",
+          11
+        ],
+        [
+          "2026-11-30T06:00:00Z",
+          11
+        ],
+        [
+          "2026-12-01T06:00:00Z",
+          2
+        ],
+        [
+          "2026-12-02T06:00:00Z",
+          2
+        ],
+        [
+          "2026-12-03T06:00:00Z",
+          2
+        ],
+        [
+          "2026-12-04T06:00:00Z",
+          2
+        ],
+        [
+          "2026-12-05T06:00:00Z",
+          2
+        ],
+        [
+          "2026-12-06T06:00:00Z",
+          2
+        ]
+      ],
+      "erosion": [],
+      "episodes": [
+        {
+          "host": "nl-jump01",
+          "key": "sshd.maxauthtries",
+          "baseline": "4",
+          "observed": "3",
+          "severity": "Medium",
+          "direction": "stronger",
+          "why": "SSH maxauthtries limit tightened",
+          "authorisation": "AUTHORISED",
+          "change_id": "CHG-1004",
+          "state": "OPEN",
+          "needs_attention": false,
+          "occurrence": 1,
+          "not_before": "2026-11-10T06:00:00Z",
+          "first_seen": "2026-11-11T06:00:00Z",
+          "closed_at": null,
+          "days": 25.2
+        },
+        {
+          "host": "nl-jump01",
+          "key": "sshd.clientaliveinterval",
+          "baseline": "300",
+          "observed": "900",
+          "severity": "Medium",
+          "direction": "weaker",
+          "why": "SSH clientaliveinterval limit relaxed",
+          "authorisation": "VALUE_MISMATCH",
+          "change_id": "CHG-1002",
+          "state": "OPEN",
+          "needs_attention": true,
+          "occurrence": 1,
+          "not_before": "2026-11-18T06:00:00Z",
+          "first_seen": "2026-11-19T06:00:00Z",
+          "closed_at": null,
+          "days": 17.2
+        },
+        {
+          "host": "nl-jump01",
+          "key": "account.svc-sync",
+          "baseline": null,
+          "observed": "uid=0 shell=/bin/bash password=set",
+          "severity": "High",
+          "direction": "weaker",
+          "why": "Second account with UID 0 (full root)",
+          "authorisation": "UNAUTHORISED",
+          "change_id": "",
+          "state": "REVERTED",
+          "needs_attention": true,
+          "occurrence": 1,
+          "not_before": "2026-11-28T06:00:00Z",
+          "first_seen": "2026-11-29T06:00:00Z",
+          "closed_at": "2026-12-01T06:00:00Z",
+          "days": 2.0
+        },
+        {
+          "host": "nl-jump01",
+          "key": "file./etc/audit/rules.d/50-hardening.rules",
+          "baseline": "mode=0640 owner=0:0 sha256=b81f37a043a6f767e7c94d10",
+          "observed": "mode=0640 owner=0:0 sha256=b2265bc0a91b2dcdf2458783",
+          "severity": "High",
+          "direction": "review",
+          "why": "Audit, PAM or firewall file changed",
+          "authorisation": "UNAUTHORISED",
+          "change_id": "",
+          "state": "REVERTED",
+          "needs_attention": true,
+          "occurrence": 1,
+          "not_before": "2026-11-28T06:00:00Z",
+          "first_seen": "2026-11-29T06:00:00Z",
+          "closed_at": "2026-12-01T06:00:00Z",
+          "days": 2.0
+        },
+        {
+          "host": "nl-jump01",
+          "key": "sshkey.root.SHA256:sjpqhDnA3eVRWJPnyQweMjO4YW5jRHDyDcSSi882Cbw",
+          "baseline": null,
+          "observed": "ssh-ed25519",
+          "severity": "High",
+          "direction": "weaker",
+          "why": "New SSH key can log in",
+          "authorisation": "UNAUTHORISED",
+          "change_id": "",
+          "state": "REVERTED",
+          "needs_attention": true,
+          "occurrence": 1,
+          "not_before": "2026-11-28T06:00:00Z",
+          "first_seen": "2026-11-29T06:00:00Z",
+          "closed_at": "2026-12-01T06:00:00Z",
+          "days": 2.0
+        }
+      ]
+    },
+    {
+      "host": "nl-web01",
+      "snapshots": 29,
+      "baseline_version": 1,
+      "integrity": [],
+      "blind_spots": [],
+      "trend": [
+        [
+          "2026-11-08T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-09T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-10T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-11T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-12T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-13T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-14T06:00:00Z",
+          3
+        ],
+        [
+          "2026-11-15T06:00:00Z",
+          3
+        ],
+        [
+          "2026-11-16T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-17T06:00:00Z",
+          0
+        ],
+        [
+          "2026-11-18T06:00:00Z",
+          5
+        ],
+        [
+          "2026-11-19T06:00:00Z",
+          5
+        ],
+        [
+          "2026-11-20T06:00:00Z",
+          5
+        ],
+        [
+          "2026-11-21T06:00:00Z",
+          8
+        ],
+        [
+          "2026-11-22T06:00:00Z",
+          8
+        ],
+        [
+          "2026-11-23T06:00:00Z",
+          5
+        ],
+        [
+          "2026-11-24T06:00:00Z",
+          5
+        ],
+        [
+          "2026-11-25T06:00:00Z",
+          5
+        ],
+        [
+          "2026-11-26T06:00:00Z",
+          5
+        ],
+        [
+          "2026-11-27T06:00:00Z",
+          5
+        ],
+        [
+          "2026-11-28T06:00:00Z",
+          8
+        ],
+        [
+          "2026-11-29T06:00:00Z",
+          8
+        ],
+        [
+          "2026-11-30T06:00:00Z",
+          5
+        ],
+        [
+          "2026-12-01T06:00:00Z",
+          5
+        ],
+        [
+          "2026-12-02T06:00:00Z",
+          5
+        ],
+        [
+          "2026-12-03T06:00:00Z",
+          5
+        ],
+        [
+          "2026-12-04T06:00:00Z",
+          5
+        ],
+        [
+          "2026-12-05T06:00:00Z",
+          5
+        ],
+        [
+          "2026-12-06T06:00:00Z",
+          5
+        ]
+      ],
+      "erosion": [],
+      "episodes": [
+        {
+          "host": "nl-web01",
+          "key": "package.openssl",
+          "baseline": "3.0.13-0ubuntu3.4",
+          "observed": "3.0.13-0ubuntu3.5",
+          "severity": "Low",
+          "direction": "review",
+          "why": "Package added, removed or updated",
+          "authorisation": "AUTHORISED",
+          "change_id": "CHG-1001",
+          "state": "OPEN",
+          "needs_attention": false,
+          "occurrence": 1,
+          "not_before": "2026-11-11T06:00:00Z",
+          "first_seen": "2026-11-12T06:00:00Z",
+          "closed_at": null,
+          "days": 24.2
+        },
+        {
+          "host": "nl-web01",
+          "key": "sshd.passwordauthentication",
+          "baseline": "no",
+          "observed": "yes",
+          "severity": "High",
+          "direction": "weaker",
+          "why": "SSH passwordauthentication is now less restrictive",
+          "authorisation": "UNAUTHORISED",
+          "change_id": "",
+          "state": "REVERTED",
+          "needs_attention": true,
+          "occurrence": 1,
+          "not_before": "2026-11-13T06:00:00Z",
+          "first_seen": "2026-11-14T06:00:00Z",
+          "closed_at": "2026-11-16T06:00:00Z",
+          "days": 2.0
+        },
+        {
+          "host": "nl-web01",
+          "key": "listen.tcp.0.0.0.0:8080",
+          "baseline": null,
+          "observed": "open",
+          "severity": "High",
+          "direction": "weaker",
+          "why": "New network listener",
+          "authorisation": "UNAUTHORISED",
+          "change_id": "",
+          "state": "OPEN",
+          "needs_attention": true,
+          "occurrence": 1,
+          "not_before": "2026-11-17T06:00:00Z",
+          "first_seen": "2026-11-18T06:00:00Z",
+          "closed_at": null,
+          "days": 18.2
+        },
+        {
+          "host": "nl-web01",
+          "key": "service.app-debug.service",
+          "baseline": null,
+          "observed": "enabled",
+          "severity": "Medium",
+          "direction": "weaker",
+          "why": "New service starts at boot",
+          "authorisation": "UNAUTHORISED",
+          "change_id": "",
+          "state": "OPEN",
+          "needs_attention": true,
+          "occurrence": 1,
+          "not_before": "2026-11-17T06:00:00Z",
+          "first_seen": "2026-11-18T06:00:00Z",
+          "closed_at": null,
+          "days": 18.2
+        },
+        {
+          "host": "nl-web01",
+          "key": "sshd.passwordauthentication",
+          "baseline": "no",
+          "observed": "yes",
+          "severity": "High",
+          "direction": "weaker",
+          "why": "SSH passwordauthentication is now less restrictive",
+          "authorisation": "UNAUTHORISED",
+          "change_id": "",
+          "state": "REVERTED",
+          "needs_attention": true,
+          "occurrence": 2,
+          "not_before": "2026-11-20T06:00:00Z",
+          "first_seen": "2026-11-21T06:00:00Z",
+          "closed_at": "2026-11-23T06:00:00Z",
+          "days": 2.0
+        },
+        {
+          "host": "nl-web01",
+          "key": "sshd.passwordauthentication",
+          "baseline": "no",
+          "observed": "yes",
+          "severity": "High",
+          "direction": "weaker",
+          "why": "SSH passwordauthentication is now less restrictive",
+          "authorisation": "UNAUTHORISED",
+          "change_id": "",
+          "state": "REVERTED",
+          "needs_attention": true,
+          "occurrence": 3,
+          "not_before": "2026-11-27T06:00:00Z",
+          "first_seen": "2026-11-28T06:00:00Z",
+          "closed_at": "2026-11-30T06:00:00Z",
+          "days": 2.0
+        }
+      ]
+    }
+  ],
+  "change_register": [
+    {
+      "change_id": "CHG-1005",
+      "finding": "SELF_APPROVED",
+      "detail": "Implementer approved their own change"
+    },
+    {
+      "change_id": "CHG-1006",
+      "finding": "NOT_OBSERVED",
+      "detail": "Marked closed, but no matching change ever appeared on a host"
+    }
+  ]
+}

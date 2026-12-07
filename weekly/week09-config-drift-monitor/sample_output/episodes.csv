@@ -1,0 +1,16 @@
+host,key,baseline,observed,severity,direction,why,authorisation,change_id,state,needs_attention,occurrence,not_before,first_seen,closed_at,days
+nl-db01,sudoers.dbvendor ALL=(postgres) NOPASSWD: /usr/bin/pg_upgrade,,present,High,weaker,New sudo grant,OVERSTAYED,CHG-1003,ABSORBED,True,1,2026-11-12T06:00:00Z,2026-11-13T06:00:00Z,2026-11-23T06:00:00Z,10.0
+nl-db01,account.dbtools,,uid=1050 shell=/bin/bash password=set,High,weaker,New login account,UNAUTHORISED,,ABSORBED,True,1,2026-11-14T06:00:00Z,2026-11-18T06:00:00Z,2026-11-23T06:00:00Z,5.0
+nl-db01,sysctl.net.ipv4.conf.all.accept_redirects,0,1,Medium,weaker,Kernel parameter moved off its hardened value,UNAUTHORISED,,ABSORBED,True,1,2026-11-14T06:00:00Z,2026-11-18T06:00:00Z,2026-11-23T06:00:00Z,5.0
+nl-db01,modprobe.usb-storage,blocked,,Medium,weaker,Kernel module is loadable again,INVALID_CHANGE,CHG-1005,OPEN,True,1,2026-11-24T06:00:00Z,2026-11-25T06:00:00Z,,11.2
+nl-jump01,sshd.maxauthtries,4,3,Medium,stronger,SSH maxauthtries limit tightened,AUTHORISED,CHG-1004,OPEN,False,1,2026-11-10T06:00:00Z,2026-11-11T06:00:00Z,,25.2
+nl-jump01,sshd.clientaliveinterval,300,900,Medium,weaker,SSH clientaliveinterval limit relaxed,VALUE_MISMATCH,CHG-1002,OPEN,True,1,2026-11-18T06:00:00Z,2026-11-19T06:00:00Z,,17.2
+nl-jump01,account.svc-sync,,uid=0 shell=/bin/bash password=set,High,weaker,Second account with UID 0 (full root),UNAUTHORISED,,REVERTED,True,1,2026-11-28T06:00:00Z,2026-11-29T06:00:00Z,2026-12-01T06:00:00Z,2.0
+nl-jump01,file./etc/audit/rules.d/50-hardening.rules,mode=0640 owner=0:0 sha256=b81f37a043a6f767e7c94d10,mode=0640 owner=0:0 sha256=b2265bc0a91b2dcdf2458783,High,review,"Audit, PAM or firewall file changed",UNAUTHORISED,,REVERTED,True,1,2026-11-28T06:00:00Z,2026-11-29T06:00:00Z,2026-12-01T06:00:00Z,2.0
+nl-jump01,sshkey.root.SHA256:sjpqhDnA3eVRWJPnyQweMjO4YW5jRHDyDcSSi882Cbw,,ssh-ed25519,High,weaker,New SSH key can log in,UNAUTHORISED,,REVERTED,True,1,2026-11-28T06:00:00Z,2026-11-29T06:00:00Z,2026-12-01T06:00:00Z,2.0
+nl-web01,package.openssl,3.0.13-0ubuntu3.4,3.0.13-0ubuntu3.5,Low,review,"Package added, removed or updated",AUTHORISED,CHG-1001,OPEN,False,1,2026-11-11T06:00:00Z,2026-11-12T06:00:00Z,,24.2
+nl-web01,sshd.passwordauthentication,no,yes,High,weaker,SSH passwordauthentication is now less restrictive,UNAUTHORISED,,REVERTED,True,1,2026-11-13T06:00:00Z,2026-11-14T06:00:00Z,2026-11-16T06:00:00Z,2.0
+nl-web01,listen.tcp.0.0.0.0:8080,,open,High,weaker,New network listener,UNAUTHORISED,,OPEN,True,1,2026-11-17T06:00:00Z,2026-11-18T06:00:00Z,,18.2
+nl-web01,service.app-debug.service,,enabled,Medium,weaker,New service starts at boot,UNAUTHORISED,,OPEN,True,1,2026-11-17T06:00:00Z,2026-11-18T06:00:00Z,,18.2
+nl-web01,sshd.passwordauthentication,no,yes,High,weaker,SSH passwordauthentication is now less restrictive,UNAUTHORISED,,REVERTED,True,2,2026-11-20T06:00:00Z,2026-11-21T06:00:00Z,2026-11-23T06:00:00Z,2.0
+nl-web01,sshd.passwordauthentication,no,yes,High,weaker,SSH passwordauthentication is now less restrictive,UNAUTHORISED,,REVERTED,True,3,2026-11-27T06:00:00Z,2026-11-28T06:00:00Z,2026-11-30T06:00:00Z,2.0
