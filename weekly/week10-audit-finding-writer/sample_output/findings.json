@@ -1,0 +1,892 @@
+{
+  "engagement": "Harbourline Payments - Identity and Access Management Review 2026",
+  "fields": {
+    "entity": "Harbourline Payments Inc. (fictional)",
+    "period": "2026-07-01 to 2026-09-30",
+    "scope": "Joiner, mover and leaver process; privileged access; remote access; MFA exceptions",
+    "auditor": "Internal Audit, Technology Risk",
+    "as_of": "2026-12-11"
+  },
+  "as_of": "2026-12-11",
+  "summary": {
+    "findings": 8,
+    "by_rating": {
+      "Critical": 1,
+      "High": 2,
+      "Medium": 3,
+      "Low": 2
+    },
+    "by_status": {
+      "READY": 4,
+      "NEEDS_WORK": 3,
+      "INCOMPLETE": 1
+    },
+    "overrides_unjustified": 3,
+    "overrides_accepted": 1,
+    "downgrades_proposed": 4,
+    "repeats": 1,
+    "iso": {
+      "MAJOR_NC": 2,
+      "MINOR_NC": 5,
+      "OFI": 1
+    },
+    "opinion": "Unsatisfactory",
+    "opinion_as_proposed": "Major improvement needed"
+  },
+  "themes": {
+    "Ownership and accountability": [
+      "F-02",
+      "F-05",
+      "F-07"
+    ],
+    "Monitoring and reconciliation": [
+      "F-01",
+      "F-07"
+    ],
+    "Manual hand-offs": [
+      "F-05",
+      "F-08"
+    ]
+  },
+  "systemic": [
+    {
+      "control": "ISO27001:A.5.18",
+      "findings": [
+        "F-01",
+        "F-02",
+        "F-06",
+        "F-07"
+      ],
+      "minors": [
+        "F-01",
+        "F-06",
+        "F-07"
+      ],
+      "note": "4 nonconformities against ISO27001:A.5.18; consider grading as one major (systemic) nonconformity"
+    }
+  ],
+  "inconsistent": [
+    {
+      "impact": 5,
+      "likelihood": 4,
+      "findings": {
+        "F-02": "High",
+        "F-03": "Critical"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "F-03",
+      "title": "Shared administrator account on CDE firewalls",
+      "status": "NEEDS_WORK",
+      "controls": [
+        "ISO27001:A.5.16",
+        "ISO27001:A.8.2",
+        "PCI:8.2.2"
+      ],
+      "fields": {
+        "control": "ISO27001:A.5.16; ISO27001:A.8.2; PCI:8.2.2",
+        "process": "Privileged access",
+        "type": "design",
+        "data": "cardholder",
+        "key_control": "yes",
+        "evidence": "WP-IAM-12 (firewall local user export), WP-IAM-13 (walkthrough notes)",
+        "proposed_rating": "High",
+        "owner": "Head of Network Security",
+        "due": "2027-01-08"
+      },
+      "attributes": {
+        "condition": "The four firewalls that segment the cardholder data environment are administered through one local account, \"fwadmin\". Its password is known to 6 network engineers and to the managed service provider. Firewall logs record every change as \"fwadmin\".",
+        "criteria": "PCI DSS v4.0.1 Req. 8.2.2 permits shared accounts only on an exception basis with individual accountability confirmed, and ACS-04 s. 2.1 requires unique IDs for privileged access.",
+        "cause": "The firewalls were never integrated with TACACS+ because the vendor contract does not cover it, and the shared account was set up during the 2023 migration as a temporary measure.",
+        "effect": "A change that opens the cardholder data environment could not be traced to a person, which weakens both prevention and investigation, and would be reported as a PCI DSS compliance failure at the next assessment.",
+        "recommendation": "Integrate the firewalls with TACACS+ and named accounts, vault the local account for break-glass use only, and amend the managed service contract to require named provider accounts."
+      },
+      "rating": {
+        "impact": 5,
+        "likelihood": 4,
+        "score": 20,
+        "computed": "Critical",
+        "final": "Critical",
+        "proposed": "High",
+        "override": "UNJUSTIFIED",
+        "factors": [
+          "cardholder data: impact 4",
+          "key control: impact +1",
+          "design gap, control absent or ineffective by design: likelihood 4"
+        ],
+        "exception_rate": null,
+        "iso_class": "MAJOR_NC"
+      },
+      "repeat_of": "",
+      "repeat_status": "",
+      "themes": [
+        "Policy and standards gaps",
+        "Third-party management"
+      ],
+      "issues": [
+        {
+          "code": "R01_UNJUSTIFIED_OVERRIDE",
+          "severity": "warn",
+          "message": "Proposed High but the rubric gives Critical; add a rating_rationale or use the rubric rating",
+          "attribute": ""
+        }
+      ],
+      "sentences": [
+        {
+          "text": "The four firewalls that segment the cardholder data environment are administered through one local account, \"fwadmin\".",
+          "attribute": "condition",
+          "source": "labelled",
+          "score": 0
+        },
+        {
+          "text": "Its password is known to 6 network engineers and to the managed service provider.",
+          "attribute": "condition",
+          "source": "labelled",
+          "score": 0
+        },
+        {
+          "text": "Firewall logs record every change as \"fwadmin\".",
+          "attribute": "condition",
+          "source": "labelled",
+          "score": 0
+        },
+        {
+          "text": "PCI DSS v4.0.1 Req.",
+          "attribute": "criteria",
+          "source": "labelled",
+          "score": 0
+        },
+        {
+          "text": "8.2.2 permits shared accounts only on an exception basis with individual accountability confirmed, and ACS-04 s. 2.1 requires unique IDs for privileged access.",
+          "attribute": "criteria",
+          "source": "labelled",
+          "score": 0
+        },
+        {
+          "text": "The firewalls were never integrated with TACACS+ because the vendor contract does not cover it, and the shared account was set up during the 2023 migration as a temporary measure.",
+          "attribute": "cause",
+          "source": "labelled",
+          "score": 0
+        },
+        {
+          "text": "A change that opens the cardholder data environment could not be traced to a person, which weakens both prevention and investigation, and would be reported as a PCI DSS compliance failure at the next assessment.",
+          "attribute": "effect",
+          "source": "labelled",
+          "score": 0
+        },
+        {
+          "text": "Integrate the firewalls with TACACS+ and named accounts, vault the local account for break-glass use only, and amend the managed service contract to require named provider accounts.",
+          "attribute": "recommendation",
+          "source": "labelled",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "F-02",
+      "title": "Quarterly privileged access reviews not performed",
+      "status": "READY",
+      "controls": [
+        "ISO27001:A.5.18",
+        "ISO27001:A.8.2"
+      ],
+      "fields": {
+        "control": "ISO27001:A.5.18; ISO27001:A.8.2",
+        "process": "Privileged access",
+        "type": "operating",
+        "data": "cardholder",
+        "key_control": "yes",
+        "regulatory": "PCI DSS v4.0.1 Req. 7.2.4",
+        "evidence": "WP-IAM-09",
+        "proposed_rating": "High",
+        "rating_rationale": "Admin group membership in the CDE was unchanged across both missed quarters (verified against WP-IAM-10 change logs), so no unreviewed access was actually granted during the gap.",
+        "owner": "Head of Infrastructure",
+        "due": "2027-02-05",
+        "response": "Agreed. Reviews reassigned and Q4 review scheduled for January."
+      },
+      "attributes": {
+        "condition": "Audit tested the 4 quarterly privileged access reviews due in the 12 months to September 2026. 2 of 4 reviews (Q2 and Q3 2026) were not performed for the cardholder data environment admin groups.",
+        "criteria": "The Privileged Access Procedure PAM-01 section 5 requires a documented quarterly review and PCI DSS 7.2.4 requires all user accounts and access privileges to be reviewed at least once every six months.",
+        "cause": "The review owner left the company in March 2026 and no backup reviewer was assigned.",
+        "effect": "Excessive or orphaned admin rights could go undetected for half a year, which would breach PCI DSS and could lead to unauthorised changes in the cardholder data environment.",
+        "recommendation": "Management should assign a named primary and backup reviewer, track review completion in the GRC calendar, and perform the missed review now."
+      },
+      "rating": {
+        "impact": 5,
+        "likelihood": 4,
+        "score": 20,
+        "computed": "Critical",
+        "final": "High",
+        "proposed": "High",
+        "override": "ACCEPTED",
+        "factors": [
+          "cardholder data: impact 4",
+          "regulatory requirement (PCI DSS v4.0.1 Req. 7.2.4): impact +1",
+          "key control: impact +1",
+          "exception rate 50%: likelihood 4"
+        ],
+        "exception_rate": 0.5,
+        "iso_class": "MAJOR_NC"
+      },
+      "repeat_of": "",
+      "repeat_status": "",
+      "themes": [
+        "Ownership and accountability"
+      ],
+      "issues": [],
+      "sentences": [
+        {
+          "text": "Audit tested the 4 quarterly privileged access reviews due in the 12 months to September 2026.",
+          "attribute": "condition",
+          "source": "inferred",
+          "score": 4
+        },
+        {
+          "text": "2 of 4 reviews (Q2 and Q3 2026) were not performed for the cardholder data environment admin groups.",
+          "attribute": "condition",
+          "source": "inferred",
+          "score": 7
+        },
+        {
+          "text": "The Privileged Access Procedure PAM-01 section 5 requires a documented quarterly review and PCI DSS 7.2.4 requires all user accounts and access privileges to be reviewed at least once every six months.",
+          "attribute": "criteria",
+          "source": "inferred",
+          "score": 9
+        },
+        {
+          "text": "The review owner left the company in March 2026 and no backup reviewer was assigned.",
+          "attribute": "cause",
+          "source": "inferred",
+          "score": 5
+        },
+        {
+          "text": "Excessive or orphaned admin rights could go undetected for half a year, which would breach PCI DSS and could lead to unauthorised changes in the cardholder data environment.",
+          "attribute": "effect",
+          "source": "inferred",
+          "score": 8
+        },
+        {
+          "text": "Management should assign a named primary and backup reviewer, track review completion in the GRC calendar, and perform the missed review now.",
+          "attribute": "recommendation",
+          "source": "inferred",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "F-01",
+      "title": "Leavers keep VPN access after termination",
+      "status": "NEEDS_WORK",
+      "controls": [
+        "ISO27001:A.5.18",
+        "NIST-CSF:PR.AA-05"
+      ],
+      "fields": {
+        "control": "ISO27001:A.5.18; NIST-CSF:PR.AA-05",
+        "process": "Leaver",
+        "type": "operating",
+        "data": "confidential",
+        "exposure": "internet",
+        "evidence": "WP-IAM-04 (leaver sample), WP-IAM-05 (VPN group export 2026-10-03)",
+        "proposed_rating": "Medium",
+        "owner": "Director, IT Service Management",
+        "due": "2027-03-31",
+        "response": "Agreed. VPN removal will be added to the automated Workday leaver workflow."
+      },
+      "attributes": {
+        "condition": "We sampled 25 leavers from the Workday termination report for Q3 2026. 4 of 25 (16%) VPN accounts were still active 12 to 47 days after the termination date, and one of them logged in 9 days after the person left.",
+        "criteria": "The Access Management Standard ACS-04 s. 3.2 requires remote access to be revoked within 1 business day of termination.",
+        "cause": "HR emails the termination report to the service desk weekly and there is no reconciliation between the HR list and the VPN directory group.",
+        "effect": "A former employee could reach internal systems and customer data from the internet after leaving, without anyone noticing.",
+        "recommendation": "Management should remove VPN access automatically from the Workday termination event and run a weekly reconciliation of the VPN group against active HR records until the automation is live."
+      },
+      "rating": {
+        "impact": 3,
+        "likelihood": 5,
+        "score": 15,
+        "computed": "High",
+        "final": "High",
+        "proposed": "Medium",
+        "override": "UNJUSTIFIED",
+        "factors": [
+          "confidential data: impact 3",
+          "exception rate 16%: likelihood 3",
+          "internet-exposed: likelihood +1",
+          "repeat of IAM-2025-03: likelihood +1"
+        ],
+        "exception_rate": 0.16,
+        "iso_class": "MINOR_NC"
+      },
+      "repeat_of": "IAM-2025-03",
+      "repeat_status": "RECURRED_AFTER_CLOSURE",
+      "themes": [
+        "Monitoring and reconciliation"
+      ],
+      "issues": [
+        {
+          "code": "G06_BEYOND_SLA",
+          "severity": "warn",
+          "message": "Due 2027-03-31 is 110 days out; High findings should close within 60 days or carry a risk acceptance",
+          "attribute": ""
+        },
+        {
+          "code": "R01_UNJUSTIFIED_OVERRIDE",
+          "severity": "warn",
+          "message": "Proposed Medium but the rubric gives High; add a rating_rationale or use the rubric rating",
+          "attribute": ""
+        },
+        {
+          "code": "R03_RECURRED",
+          "severity": "warn",
+          "message": "Repeats IAM-2025-03, which was closed on 2025-11-28: the earlier fix did not hold; recommend validating closure evidence",
+          "attribute": ""
+        }
+      ],
+      "sentences": [
+        {
+          "text": "We sampled 25 leavers from the Workday termination report for Q3 2026.",
+          "attribute": "condition",
+          "source": "inferred",
+          "score": 4
+        },
+        {
+          "text": "4 of 25 (16%) VPN accounts were still active 12 to 47 days after the termination date, and one of them logged in 9 days after the person left.",
+          "attribute": "condition",
+          "source": "inferred",
+          "score": 10
+        },
+        {
+          "text": "The Access Management Standard ACS-04 s. 3.2 requires remote access to be revoked within 1 business day of termination.",
+          "attribute": "criteria",
+          "source": "inferred",
+          "score": 7
+        },
+        {
+          "text": "HR emails the termination report to the service desk weekly and there is no reconciliation between the HR list and the VPN directory group.",
+          "attribute": "cause",
+          "source": "inferred",
+          "score": 6
+        },
+        {
+          "text": "A former employee could reach internal systems and customer data from the internet after leaving, without anyone noticing.",
+          "attribute": "effect",
+          "source": "inferred",
+          "score": 3
+        },
+        {
+          "text": "Management should remove VPN access automatically from the Workday termination event and run a weekly reconciliation of the VPN group against active HR records until the automation is live.",
+          "attribute": "recommendation",
+          "source": "inferred",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "F-07",
+      "title": "Movers keep access from their previous role",
+      "status": "NEEDS_WORK",
+      "controls": [
+        "ISO27001:A.5.18"
+      ],
+      "fields": {
+        "control": "ISO27001:A.5.18",
+        "process": "Mover",
+        "type": "operating",
+        "data": "confidential",
+        "evidence": "WP-IAM-06",
+        "proposed_rating": "Medium",
+        "owner": "Director, IT Service Management",
+        "due": "2027-04-09",
+        "response": "Disagree in part. Movers keep previous access for a 30-day handover by design."
+      },
+      "attributes": {
+        "condition": "We tested 20 internal transfers between July and September 2026. 3 of 20 (15%) movers kept access to their previous department's shared drives and finance applications 38 to 74 days after the transfer date, well beyond the 30-day handover period.",
+        "criteria": "ACS-04 s. 3.3 requires access from a previous role to be removed within 30 days of a transfer.",
+        "cause": "HR emails transfer notices to the service desk and there is no reconciliation of entitlements after a move, and no owner is assigned for the mover process.",
+        "effect": "Staff who change roles could accumulate access that breaks segregation of duties, for example raising and approving the same payment.",
+        "recommendation": "Management should assign an owner for the mover process, trigger an access review from the HR transfer event, and remove previous-role access automatically after 30 days unless the new manager re-approves it."
+      },
+      "rating": {
+        "impact": 3,
+        "likelihood": 3,
+        "score": 9,
+        "computed": "Medium",
+        "final": "Medium",
+        "proposed": "Medium",
+        "override": "",
+        "factors": [
+          "confidential data: impact 3",
+          "exception rate 15%: likelihood 3"
+        ],
+        "exception_rate": 0.15,
+        "iso_class": "MINOR_NC"
+      },
+      "repeat_of": "",
+      "repeat_status": "",
+      "themes": [
+        "Ownership and accountability",
+        "Monitoring and reconciliation"
+      ],
+      "issues": [
+        {
+          "code": "G07_DISAGREED",
+          "severity": "warn",
+          "message": "Management does not agree; record its view and escalate, or a risk acceptance, before issuing",
+          "attribute": ""
+        }
+      ],
+      "sentences": [
+        {
+          "text": "We tested 20 internal transfers between July and September 2026.",
+          "attribute": "condition",
+          "source": "inferred",
+          "score": 4
+        },
+        {
+          "text": "3 of 20 (15%) movers kept access to their previous department's shared drives and finance applications 38 to 74 days after the transfer date, well beyond the 30-day handover period.",
+          "attribute": "condition",
+          "source": "inferred",
+          "score": 8
+        },
+        {
+          "text": "ACS-04 s. 3.3 requires access from a previous role to be removed within 30 days of a transfer.",
+          "attribute": "criteria",
+          "source": "inferred",
+          "score": 5
+        },
+        {
+          "text": "HR emails transfer notices to the service desk and there is no reconciliation of entitlements after a move, and no owner is assigned for the mover process.",
+          "attribute": "cause",
+          "source": "inferred",
+          "score": 6
+        },
+        {
+          "text": "Staff who change roles could accumulate access that breaks segregation of duties, for example raising and approving the same payment.",
+          "attribute": "effect",
+          "source": "inferred",
+          "score": 3
+        },
+        {
+          "text": "Management should assign an owner for the mover process, trigger an access review from the HR transfer event, and remove previous-role access automatically after 30 days unless the new manager re-approves it.",
+          "attribute": "recommendation",
+          "source": "inferred",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "F-04",
+      "title": "MFA exceptions not re-approved",
+      "status": "INCOMPLETE",
+      "controls": [
+        "ISO27001:A.8.5"
+      ],
+      "fields": {
+        "control": "ISO27001:A.8.5",
+        "process": "Remote access",
+        "data": "internal",
+        "exposure": "internet",
+        "owner": "IT Security",
+        "proposed_rating": "Low"
+      },
+      "attributes": {
+        "condition": "Some MFA exceptions appear to have not been re-approved during the year. Mr. Novak did not follow up on the exception list.",
+        "criteria": "",
+        "cause": "Human error.",
+        "effect": "Non-compliance with policy.",
+        "recommendation": "Ensure MFA exceptions are reviewed."
+      },
+      "rating": {
+        "impact": 2,
+        "likelihood": 4,
+        "score": 8,
+        "computed": "Medium",
+        "final": "Medium",
+        "proposed": "Low",
+        "override": "UNJUSTIFIED",
+        "factors": [
+          "internal data: impact 2",
+          "exception rate not stated, assumed likelihood 3",
+          "internet-exposed: likelihood +1"
+        ],
+        "exception_rate": null,
+        "iso_class": "MINOR_NC"
+      },
+      "repeat_of": "",
+      "repeat_status": "",
+      "themes": [],
+      "issues": [
+        {
+          "code": "Q01_MISSING",
+          "severity": "error",
+          "message": "No criteria statement",
+          "attribute": "criteria"
+        },
+        {
+          "code": "Q02_UNQUANTIFIED",
+          "severity": "warn",
+          "message": "Condition gives no count, rate or population (write '4 of 25 sampled', not 'some')",
+          "attribute": "condition"
+        },
+        {
+          "code": "Q02_VAGUE",
+          "severity": "warn",
+          "message": "Vague quantity 'Some' in condition; state the number tested and the number of exceptions",
+          "attribute": "condition"
+        },
+        {
+          "code": "Q03_HEDGED",
+          "severity": "warn",
+          "message": "Hedged wording 'appear to': a condition is a verified fact, or it is not ready to report",
+          "attribute": "condition"
+        },
+        {
+          "code": "Q05_SYMPTOM",
+          "severity": "warn",
+          "message": "Cause names a symptom or human error, not the process gap that allowed it; ask 'why' again",
+          "attribute": "cause"
+        },
+        {
+          "code": "Q06_GENERIC_EFFECT",
+          "severity": "warn",
+          "message": "Effect is generic ('non-compliance', 'increased risk'); say what could happen, to whom, and how bad",
+          "attribute": "effect"
+        },
+        {
+          "code": "Q07_SOFT_REC",
+          "severity": "warn",
+          "message": "Recommendation starts with 'Ensure'; name a specific, verifiable action",
+          "attribute": "recommendation"
+        },
+        {
+          "code": "Q07_MISSES_CAUSE",
+          "severity": "info",
+          "message": "Recommendation shares no key terms with the cause; check it fixes the cause, not only the symptom",
+          "attribute": "recommendation"
+        },
+        {
+          "code": "Q08_PERSONAL",
+          "severity": "warn",
+          "message": "Names or blames an individual ('Mr. Novak'); describe the role and the process instead",
+          "attribute": "condition"
+        },
+        {
+          "code": "G01_NO_EVIDENCE",
+          "severity": "error",
+          "message": "No workpaper or evidence reference; the finding cannot be re-performed or defended",
+          "attribute": ""
+        },
+        {
+          "code": "G04_NO_DUE",
+          "severity": "error",
+          "message": "No agreed remediation date",
+          "attribute": ""
+        },
+        {
+          "code": "R01_UNJUSTIFIED_OVERRIDE",
+          "severity": "warn",
+          "message": "Proposed Low but the rubric gives Medium; add a rating_rationale or use the rubric rating",
+          "attribute": ""
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Some MFA exceptions appear to have not been re-approved during the year.",
+          "attribute": "condition",
+          "source": "labelled",
+          "score": 0
+        },
+        {
+          "text": "Mr. Novak did not follow up on the exception list.",
+          "attribute": "condition",
+          "source": "inferred",
+          "score": 2
+        },
+        {
+          "text": "Human error.",
+          "attribute": "cause",
+          "source": "labelled",
+          "score": 0
+        },
+        {
+          "text": "Non-compliance with policy.",
+          "attribute": "effect",
+          "source": "labelled",
+          "score": 0
+        },
+        {
+          "text": "Ensure MFA exceptions are reviewed.",
+          "attribute": "recommendation",
+          "source": "labelled",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "F-05",
+      "title": "Service account passwords not rotated",
+      "status": "READY",
+      "controls": [
+        "ISO27001:A.5.17",
+        "NIST-CSF:PR.AA-01"
+      ],
+      "fields": {
+        "control": "ISO27001:A.5.17; NIST-CSF:PR.AA-01",
+        "process": "Service accounts",
+        "type": "operating",
+        "data": "confidential",
+        "compensating": "interactive logon restricted to jump hosts with session recording (WP-IAM-18)",
+        "evidence": "WP-IAM-17",
+        "proposed_rating": "Medium",
+        "owner": "Manager, Identity and Access Management",
+        "due": "2027-04-09",
+        "response": "Agreed. Legacy accounts will be onboarded to the password vault by Q1 2027."
+      },
+      "attributes": {
+        "condition": "We sampled 40 service accounts that allow interactive logon. 7 of 40 (17.5%) had passwords older than 365 days, the oldest set in 2021.",
+        "criteria": "The Password Standard PWD-02 s. 4.1 requires service account passwords to be rotated at least every 365 days or managed by the vault.",
+        "cause": "Rotation relies on application owners raising a manual ticket, and no owner is assigned for 5 legacy applications.",
+        "effect": "A password exposed in an old script or by a former administrator would stay valid for years and could be used to move between servers.",
+        "recommendation": "Management should onboard all interactive service accounts to the password vault with automatic rotation, and assign an owner for each legacy application account."
+      },
+      "rating": {
+        "impact": 3,
+        "likelihood": 2,
+        "score": 6,
+        "computed": "Medium",
+        "final": "Medium",
+        "proposed": "Medium",
+        "override": "",
+        "factors": [
+          "confidential data: impact 3",
+          "exception rate 18%: likelihood 3",
+          "compensating control (interactive logon restricted to jump hosts with session recording (WP-IAM-18)): likelihood -1"
+        ],
+        "exception_rate": 0.175,
+        "iso_class": "MINOR_NC"
+      },
+      "repeat_of": "",
+      "repeat_status": "",
+      "themes": [
+        "Ownership and accountability",
+        "Manual hand-offs",
+        "Tooling and automation"
+      ],
+      "issues": [],
+      "sentences": [
+        {
+          "text": "We sampled 40 service accounts that allow interactive logon.",
+          "attribute": "condition",
+          "source": "inferred",
+          "score": 4
+        },
+        {
+          "text": "7 of 40 (17.5%) had passwords older than 365 days, the oldest set in 2021.",
+          "attribute": "condition",
+          "source": "inferred",
+          "score": 8
+        },
+        {
+          "text": "The Password Standard PWD-02 s. 4.1 requires service account passwords to be rotated at least every 365 days or managed by the vault.",
+          "attribute": "criteria",
+          "source": "inferred",
+          "score": 7
+        },
+        {
+          "text": "Rotation relies on application owners raising a manual ticket, and no owner is assigned for 5 legacy applications.",
+          "attribute": "cause",
+          "source": "inferred",
+          "score": 7
+        },
+        {
+          "text": "A password exposed in an old script or by a former administrator would stay valid for years and could be used to move between servers.",
+          "attribute": "effect",
+          "source": "inferred",
+          "score": 7
+        },
+        {
+          "text": "Management should onboard all interactive service accounts to the password vault with automatic rotation, and assign an owner for each legacy application account.",
+          "attribute": "recommendation",
+          "source": "inferred",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "F-06",
+      "title": "Access provisioned before manager approval",
+      "status": "READY",
+      "controls": [
+        "ISO27001:A.5.15",
+        "ISO27001:A.5.18"
+      ],
+      "fields": {
+        "control": "ISO27001:A.5.15; ISO27001:A.5.18",
+        "process": "Joiner",
+        "type": "operating",
+        "data": "internal",
+        "evidence": "WP-IAM-02",
+        "proposed_rating": "Low",
+        "owner": "Director, IT Service Management",
+        "due": "2027-05-28",
+        "response": "Agreed."
+      },
+      "attributes": {
+        "condition": "We sampled 30 new access requests raised in ServiceNow between July and September 2026. 2 of 30 (6.7%) were provisioned before the line manager approved the request, by 1 and 3 days.",
+        "criteria": "The Access Management Standard ACS-04 s. 3.1 requires manager approval before access is granted.",
+        "cause": "The ServiceNow catalogue item allows fulfilment tasks to start before the approval stage closes because the workflow was not updated when the form changed in June.",
+        "effect": "Users could receive access their manager would not have approved, and approval evidence for audits would be unreliable.",
+        "recommendation": "Management should change the ServiceNow workflow so fulfilment tasks are created only after approval, and review the 2 sampled grants with the managers."
+      },
+      "rating": {
+        "impact": 2,
+        "likelihood": 2,
+        "score": 4,
+        "computed": "Low",
+        "final": "Low",
+        "proposed": "Low",
+        "override": "",
+        "factors": [
+          "internal data: impact 2",
+          "exception rate 7%: likelihood 2"
+        ],
+        "exception_rate": 0.06666666666666667,
+        "iso_class": "MINOR_NC"
+      },
+      "repeat_of": "",
+      "repeat_status": "",
+      "themes": [],
+      "issues": [],
+      "sentences": [
+        {
+          "text": "We sampled 30 new access requests raised in ServiceNow between July and September 2026.",
+          "attribute": "condition",
+          "source": "inferred",
+          "score": 4
+        },
+        {
+          "text": "2 of 30 (6.7%) were provisioned before the line manager approved the request, by 1 and 3 days.",
+          "attribute": "condition",
+          "source": "inferred",
+          "score": 8
+        },
+        {
+          "text": "The Access Management Standard ACS-04 s. 3.1 requires manager approval before access is granted.",
+          "attribute": "criteria",
+          "source": "inferred",
+          "score": 7
+        },
+        {
+          "text": "The ServiceNow catalogue item allows fulfilment tasks to start before the approval stage closes because the workflow was not updated when the form changed in June.",
+          "attribute": "cause",
+          "source": "inferred",
+          "score": 4
+        },
+        {
+          "text": "Users could receive access their manager would not have approved, and approval evidence for audits would be unreliable.",
+          "attribute": "effect",
+          "source": "inferred",
+          "score": 5
+        },
+        {
+          "text": "Management should change the ServiceNow workflow so fulfilment tasks are created only after approval, and review the 2 sampled grants with the managers.",
+          "attribute": "recommendation",
+          "source": "inferred",
+          "score": 4
+        },
+        {
+          "text": "Discussed with the IAM lead on 14 November 2026.",
+          "attribute": "context",
+          "source": "inferred",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "F-08",
+      "title": "Password standard cites withdrawn guidance",
+      "status": "READY",
+      "controls": [
+        "ISO27001:A.5.1"
+      ],
+      "fields": {
+        "control": "ISO27001:A.5.1",
+        "process": "Policy",
+        "type": "observation",
+        "data": "internal",
+        "evidence": "WP-IAM-01",
+        "owner": "Manager, Information Security Governance",
+        "due": "2027-06-04"
+      },
+      "attributes": {
+        "condition": "We found that the Password Standard PWD-02 (version 2.3, approved 2021) still references NIST SP 800-63B from 2017 and asks for forced 90-day password changes for workforce users.",
+        "criteria": "NIST SP 800-63B-4, published in 2025, recommends against arbitrary periodic changes.",
+        "cause": "The standard has not been updated because the policy review cycle is tracked manually in a spreadsheet.",
+        "effect": "Users could be pushed toward predictable passwords, and the standard could conflict with the MFA programme.",
+        "recommendation": "Management should update PWD-02 to current guidance at its next review."
+      },
+      "rating": {
+        "impact": 2,
+        "likelihood": 1,
+        "score": 2,
+        "computed": "Low",
+        "final": "Low",
+        "proposed": "",
+        "override": "",
+        "factors": [
+          "internal data: impact 2",
+          "observation, no requirement breached: likelihood 1"
+        ],
+        "exception_rate": null,
+        "iso_class": "OFI"
+      },
+      "repeat_of": "",
+      "repeat_status": "",
+      "themes": [
+        "Manual hand-offs"
+      ],
+      "issues": [
+        {
+          "code": "Q07_MISSES_CAUSE",
+          "severity": "info",
+          "message": "Recommendation shares no key terms with the cause; check it fixes the cause, not only the symptom",
+          "attribute": "recommendation"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "We found that the Password Standard PWD-02 (version 2.3, approved 2021) still references NIST SP 800-63B from 2017 and asks for forced 90-day password changes for workforce users.",
+          "attribute": "condition",
+          "source": "inferred",
+          "score": 4
+        },
+        {
+          "text": "NIST SP 800-63B-4, published in 2025, recommends against arbitrary periodic changes.",
+          "attribute": "criteria",
+          "source": "inferred",
+          "score": 4
+        },
+        {
+          "text": "The standard has not been updated because the policy review cycle is tracked manually in a spreadsheet.",
+          "attribute": "cause",
+          "source": "inferred",
+          "score": 6
+        },
+        {
+          "text": "Users could be pushed toward predictable passwords, and the standard could conflict with the MFA programme.",
+          "attribute": "effect",
+          "source": "inferred",
+          "score": 3
+        },
+        {
+          "text": "Management should update PWD-02 to current guidance at its next review.",
+          "attribute": "recommendation",
+          "source": "inferred",
+          "score": 4
+        }
+      ]
+    }
+  ]
+}

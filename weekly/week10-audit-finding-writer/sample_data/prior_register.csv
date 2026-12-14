@@ -1,0 +1,5 @@
+finding_id,engagement,title,control,rating,iso_class,owner,due,status,closed,cause,repeat_of,draft_status
+IAM-2025-03,IAM Review 2025,Terminated users retain remote VPN access,ISO27001:A.5.18,High,MINOR_NC,Director IT Service Management,2025-09-30,closed,2025-11-28,VPN access is removed manually from an emailed HR termination list,,
+IAM-2025-04,IAM Review 2025,Generic accounts on the HR system,ISO27001:A.5.16,Medium,MINOR_NC,HRIS Manager,2025-12-31,closed,2025-12-15,Vendor default accounts were not disabled at go-live,,
+IAM-2025-06,IAM Review 2025,Firewall rule changes lack approval evidence,ISO27001:A.8.32,Medium,MINOR_NC,Head of Network Security,2026-03-31,closed,2026-02-20,Emergency changes bypassed the CAB,,
+IAM-2025-07,IAM Review 2025,MFA not enforced on legacy webmail,ISO27001:A.8.5,High,MAJOR_NC,IT Security,2026-06-30,open,,Legacy webmail does not support modern authentication,,
